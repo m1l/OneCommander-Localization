@@ -1266,6 +1266,10 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Path separator symbol (address bar only)</source>
           <target state="new">Simbolo separatore di percorso (solo barra degli indirizzi)</target>
         </trans-unit>
+        <trans-unit id="PathSeparatorPadding" translate="yes" xml:space="preserve">
+          <source>Padding on each side of the path separator</source>
+          <target state="new">Imbottitura su entrambi i lati del separatore di percorso</target>
+        </trans-unit>
         <trans-unit id="PhotoLocationOptBing" translate="yes" xml:space="preserve">
           <source>Bing Maps</source>
           <target state="new">Mappe Bing</target>
@@ -1531,7 +1535,7 @@ Some translations may include machine-translated text. Community improvements ar
           <target state="new">Ripristina tutte le impostazioni predefinite…</target>
         </trans-unit>
         <trans-unit id="SettingsResetComplete" translate="yes" xml:space="preserve">
-          <source>All settings were reset to their defaults. Restart OneCommander to apply the reset.</source>
+          <source>All settings were reset to their defaults.</source>
           <target state="new">Tutte le impostazioni sono state ripristinate ai valori predefiniti. Riavvia OneCommander per applicare il ripristino.</target>
         </trans-unit>
         <trans-unit id="SettingsResetConfirm" translate="yes" xml:space="preserve">
@@ -1690,6 +1694,14 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Show main toolbar</source>
           <target state="new">Mostra barra principale</target>
           <note from="MultilingualBuild">Toolbar in sidebar, bottom-left</note></trans-unit>
+        <trans-unit id="ShowMetadataInPreview" translate="yes" xml:space="preserve">
+          <source>Show metadata in preview</source>
+          <target state="new">Mostra i metadati nell&amp;#39;anteprima</target>
+        </trans-unit>
+        <trans-unit id="ShowMetadataInPreviewInfo" translate="yes" xml:space="preserve">
+          <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
+          <target state="new">Nell&amp;#39;anteprima vengono visualizzati gli attributi del file, lo stato di sincronizzazione, le informazioni di crittografia e di rianalisi.</target>
+        </trans-unit>
         <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
           <source>Show Metadata on network files</source>
           <target state="new">Mostra metadati sui file di rete</target>
@@ -4260,7 +4272,7 @@ Choose how to proceed:</source>
         </trans-unit>
         <trans-unit id="ReportIssue_TT" translate="yes" xml:space="preserve">
           <source>Report a problem to the developer</source>
-          <target state="new"></target>
+          <target state="new">Segnala un problema allo sviluppatore</target>
         </trans-unit>
         <trans-unit id="SavedWindows" translate="yes" xml:space="preserve">
           <source>Saved windows</source>
@@ -4494,7 +4506,7 @@ Folders are sorted only if total size has been calculated</source>
           <note from="MultilingualBuild">Shorcut dialog - shortcut target</note></trans-unit>
         <trans-unit id="Taskmaster_TT" translate="yes" xml:space="preserve">
           <source>Open Taskmaster to view and manage file operation jobs</source>
-          <target state="new"></target>
+          <target state="new">Apri Taskmaster per visualizzare e gestire le operazioni sui file.</target>
         </trans-unit>
         <trans-unit id="Template_BlankFile" translate="yes" xml:space="preserve">
           <source>Blank file</source>

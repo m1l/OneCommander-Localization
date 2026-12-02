@@ -2056,7 +2056,7 @@ Choose how to proceed:</source>
         </trans-unit>
         <trans-unit id="ReportIssue_TT" translate="yes" xml:space="preserve">
           <source>Report a problem to the developer</source>
-          <target state="new"></target>
+          <target state="new">Пријавите проблем програмеру</target>
         </trans-unit>
         <trans-unit id="SavedWindows" translate="yes" xml:space="preserve">
           <source>Saved windows</source>
@@ -2292,7 +2292,7 @@ Folders are sorted only if total size has been calculated</source>
           <note from="MultilingualBuild">Shorcut dialog - shortcut target</note></trans-unit>
         <trans-unit id="Taskmaster_TT" translate="yes" xml:space="preserve">
           <source>Open Taskmaster to view and manage file operation jobs</source>
-          <target state="new"></target>
+          <target state="new">Отворите Taskmaster да бисте прегледали и управљали задацима операција са датотекама</target>
         </trans-unit>
         <trans-unit id="Template_BlankFile" translate="yes" xml:space="preserve">
           <source>Blank file</source>
@@ -4462,6 +4462,10 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Path separator symbol (address bar only)</source>
           <target state="new">Симбол сепаратора путање (само трака за адресу)</target>
         </trans-unit>
+        <trans-unit id="PathSeparatorPadding" translate="yes" xml:space="preserve">
+          <source>Padding on each side of the path separator</source>
+          <target state="new">Размак са сваке стране сепаратора путање</target>
+        </trans-unit>
         <trans-unit id="PhotoLocationOptBing" translate="yes" xml:space="preserve">
           <source>Bing Maps</source>
           <target state="new">Бинг Мапс</target>
@@ -4727,7 +4731,7 @@ Some translations may include machine-translated text. Community improvements ar
           <target state="new">Ресетујте сва подешавања на подразумеване вредности…</target>
         </trans-unit>
         <trans-unit id="SettingsResetComplete" translate="yes" xml:space="preserve">
-          <source>All settings were reset to their defaults. Restart OneCommander to apply the reset.</source>
+          <source>All settings were reset to their defaults.</source>
           <target state="new">Сва подешавања су враћена на подразумеване вредности. Поново покрените OneCommander да бисте применили ресетовање.</target>
         </trans-unit>
         <trans-unit id="SettingsResetConfirm" translate="yes" xml:space="preserve">
@@ -4886,6 +4890,14 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Show main toolbar</source>
           <target state="new">Pokaži glavnu traku sa alatkama</target>
           <note from="MultilingualBuild">Toolbar in sidebar, bottom-left</note></trans-unit>
+        <trans-unit id="ShowMetadataInPreview" translate="yes" xml:space="preserve">
+          <source>Show metadata in preview</source>
+          <target state="new">Прикажи метаподатке у прегледу</target>
+        </trans-unit>
+        <trans-unit id="ShowMetadataInPreviewInfo" translate="yes" xml:space="preserve">
+          <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
+          <target state="new">Приказује атрибуте датотека, стање синхронизације, шифроване информације и информације о поновној анализи у прегледу.</target>
+        </trans-unit>
         <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
           <source>Show Metadata on network files</source>
           <target state="new">Прикажи метаподатке на мрежним датотекама</target>

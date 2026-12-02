@@ -1329,6 +1329,10 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Path separator symbol (address bar only)</source>
           <target state="new">Symbol oddělovače cesty (pouze adresní řádek)</target>
         </trans-unit>
+        <trans-unit id="PathSeparatorPadding" translate="yes" xml:space="preserve">
+          <source>Padding on each side of the path separator</source>
+          <target state="new">Odsazení na každé straně oddělovače cesty</target>
+        </trans-unit>
         <trans-unit id="PhotoLocationOptBing" translate="yes" xml:space="preserve">
           <source>Bing Maps</source>
           <target state="new">Mapy Bing</target>
@@ -1600,7 +1604,7 @@ Some translations may include machine-translated text. Community improvements ar
           <target state="new">Obnovit všechna nastavení na výchozí hodnoty…</target>
         </trans-unit>
         <trans-unit id="SettingsResetComplete" translate="yes" xml:space="preserve">
-          <source>All settings were reset to their defaults. Restart OneCommander to apply the reset.</source>
+          <source>All settings were reset to their defaults.</source>
           <target state="new">Všechna nastavení byla resetována na výchozí hodnoty. Restartujte OneCommander, aby se reset projevil.</target>
         </trans-unit>
         <trans-unit id="SettingsResetConfirm" translate="yes" xml:space="preserve">
@@ -1768,6 +1772,14 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Show main toolbar</source>
           <target state="new">Zobrazit hlavní panel pažbí</target>
           <note from="MultilingualBuild">Toolbar in sidebar, bottom-left</note></trans-unit>
+        <trans-unit id="ShowMetadataInPreview" translate="yes" xml:space="preserve">
+          <source>Show metadata in preview</source>
+          <target state="new">Zobrazit metadata v náhledu</target>
+        </trans-unit>
+        <trans-unit id="ShowMetadataInPreviewInfo" translate="yes" xml:space="preserve">
+          <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
+          <target state="new">V náhledu zobrazuje atributy souborů, stav synchronizace, šifrované informace a informace o opětovném zpracování.</target>
+        </trans-unit>
         <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
           <source>Show Metadata on network files</source>
           <target state="new">Zobrazit metadata síťových souborů</target>
@@ -4354,7 +4366,7 @@ Choose how to proceed:</source>
         </trans-unit>
         <trans-unit id="ReportIssue_TT" translate="yes" xml:space="preserve">
           <source>Report a problem to the developer</source>
-          <target state="new"></target>
+          <target state="new">Nahlásit problém vývojáři</target>
         </trans-unit>
         <trans-unit id="SavedWindows" translate="yes" xml:space="preserve">
           <source>Saved windows</source>
@@ -4590,7 +4602,7 @@ Složky nelze řadit</target>
           <note from="MultilingualBuild">Shorcut dialog - shortcut target</note></trans-unit>
         <trans-unit id="Taskmaster_TT" translate="yes" xml:space="preserve">
           <source>Open Taskmaster to view and manage file operation jobs</source>
-          <target state="new"></target>
+          <target state="new">Otevřete Taskmaster pro zobrazení a správu úloh operací se soubory</target>
         </trans-unit>
         <trans-unit id="Template_BlankFile" translate="yes" xml:space="preserve">
           <source>Blank file</source>

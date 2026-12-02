@@ -1621,6 +1621,10 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Path separator symbol (address bar only)</source>
           <target state="translated">경로 구분 기호(주소 표시줄에만 적용)</target>
         </trans-unit>
+        <trans-unit id="PathSeparatorPadding" translate="yes" xml:space="preserve">
+          <source>Padding on each side of the path separator</source>
+          <target state="new">경로 구분선의 양쪽에 여백</target>
+        </trans-unit>
         <trans-unit id="PhotoLocationOptBing" translate="yes" xml:space="preserve">
           <source>Bing Maps</source>
           <target state="translated">Bing 지도</target>
@@ -1807,8 +1811,8 @@ Some translations may include machine-translated text. Community improvements ar
           <target state="translated">모든 설정 초기화…</target>
         </trans-unit>
         <trans-unit id="SettingsResetComplete" translate="yes" xml:space="preserve">
-          <source>All settings were reset to their defaults. Restart OneCommander to apply the reset.</source>
-          <target state="translated">모든 설정을 기본값으로 초기화했습니다. 적용하려면 OneCommander를 다시 시작하세요.</target>
+          <source>All settings were reset to their defaults.</source>
+          <target state="needs-review-translation">모든 설정을 기본값으로 초기화했습니다. 적용하려면 OneCommander를 다시 시작하세요.</target>
         </trans-unit>
         <trans-unit id="SettingsResetConfirm" translate="yes" xml:space="preserve">
           <source>Reset all OneCommander settings to their defaults? Your license and activation will be kept.</source>
@@ -1925,11 +1929,11 @@ Some translations may include machine-translated text. Community improvements ar
           <note from="MultilingualBuild">Toolbar in sidebar, bottom-left</note></trans-unit>
         <trans-unit id="ShowMetadataInPreview" translate="yes" xml:space="preserve">
           <source>Show metadata in preview</source>
-          <target state="new"></target>
+          <target state="new">미리보기에서 메타데이터 표시</target>
         </trans-unit>
         <trans-unit id="ShowMetadataInPreviewInfo" translate="yes" xml:space="preserve">
           <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
-          <target state="new"></target>
+          <target state="new">미리보기에서 파일 속성, 동기화 상태, 암호화 여부 및 재분석 정보를 표시합니다.</target>
         </trans-unit>
         <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
           <source>Show Metadata on network files</source>

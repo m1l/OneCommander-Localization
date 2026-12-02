@@ -12,15 +12,15 @@
         </trans-unit>
         <trans-unit id="AutoScrollJobs" translate="yes" xml:space="preserve">
           <source>Auto-scroll jobs</source>
-          <target state="translated">自动滚动任务列表</target>
+          <target state="needs-review-translation">自动滚动</target>
         </trans-unit>
         <trans-unit id="AutoScrollPaused" translate="yes" xml:space="preserve">
           <source>Cursor inside. Auto-scroll paused</source>
-          <target state="translated">鼠标指针已移入，自动滚动已暂停</target>
+          <target state="needs-review-translation">光标在里面。自动滚动暂停</target>
         </trans-unit>
         <trans-unit id="AutoScrollTasks" translate="yes" xml:space="preserve">
           <source>Auto-scroll job's tasks</source>
-          <target state="translated">自动滚动任务明细</target>
+          <target state="needs-review-translation">自动滚动作业的任务</target>
         </trans-unit>
         <trans-unit id="BTN_Cancel" translate="yes" xml:space="preserve">
           <source>Cancel</source>
@@ -40,7 +40,7 @@
         </trans-unit>
         <trans-unit id="BTN_OverwriteAllOlder" translate="yes" xml:space="preserve">
           <source>Overwrite all older</source>
-          <target state="translated">覆盖所有较旧的目标文件</target>
+          <target state="needs-review-translation">覆盖所有旧的</target>
         </trans-unit>
         <trans-unit id="BTN_Rename" translate="yes" xml:space="preserve">
           <source>Rename</source>
@@ -60,11 +60,11 @@
         </trans-unit>
         <trans-unit id="ClearCompleted" translate="yes" xml:space="preserve">
           <source>Clear completed</source>
-          <target state="translated">清除已完成</target>
+          <target state="needs-review-translation">清除完成</target>
         </trans-unit>
         <trans-unit id="ClearCompletedJobs_TT" translate="yes" xml:space="preserve">
           <source>Clear completed jobs</source>
-          <target state="translated">清除已完成的任务</target>
+          <target state="needs-review-translation">清除已完成的作业</target>
         </trans-unit>
         <trans-unit id="CloseOnComplete" translate="yes" xml:space="preserve">
           <source>Close on complete</source>
@@ -72,7 +72,7 @@
         </trans-unit>
         <trans-unit id="ConcurrentJobs" translate="yes" xml:space="preserve">
           <source>Concurrent jobs</source>
-          <target state="translated">并发任务数</target>
+          <target state="needs-review-translation">并发职位</target>
         </trans-unit>
         <trans-unit id="ConflictResolution" translate="yes" xml:space="preserve">
           <source>Conflict resolution</source>
@@ -80,39 +80,39 @@
         </trans-unit>
         <trans-unit id="DataProgress" translate="yes" xml:space="preserve">
           <source>Data progress</source>
-          <target state="translated">数据传输进度</target>
+          <target state="needs-review-translation">数据进展</target>
         </trans-unit>
         <trans-unit id="Destination" translate="yes" xml:space="preserve">
           <source>To</source>
-          <target state="translated">目标</target>
+          <target state="needs-review-translation">到</target>
         </trans-unit>
         <trans-unit id="EstimatedTimeRemainingHours" translate="yes" xml:space="preserve">
           <source>~{0} hours</source>
-          <target state="translated">~{0}时</target>
+          <target state="needs-review-translation">~{0}小时</target>
           <note from="MultilingualBuild" priority="2">Estimated time remaining when six or more hours remain</note>
         </trans-unit>
         <trans-unit id="EstimatedTimeRemainingHoursMinutes" translate="yes" xml:space="preserve">
           <source>~{0} h {1} min</source>
-          <target state="translated">~{0}时{1}分</target>
+          <target state="needs-review-translation">~{0}小时{1}分钟</target>
           <note from="MultilingualBuild" priority="2">Estimated time remaining when at least one hour but less than six hours remain</note>
         </trans-unit>
         <trans-unit id="EstimatedTimeRemainingMinutesSeconds" translate="yes" xml:space="preserve">
           <source>~{0} min {1} s</source>
-          <target state="translated">~{0}分{1}秒</target>
+          <target state="needs-review-translation">~{0}分钟{1}</target>
           <note from="MultilingualBuild" priority="2">Estimated time remaining when at least one minute but less than one hour remains</note>
         </trans-unit>
         <trans-unit id="EstimatedTimeRemainingSeconds" translate="yes" xml:space="preserve">
           <source>~{0} s</source>
-          <target state="translated">~{0}秒</target>
+          <target state="needs-review-translation">~{0}</target>
           <note from="MultilingualBuild" priority="2">Estimated time remaining when less than one minute remains</note>
         </trans-unit>
         <trans-unit id="FileFullName" translate="yes" xml:space="preserve">
           <source>Full name</source>
-          <target state="translated">完整文件名</target>
+          <target state="needs-review-translation">姓名</target>
         </trans-unit>
         <trans-unit id="FileFullNameFinal" translate="yes" xml:space="preserve">
           <source>Full name final</source>
-          <target state="translated">最终文件名</target>
+          <target state="needs-review-translation">最终全名</target>
         </trans-unit>
         <trans-unit id="FileName" translate="yes" xml:space="preserve">
           <source>Name</source>
@@ -128,7 +128,7 @@
         </trans-unit>
         <trans-unit id="FilesProgress" translate="yes" xml:space="preserve">
           <source>Files progress</source>
-          <target state="translated">文件处理进度</target>
+          <target state="needs-review-translation">档案进展</target>
         </trans-unit>
         <trans-unit id="HideOnClose" translate="yes" xml:space="preserve">
           <source>Hide on close</source>
@@ -136,7 +136,7 @@
         </trans-unit>
         <trans-unit id="JobName" translate="yes" xml:space="preserve">
           <source>Job</source>
-          <target state="translated">任务</target>
+          <target state="needs-review-translation">工作</target>
         </trans-unit>
         <trans-unit id="JobNameMultipleItems" translate="yes" xml:space="preserve">
           <source>{0} items</source>
@@ -144,17 +144,17 @@
         </trans-unit>
         <trans-unit id="JobsCompleted" translate="yes" xml:space="preserve">
           <source>Jobs completed</source>
-          <target state="translated">已完成任务</target>
+          <target state="needs-review-translation">已完成的工作</target>
           <note from="MultilingualBuild" priority="2">Tooltip</note>
         </trans-unit>
         <trans-unit id="JobsFailed" translate="yes" xml:space="preserve">
           <source>Jobs failed</source>
-          <target state="translated">失败任务</target>
+          <target state="needs-review-translation">作业失败</target>
           <note from="MultilingualBuild" priority="2">Tooltip</note>
         </trans-unit>
         <trans-unit id="JobsPending" translate="yes" xml:space="preserve">
           <source>Jobs pending</source>
-          <target state="translated">待处理任务</target>
+          <target state="needs-review-translation">职位待定</target>
           <note from="MultilingualBuild" priority="2">Tooltip</note>
         </trans-unit>
         <trans-unit id="KeepFileDates" translate="yes" xml:space="preserve">
@@ -163,7 +163,7 @@
         </trans-unit>
         <trans-unit id="MSG_DelegatedToExplorer" translate="yes" xml:space="preserve">
           <source>Delegated to Explorer due to error:</source>
-          <target state="translated">发生错误，已转交至资源管理器处理：</target>
+          <target state="needs-review-translation">由于错误而委托给资源管​​理器：</target>
           <note from="MultilingualBuild" priority="2">Error when permissions are lacking so Explorer can elevate and handle it</note>
         </trans-unit>
         <trans-unit id="MSG_DoesNotExist" translate="yes" xml:space="preserve">
@@ -196,6 +196,10 @@
           <source>Item already exists - same date</source>
           <target state="new">项目已存在 - 同一日期</target>
         </trans-unit>
+        <trans-unit id="NoRecentFileOperationJobs" translate="yes" xml:space="preserve">
+          <source>No recent file operation jobs</source>
+          <target state="new">最近没有文件操作作业</target>
+        </trans-unit>
         <trans-unit id="OperationCopy" translate="yes" xml:space="preserve">
           <source>Copy</source>
           <target state="new">复制</target>
@@ -206,7 +210,7 @@
         </trans-unit>
         <trans-unit id="OperationDeletePerm" translate="yes" xml:space="preserve">
           <source>Delete</source>
-          <target state="translated">永久删除</target>
+          <target state="needs-review-translation">删除</target>
         </trans-unit>
         <trans-unit id="OperationMove" translate="yes" xml:space="preserve">
           <source>Move</source>
@@ -214,7 +218,7 @@
         </trans-unit>
         <trans-unit id="OperationRecycle" translate="yes" xml:space="preserve">
           <source>Recycle</source>
-          <target state="translated">移入回收站</target>
+          <target state="needs-review-translation">回收</target>
         </trans-unit>
         <trans-unit id="OperationRename" translate="yes" xml:space="preserve">
           <source>Rename</source>
@@ -222,7 +226,7 @@
         </trans-unit>
         <trans-unit id="OperationReverse" translate="yes" xml:space="preserve">
           <source>Reverse job</source>
-          <target state="translated">撤消任务</target>
+          <target state="needs-review-translation">逆向工作</target>
         </trans-unit>
         <trans-unit id="Option_Ask" translate="yes" xml:space="preserve">
           <source>Ask/Prompt</source>
@@ -234,43 +238,43 @@
         </trans-unit>
         <trans-unit id="PercentDone" translate="yes" xml:space="preserve">
           <source>Progress</source>
-          <target state="translated">进度</target>
+          <target state="needs-review-translation">进展</target>
         </trans-unit>
         <trans-unit id="ResRenamed" translate="yes" xml:space="preserve">
           <source>Renamed</source>
-          <target state="translated">已重命名</target>
+          <target state="needs-review-translation">更名</target>
         </trans-unit>
         <trans-unit id="ResReplaced" translate="yes" xml:space="preserve">
           <source>Replaced</source>
-          <target state="translated">已替换</target>
+          <target state="needs-review-translation">已更换</target>
         </trans-unit>
         <trans-unit id="ResSkipped" translate="yes" xml:space="preserve">
           <source>Skipped</source>
-          <target state="translated">已跳过</target>
+          <target state="needs-review-translation">跳过</target>
         </trans-unit>
         <trans-unit id="Res_Completed" translate="yes" xml:space="preserve">
           <source>Completed</source>
-          <target state="translated">已完成</target>
+          <target state="needs-review-translation">完全的</target>
         </trans-unit>
         <trans-unit id="Res_Enumerating" translate="yes" xml:space="preserve">
           <source>Retrieving files</source>
-          <target state="translated">正在列出文件</target>
+          <target state="needs-review-translation">检索文件</target>
         </trans-unit>
         <trans-unit id="Res_Failed" translate="yes" xml:space="preserve">
           <source>Failed</source>
-          <target state="translated">失败</target>
+          <target state="needs-review-translation">失败的</target>
         </trans-unit>
         <trans-unit id="Res_Processing" translate="yes" xml:space="preserve">
           <source>Processing</source>
-          <target state="translated">正在处理</target>
+          <target state="needs-review-translation">加工</target>
         </trans-unit>
         <trans-unit id="Res_Queued" translate="yes" xml:space="preserve">
           <source>Queued</source>
-          <target state="translated">已排队</target>
+          <target state="needs-review-translation">排队</target>
         </trans-unit>
         <trans-unit id="Res_Stopped" translate="yes" xml:space="preserve">
           <source>Stopped/Cancelled</source>
-          <target state="translated">已停止／已取消</target>
+          <target state="needs-review-translation">停止/取消</target>
         </trans-unit>
         <trans-unit id="ResetToDefault" translate="yes" xml:space="preserve">
           <source>Reset to default</source>
@@ -286,7 +290,7 @@
         </trans-unit>
         <trans-unit id="Source" translate="yes" xml:space="preserve">
           <source>From</source>
-          <target state="translated">来源</target>
+          <target state="needs-review-translation">从</target>
         </trans-unit>
         <trans-unit id="Status" translate="yes" xml:space="preserve">
           <source>Status</source>
@@ -299,6 +303,10 @@
         <trans-unit id="TaskMessage" translate="yes" xml:space="preserve">
           <source>Message</source>
           <target state="new">信息</target>
+        </trans-unit>
+        <trans-unit id="Tasks" translate="yes" xml:space="preserve">
+          <source>Tasks</source>
+          <target state="new">任务</target>
         </trans-unit>
         <trans-unit id="TimeRemaining" translate="yes" xml:space="preserve">
           <source>Time remaining</source>

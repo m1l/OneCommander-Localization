@@ -1268,6 +1268,10 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Path separator symbol (address bar only)</source>
           <target state="translated">路徑分隔符號（僅限網址列）</target>
         </trans-unit>
+        <trans-unit id="PathSeparatorPadding" translate="yes" xml:space="preserve">
+          <source>Padding on each side of the path separator</source>
+          <target state="new">路徑分隔符號兩側的填充</target>
+        </trans-unit>
         <trans-unit id="PhotoLocationOptBing" translate="yes" xml:space="preserve">
           <source>Bing Maps</source>
           <target state="translated">Bing 地圖</target>
@@ -1533,8 +1537,8 @@ Some translations may include machine-translated text. Community improvements ar
           <target state="translated">將所有設定重設為預設值…</target>
         </trans-unit>
         <trans-unit id="SettingsResetComplete" translate="yes" xml:space="preserve">
-          <source>All settings were reset to their defaults. Restart OneCommander to apply the reset.</source>
-          <target state="translated">所有設定已重設為預設值。請重新啟動 OneCommander 以套用重設。</target>
+          <source>All settings were reset to their defaults.</source>
+          <target state="needs-review-translation">所有設定已重設為預設值。請重新啟動 OneCommander 以套用重設。</target>
         </trans-unit>
         <trans-unit id="SettingsResetConfirm" translate="yes" xml:space="preserve">
           <source>Reset all OneCommander settings to their defaults? Your license and activation will be kept.</source>
@@ -1692,6 +1696,14 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Show main toolbar</source>
           <target state="translated">顯示主工具列</target>
           <note from="MultilingualBuild">Toolbar in sidebar, bottom-left</note></trans-unit>
+        <trans-unit id="ShowMetadataInPreview" translate="yes" xml:space="preserve">
+          <source>Show metadata in preview</source>
+          <target state="new">在預覽中顯示元數據</target>
+        </trans-unit>
+        <trans-unit id="ShowMetadataInPreviewInfo" translate="yes" xml:space="preserve">
+          <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
+          <target state="new">預覽中顯示檔案屬性、同步狀態、加密和重新解析資訊。</target>
+        </trans-unit>
         <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
           <source>Show Metadata on network files</source>
           <target state="translated">在網路檔案上顯示中繼資料</target>

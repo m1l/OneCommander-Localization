@@ -1648,6 +1648,10 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Path separator symbol (address bar only)</source>
           <target state="new">Padscheidingsteken (alleen adresbalk)</target>
         </trans-unit>
+        <trans-unit id="PathSeparatorPadding" translate="yes" xml:space="preserve">
+          <source>Padding on each side of the path separator</source>
+          <target state="new">Opvulling aan weerszijden van de padscheider</target>
+        </trans-unit>
         <trans-unit id="PhotoLocationOptBing" translate="yes" xml:space="preserve">
           <source>Bing Maps</source>
           <target state="translated" state-qualifier="tm-suggestion">Bing Kaarten</target>
@@ -1842,7 +1846,7 @@ Some translations may include machine-translated text. Community improvements ar
           <target state="new">Alle instellingen terugzetten naar de standaardwaarden…</target>
         </trans-unit>
         <trans-unit id="SettingsResetComplete" translate="yes" xml:space="preserve">
-          <source>All settings were reset to their defaults. Restart OneCommander to apply the reset.</source>
+          <source>All settings were reset to their defaults.</source>
           <target state="new">Alle instellingen zijn teruggezet naar de standaardwaarden. Start OneCommander opnieuw op om de reset toe te passen.</target>
         </trans-unit>
         <trans-unit id="SettingsResetConfirm" translate="yes" xml:space="preserve">
@@ -1960,6 +1964,14 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Show main toolbar</source>
           <target state="new">Toon hoofdwerkbalk</target>
           <note from="MultilingualBuild">Toolbar in sidebar, bottom-left</note></trans-unit>
+        <trans-unit id="ShowMetadataInPreview" translate="yes" xml:space="preserve">
+          <source>Show metadata in preview</source>
+          <target state="new">Toon metagegevens in de preview</target>
+        </trans-unit>
+        <trans-unit id="ShowMetadataInPreviewInfo" translate="yes" xml:space="preserve">
+          <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
+          <target state="new">Toont bestandsattributen, synchronisatiestatus, versleutelde gegevens en informatie over het opnieuw parseren in de preview.</target>
+        </trans-unit>
         <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
           <source>Show Metadata on network files</source>
           <target state="translated" state-qualifier="mt-suggestion">Metagegevens weergeven in netwerkbestanden</target>
@@ -4627,7 +4639,7 @@ Choose how to proceed:</source>
         </trans-unit>
         <trans-unit id="ReportIssue_TT" translate="yes" xml:space="preserve">
           <source>Report a problem to the developer</source>
-          <target state="new"></target>
+          <target state="new">Meld een probleem aan de ontwikkelaar.</target>
         </trans-unit>
         <trans-unit id="SavedWindows" translate="yes" xml:space="preserve">
           <source>Saved windows</source>
@@ -4781,7 +4793,7 @@ Folders are sorted only if total size has been calculated</source>
         </trans-unit>
         <trans-unit id="Taskmaster_TT" translate="yes" xml:space="preserve">
           <source>Open Taskmaster to view and manage file operation jobs</source>
-          <target state="new"></target>
+          <target state="new">Open Taakbeheer om bestandsbewerkingen te bekijken en te beheren.</target>
         </trans-unit>
         <trans-unit id="ThemeDark" translate="yes" xml:space="preserve">
           <source>Dark theme</source>

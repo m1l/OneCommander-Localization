@@ -2039,6 +2039,10 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Path separator symbol (address bar only)</source>
           <target state="new">Ký hiệu phân cách đường dẫn (chỉ thanh địa chỉ)</target>
         </trans-unit>
+        <trans-unit id="PathSeparatorPadding" translate="yes" xml:space="preserve">
+          <source>Padding on each side of the path separator</source>
+          <target state="new">Đệm ở mỗi bên của đường dẫn phân tách</target>
+        </trans-unit>
         <trans-unit id="PhotoLocationOptBing" translate="yes" xml:space="preserve">
           <source>Bing Maps</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Bản đồ Bing</target>
@@ -2297,7 +2301,7 @@ Some translations may include machine-translated text. Community improvements ar
           <target state="new">Khôi phục tất cả cài đặt về mặc định…</target>
         </trans-unit>
         <trans-unit id="SettingsResetComplete" translate="yes" xml:space="preserve">
-          <source>All settings were reset to their defaults. Restart OneCommander to apply the reset.</source>
+          <source>All settings were reset to their defaults.</source>
           <target state="new">Tất cả các cài đặt đã được đặt lại về mặc định. Khởi động lại OneCommander để áp dụng các thiết lập lại.</target>
         </trans-unit>
         <trans-unit id="SettingsResetConfirm" translate="yes" xml:space="preserve">
@@ -2458,6 +2462,14 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Show main toolbar</source>
           <target state="new">Hiển thị thanh công cụ chính</target>
           <note from="MultilingualBuild">Toolbar in sidebar, bottom-left</note></trans-unit>
+        <trans-unit id="ShowMetadataInPreview" translate="yes" xml:space="preserve">
+          <source>Show metadata in preview</source>
+          <target state="new">Hiển thị siêu dữ liệu trong bản xem trước</target>
+        </trans-unit>
+        <trans-unit id="ShowMetadataInPreviewInfo" translate="yes" xml:space="preserve">
+          <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
+          <target state="new">Hiển thị các thuộc tính tệp, trạng thái đồng bộ hóa, thông tin mã hóa và phân tích lại trong bản xem trước.</target>
+        </trans-unit>
         <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
           <source>Show Metadata on network files</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Hiển thị siêu dữ liệu trên các tệp mạng</target>
@@ -5005,7 +5017,7 @@ Choose how to proceed:</source>
         </trans-unit>
         <trans-unit id="ReportIssue_TT" translate="yes" xml:space="preserve">
           <source>Report a problem to the developer</source>
-          <target state="new"></target>
+          <target state="new">Hãy báo cáo sự cố cho nhà phát triển.</target>
         </trans-unit>
         <trans-unit id="SavedWindows" translate="yes" xml:space="preserve">
           <source>Saved windows</source>
@@ -5203,7 +5215,7 @@ Không thể sắp xếp thư mục</target>
         </trans-unit>
         <trans-unit id="Taskmaster_TT" translate="yes" xml:space="preserve">
           <source>Open Taskmaster to view and manage file operation jobs</source>
-          <target state="new"></target>
+          <target state="new">Mở Taskmaster để xem và quản lý các tác vụ thao tác tệp.</target>
         </trans-unit>
         <trans-unit id="ThemeDark" translate="yes" xml:space="preserve">
           <source>Dark theme</source>

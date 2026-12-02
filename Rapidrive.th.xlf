@@ -1267,6 +1267,10 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Path separator symbol (address bar only)</source>
           <target state="new">สัญลักษณ์ตัวคั่นเส้นทาง (แถบที่อยู่เท่านั้น)</target>
         </trans-unit>
+        <trans-unit id="PathSeparatorPadding" translate="yes" xml:space="preserve">
+          <source>Padding on each side of the path separator</source>
+          <target state="new">ระยะห่างด้านข้างของเส้นคั่นเส้นทางแต่ละด้าน</target>
+        </trans-unit>
         <trans-unit id="PhotoLocationOptBing" translate="yes" xml:space="preserve">
           <source>Bing Maps</source>
           <target state="new">Bing Maps</target>
@@ -1532,7 +1536,7 @@ Some translations may include machine-translated text. Community improvements ar
           <target state="new">รีเซ็ตการตั้งค่าทั้งหมดเป็นค่าเริ่มต้น...</target>
         </trans-unit>
         <trans-unit id="SettingsResetComplete" translate="yes" xml:space="preserve">
-          <source>All settings were reset to their defaults. Restart OneCommander to apply the reset.</source>
+          <source>All settings were reset to their defaults.</source>
           <target state="new">การตั้งค่าทั้งหมดถูกรีเซ็ตเป็นค่าเริ่มต้นแล้ว โปรดรีสตาร์ท OneCommander เพื่อให้การรีเซ็ตมีผล</target>
         </trans-unit>
         <trans-unit id="SettingsResetConfirm" translate="yes" xml:space="preserve">
@@ -1691,6 +1695,14 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Show main toolbar</source>
           <target state="new">แสดงแถบเครื่องมือหลัก</target>
           <note from="MultilingualBuild">Toolbar in sidebar, bottom-left</note></trans-unit>
+        <trans-unit id="ShowMetadataInPreview" translate="yes" xml:space="preserve">
+          <source>Show metadata in preview</source>
+          <target state="new">แสดงข้อมูลเมตาในตัวอย่าง</target>
+        </trans-unit>
+        <trans-unit id="ShowMetadataInPreviewInfo" translate="yes" xml:space="preserve">
+          <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
+          <target state="new">แสดงคุณสมบัติของไฟล์ สถานะการซิงโครไนซ์ ข้อมูลการเข้ารหัส และข้อมูลการวิเคราะห์ใหม่ในหน้าจอแสดงตัวอย่าง</target>
+        </trans-unit>
         <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
           <source>Show Metadata on network files</source>
           <target state="new">แสดง Metadata ของไฟล์บนเครือข่าย</target>
@@ -4261,7 +4273,7 @@ Choose how to proceed:</source>
         </trans-unit>
         <trans-unit id="ReportIssue_TT" translate="yes" xml:space="preserve">
           <source>Report a problem to the developer</source>
-          <target state="new"></target>
+          <target state="new">แจ้งปัญหาให้ผู้พัฒนาทราบ</target>
         </trans-unit>
         <trans-unit id="SavedWindows" translate="yes" xml:space="preserve">
           <source>Saved windows</source>
@@ -4495,7 +4507,7 @@ Folders are sorted only if total size has been calculated</source>
           <note from="MultilingualBuild">Shorcut dialog - shortcut target</note></trans-unit>
         <trans-unit id="Taskmaster_TT" translate="yes" xml:space="preserve">
           <source>Open Taskmaster to view and manage file operation jobs</source>
-          <target state="new"></target>
+          <target state="new">เปิด Taskmaster เพื่อดูและจัดการงานการดำเนินการไฟล์</target>
         </trans-unit>
         <trans-unit id="Template_BlankFile" translate="yes" xml:space="preserve">
           <source>Blank file</source>

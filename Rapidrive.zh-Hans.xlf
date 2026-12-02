@@ -1348,6 +1348,10 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Path separator symbol (address bar only)</source>
           <target state="new">路径分隔符（仅限地址栏）</target>
         </trans-unit>
+        <trans-unit id="PathSeparatorPadding" translate="yes" xml:space="preserve">
+          <source>Padding on each side of the path separator</source>
+          <target state="new">路径分隔符两侧的填充</target>
+        </trans-unit>
         <trans-unit id="PhotoLocationOptBing" translate="yes" xml:space="preserve">
           <source>Bing Maps</source>
           <target state="new">必应地图</target>
@@ -1619,7 +1623,7 @@ Some translations may include machine-translated text. Community improvements ar
           <target state="new">将所有设置重置为默认值…</target>
         </trans-unit>
         <trans-unit id="SettingsResetComplete" translate="yes" xml:space="preserve">
-          <source>All settings were reset to their defaults. Restart OneCommander to apply the reset.</source>
+          <source>All settings were reset to their defaults.</source>
           <target state="new">所有设置已重置为默认值。请重启 OneCommander 以应用重置。</target>
         </trans-unit>
         <trans-unit id="SettingsResetConfirm" translate="yes" xml:space="preserve">
@@ -1791,11 +1795,11 @@ Some translations may include machine-translated text. Community improvements ar
         </trans-unit>
         <trans-unit id="ShowMetadataInPreview" translate="yes" xml:space="preserve">
           <source>Show metadata in preview</source>
-          <target state="new"></target>
+          <target state="new">在预览中显示元数据</target>
         </trans-unit>
         <trans-unit id="ShowMetadataInPreviewInfo" translate="yes" xml:space="preserve">
           <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
-          <target state="new"></target>
+          <target state="new">预览中显示文件属性、同步状态、加密和重新解析信息。</target>
         </trans-unit>
         <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
           <source>Show Metadata on network files</source>
