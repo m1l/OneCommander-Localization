@@ -35,6 +35,10 @@
           <source>Acrylic effect may reduce readability depending on what is behind the window. Add a solid background color and increase opacity for better contrast.</source>
           <target state="new">Akrilik efekti, pencerenin arkasında ne olduğuna bağlı olarak okunabilirliği azaltabilir. Daha iyi kontrast için düz bir arka plan rengi ekleyin ve opaklığı artırın.</target>
         </trans-unit>
+        <trans-unit id="AddShortcutSuffix" translate="yes" xml:space="preserve">
+          <source>Add the localized “Shortcut” suffix to new shortcut names</source>
+          <target state="new">Yeni kısayol adlarına yerelleştirilmiş "Kısayol" son ekini ekleyin</target>
+        </trans-unit>
         <trans-unit id="AddToEnvironmentPath" translate="yes" xml:space="preserve">
           <source>Add to user PATH variable</source>
           <target state="new">Mevcut kullanıcının PATH değişkenine ekle</target>
@@ -151,6 +155,10 @@
           <source>Check for updates</source>
           <target state="new">Güncellemeleri kontrol edin</target>
         </trans-unit>
+        <trans-unit id="CheckingForUpdates" translate="yes" xml:space="preserve">
+          <source>Checking for updates…</source>
+          <target state="new">Güncellemeler denetleniyor…</target>
+        </trans-unit>
         <trans-unit id="ChooseImage" translate="yes" xml:space="preserve">
           <source>Choose image</source>
           <target state="new">Resim seç</target>
@@ -182,6 +190,14 @@
         <trans-unit id="CloseOnLastTabClose" translate="yes" xml:space="preserve">
           <source>Close window when last tab is closed</source>
           <target state="new">Son sekme kapatıldığında pencereyi kapat</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignment" translate="yes" xml:space="preserve">
+          <source>Collapsed folder label alignment</source>
+          <target state="new">Daraltılmış klasör etiketi hizalaması</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignmentInfo" translate="yes" xml:space="preserve">
+          <source>Choose where folder names appear in collapsed navigation columns.</source>
+          <target state="new">Daraltılmış gezinme sütunlarında klasör adlarının nerede görüneceğini seçin.</target>
         </trans-unit>
         <trans-unit id="ColorFileAge" translate="yes" xml:space="preserve">
           <source>Color</source>
@@ -255,6 +271,10 @@
           <source>Expand Column when cursor enters it (Standard layout)</source>
           <target state="new">İmleç girdiğinde sütunu genişlet (normal görünüm)</target>
         </trans-unit>
+        <trans-unit id="ColumnAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size this column to content</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="ColumnMinimumWidth" translate="yes" xml:space="preserve">
           <source>Columns minimum width</source>
           <target state="new">En küçük sütun genişliği</target>
@@ -299,6 +319,14 @@
           <source>If there isn't enough space, left-most columns will contract up to this width:</source>
           <target state="new">Yeterli alan yoksa, en soldaki sütunlar şu genişliğe kadar daraltılır:</target>
           <note from="MultilingualBuild">In Columns - Advanced</note></trans-unit>
+        <trans-unit id="ColumnsAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size columns to content</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="ColumnsStartAtSidebarFolder" translate="yes" xml:space="preserve">
+          <source>Collapse parent columns when opening a folder from the sidebar</source>
+          <target state="new">Kenar çubuğundan bir klasör açıldığında üst sütunları daralt</target>
+        </trans-unit>
         <trans-unit id="CommandShell" translate="yes" xml:space="preserve">
           <source>Command shell</source>
           <target state="new">Komut kabuğu</target>
@@ -744,6 +772,30 @@ Virgülle ayrılmış</target>
           <source>Folder icons pack</source>
           <target state="new">Klasör simgeleri paketi</target>
         </trans-unit>
+        <trans-unit id="FolderSizeCache" translate="yes" xml:space="preserve">
+          <source>Folder size cache</source>
+          <target state="new">Klasör boyutunda önbellek</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClear" translate="yes" xml:space="preserve">
+          <source>Clear folder size cache</source>
+          <target state="new">Klasör boyutu önbelleğini temizle</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearConfirm" translate="yes" xml:space="preserve">
+          <source>Clear the folder size cache? Running folder size scans will be stopped and the cache will be deleted. It will be created again automatically.</source>
+          <target state="new">Klasör boyutu önbelleği temizlensin mi? Klasör boyutu taramalarının çalıştırılması durdurulacak ve önbellek silinecek. Otomatik olarak yeniden oluşturulacaktır.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearFailed" translate="yes" xml:space="preserve">
+          <source>Unable to clear the folder size cache: {0}</source>
+          <target state="new">Klasör boyutu önbelleği temizlenemiyor: {0}</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheCleared" translate="yes" xml:space="preserve">
+          <source>Folder size cache cleared. It will be created again automatically.</source>
+          <target state="new">Klasör boyutu önbelleği temizlendi. Otomatik olarak yeniden oluşturulacaktır.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearing" translate="yes" xml:space="preserve">
+          <source>Clearing folder size cache…</source>
+          <target state="new">Klasör boyutu önbelleği temizleniyor…</target>
+        </trans-unit>
         <trans-unit id="FolderThumbStyleChangeNotice" translate="yes" xml:space="preserve">
           <source>Changing thumbnail style requires clearing all stored thumbnails (use button above)</source>
           <target state="new">Küçük resim görünümünü değiştirmek, depolanan tüm küçük resimlerin temizlenmesini gerektirir (yukarıdaki tuşu kullanın)</target>
@@ -755,6 +807,10 @@ Virgülle ayrılmış</target>
         <trans-unit id="Font" translate="yes" xml:space="preserve">
           <source>Font</source>
           <target state="new">Yazı tipi</target>
+        </trans-unit>
+        <trans-unit id="FontNumbersInfo" translate="yes" xml:space="preserve">
+          <source>Displays numbers in bold, fixed-width characters so they stand out in file names.</source>
+          <target state="new">Sayıları kalın, sabit genişlikli karakterlerle görüntüler, böylece dosya adlarında öne çıkarlar.</target>
         </trans-unit>
         <trans-unit id="FontSize" translate="yes" xml:space="preserve">
           <source>Font size</source>
@@ -1000,6 +1056,10 @@ This should be enabled if program is set as a default file manager</source>
           <target state="new">Program bir sonraki açılışında hızlı olması için penceresi kapatıldığında Sistem Tepsisinde kalır.
 Program varsayılan dosya yöneticisi olarak ayarlandıysa bu ayar açılmalıdır</target>
         </trans-unit>
+        <trans-unit id="KeepTabNameOnFolderChange" translate="yes" xml:space="preserve">
+          <source>Keep tab name when changing folders</source>
+          <target state="new">Klasörleri değiştirirken sekme adını koru</target>
+        </trans-unit>
         <trans-unit id="Language" translate="yes" xml:space="preserve">
           <source>Language</source>
           <target state="new">Dil</target>
@@ -1012,6 +1072,10 @@ Some translations may include machine-translated text. Community improvements ar
         <trans-unit id="LastUpdateXDays" translate="yes" xml:space="preserve">
           <source>This version was built {0} day(s) ago</source>
           <target state="new">Bu sürüm {0} gün önce oluşturuldu</target>
+        </trans-unit>
+        <trans-unit id="LimitAutomaticThumbnailExclusion" translate="yes" xml:space="preserve">
+          <source>Limit automatic thumbnail exclusion to certain file types</source>
+          <target state="new">Otomatik küçük resim hariç tutmayı belirli dosya türleriyle sınırlandırın</target>
         </trans-unit>
         <trans-unit id="LimitFileNameLength" translate="yes" xml:space="preserve">
           <source>Limit file name length for maximum compatibility with other software (Windows' 260 character full path limit)</source>
@@ -1146,7 +1210,7 @@ Some translations may include machine-translated text. Community improvements ar
           <target state="new">Dosya bağlam menüsünün en az bir kez açılmış olması gerekir</target>
           <note from="MultilingualBuild">Message if context menu is empty</note></trans-unit>
         <trans-unit id="NoUpdatesFound" translate="yes" xml:space="preserve">
-          <source>No updates found</source>
+          <source>You are up to date</source>
           <target state="new">Güncelleme bulunamadı</target>
         </trans-unit>
         <trans-unit id="NotificationLevel" translate="yes" xml:space="preserve">
@@ -1706,13 +1770,13 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
           <target state="new">Önizlemede dosya özniteliklerini, senkronizasyon durumunu, şifrelenmiş ve yeniden ayrıştırma bilgilerini gösterir.</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
-          <source>Show Metadata on network files</source>
-          <target state="new">Ağ dosyalarındaki üst verileri göster</target>
+        <trans-unit id="ShowMetadataOnNetworkInDetails" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the Details pane</source>
+          <target state="new">Ağ dosyalarının meta verilerini ayrıntılar bölmesinde göster</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetworkInfo" translate="yes" xml:space="preserve">
-          <source>Off by default as it makes browsing network folders slower</source>
-          <target state="new">Ağ klasörlerine göz atmayı yavaşlattığı için varsayılan olarak kapalıdır</target>
+        <trans-unit id="ShowMetadataOnNetworkInFileList" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the file list</source>
+          <target state="new">Ağ dosyalarının meta verilerini dosya listesinde göster</target>
         </trans-unit>
         <trans-unit id="ShowNetworksInSidebar" translate="yes" xml:space="preserve">
           <source>Show Networks group in sidebar</source>
@@ -2013,6 +2077,10 @@ Klasör/küçük taban güncellemesi yok</target>
           <source>Files starting with dot</source>
           <target state="new">Nokta ile başlayan dosyalar</target>
         </trans-unit>
+        <trans-unit id="UpdateCheckFailed" translate="yes" xml:space="preserve">
+          <source>Couldn’t check for updates.</source>
+          <target state="new">Güncellemeler denetlenemedi.</target>
+        </trans-unit>
         <trans-unit id="UpdateCheckFrequency_Daily" translate="yes" xml:space="preserve">
           <source>Daily</source>
           <target state="new">Günlük</target>
@@ -2146,6 +2214,14 @@ Adobe Acrobat sayfa ekleme iki şekilde de çalışmaz, bunun yerine bağlam men
           <source>This will show slow items from SendTo submenu, but opening menu will take longer or cause freezing if send-to destinations are slow to respond, so it is off by default</source>
           <target state="new">Bağlam menüsündeki Gönder seçeneğindeki tüm hedefleri gösterir, fakat hedefler yavaş ise menünün açılması uzun sürebilir ve donmalar meydana gelebilir</target>
         </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperations" translate="yes" xml:space="preserve">
+          <source>Use alternative Windows copy and move handler (experimental)</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperationsInfo" translate="yes" xml:space="preserve">
+          <source>Applies to copy and move operations handled by Explorer. Try this if moving OneDrive or SharePoint files changes their sharing links.</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="UseSingleNewItemButton" translate="yes" xml:space="preserve">
           <source>Show a single New Item button instead of 3 buttons for New File/Folder/Note</source>
           <target state="new">Yeni Dosya/Klasör/Not için 3 ayrı tuş yerine tek bir Yeni Öğe tuşu göster</target>
@@ -2186,6 +2262,10 @@ Adobe Acrobat sayfa ekleme iki şekilde de çalışmaz, bunun yerine bağlam men
           <source>Register Win+E hotkey</source>
           <target state="new">Win+E kısayoluna kaydet</target>
         </trans-unit>
+        <trans-unit id="WinEUnavailableInfo" translate="yes" xml:space="preserve">
+          <source>⚠ Recent Windows 11 updates prevent OneCommander from replacing the Win+E shortcut.</source>
+          <target state="new">⚠ En son Windows 11 güncellemeleri OneCommander'ın Win+E kısayolunu değiştirmesini engelliyor.</target>
+        </trans-unit>
         <trans-unit id="WinEUnregister" translate="yes" xml:space="preserve">
           <source>Unregister hotkey</source>
           <target state="new">Kısayol tuşunu kaldır</target>
@@ -2213,6 +2293,10 @@ Adobe Acrobat sayfa ekleme iki şekilde de çalışmaz, bunun yerine bağlam men
         <trans-unit id="WindowSettings" translate="yes" xml:space="preserve">
           <source>OneCommander Settings</source>
           <target state="new">OneCommander Ayarları</target>
+        </trans-unit>
+        <trans-unit id="WindowsAccent" translate="yes" xml:space="preserve">
+          <source>Windows accent</source>
+          <target state="new">Windows vurgu rengi</target>
         </trans-unit>
         <trans-unit id="WindowsDefault" translate="yes" xml:space="preserve">
           <source>Windows default</source>
@@ -2834,8 +2918,8 @@ Onları nasıl çıkaracağınızı seçin:</target>
           <source>Folders are sorted only if total size has been calculated</source>
           <target state="new">Klasörler yalnızca toplam boyut hesaplandığında sıralanır</target>
         </trans-unit>
-        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve">
-          <source>Full refresh. Force-checks for new items and recalculates all folder sizes</source>
+        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="new">Tam yenileme. Yeni öğeleri zorla kontrol eder ve tüm klasör boyutlarını yeniden hesaplar</target>
           <note from="MultilingualBuild">tooltip on refresh in UI. \ n makes new line</note></trans-unit>
         <trans-unit id="GlobalSettings" translate="yes" xml:space="preserve">
@@ -3605,8 +3689,8 @@ Onları nasıl çıkaracağınızı seçin:</target>
           <source>Browse phone</source>
           <target state="new">Telefona/taşınabilir aygıtlara göz at</target>
           <note from="MultilingualBuild">In drives menu</note></trans-unit>
-        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve">
-          <source>Refresh everything</source>
+        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh drives and folders</source>
           <target state="new">Her şeyi yenile</target>
         </trans-unit>
         <trans-unit id="Menu_RegenerateThumbnail" translate="yes" xml:space="preserve">
@@ -4207,10 +4291,6 @@ Choose how to proceed:</source>
           <source>Couldn't load text preview</source>
           <target state="new">Metin önizlemesi yüklenemedi</target>
         </trans-unit>
-        <trans-unit id="Preview_Loading" translate="yes" xml:space="preserve">
-          <source>Loading...</source>
-          <target state="new">Yükleniyor...</target>
-        </trans-unit>
         <trans-unit id="Preview_NextPage_TT" translate="yes" xml:space="preserve">
           <source>Next page</source>
           <target state="new">Sonraki sayfa</target>
@@ -4259,8 +4339,8 @@ Choose how to proceed:</source>
           <source>Recycle Bin</source>
           <target state="new">Geri dönüşüm kutusu</target>
         </trans-unit>
-        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve">
-          <source>Refresh content (this type of folder cannot be auto-refreshed)</source>
+        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="new">İçeriği yenile (bu klasör türü otomatik olarak yenilenemez)</target>
           <note from="MultilingualBuild">Tooltip for refresh button for recycle bin and changes pane</note></trans-unit>
         <trans-unit id="RememberChoice" translate="yes" xml:space="preserve">
@@ -4637,6 +4717,24 @@ Klasörler sıralanamıyor</target>
           <target state="new">Başlangıç</target>
           <note from="MultilingualBuild">Wizard step start the program</note>
         </trans-unit>
+        <trans-unit id="Loading" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Loading...</source>
+  <target state="translated">Yükleniyor...</target>
+</trans-unit>
+        <trans-unit id="DetailsExtension" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Extension</source>
+  <target state="translated">Uzantı</target>
+</trans-unit>
+        <trans-unit id="DetailsTime" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Time</source>
+  <target state="translated">Saat</target>
+          <note from="MultilingualBuild">Clock time shown for a file timestamp.</note>
+  <note from="resx">Clock time shown for a file timestamp.</note>
+</trans-unit>
+        <trans-unit id="DetailsOwner" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Owner</source>
+  <target state="translated">Sahip</target>
+</trans-unit>
       </group>
     </body>
   </file>
@@ -4759,6 +4857,904 @@ Klasörler sıralanamıyor</target>
           <source>Y offset</source>
           <target state="new">Y hizası</target>
         </trans-unit>
+      </group>
+    </body>
+  </file>
+  <file datatype="xml" source-language="en-US" target-language="tr" original="RAPIDRIVE/PROPERTIES/RESOURCESABOUT.RESX" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <body>
+      <group id="RAPIDRIVE/PROPERTIES/RESOURCESABOUT.RESX" datatype="resx">
+        <trans-unit id="ChangesLog" translate="yes" xml:space="preserve">
+        <source>Changes log / release notes</source>
+        <target state="translated">Changes log / release notes</target>
+          <note from="MultilingualBuild">We may end up using only one, both shown for now</note>
+        <note from="resx">We may end up using only one, both shown for now</note>
+      </trans-unit>
+        <trans-unit id="CreditsAndContributors" translate="yes" xml:space="preserve">
+        <source>Credits and contributors</source>
+        <target state="translated">Katkıda bulunanlar</target>
+      </trans-unit>
+        <trans-unit id="DeactivateLicense" translate="yes" xml:space="preserve">
+        <source>Deactivate license</source>
+        <target state="translated">Lisansı bu bilgisayardan kaldır</target>
+      </trans-unit>
+        <trans-unit id="DLG_DeactivateLicenseConfirmation" translate="yes" xml:space="preserve">
+        <source>Are you sure you want to deactivate license? You will need to enter Pro License key to activate it again</source>
+        <target state="translated">Lisansınızı bu bilgisayardan kaldırmak istediğinizden emin misiniz? Tekrar etkinleştirmek için Pro Lisans anahtarını girmeniz gerekecek</target>
+          <note from="MultilingualBuild">NOT USED</note>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
+        <trans-unit id="EduLicense" translate="yes" xml:space="preserve">
+        <source>Educational institution license</source>
+        <target state="translated">Educational institution license</target>
+      </trans-unit>
+        <trans-unit id="Email" translate="yes" xml:space="preserve">
+        <source>Email</source>
+        <target state="translated">E-posta</target>
+      </trans-unit>
+        <trans-unit id="EmailCopiedToClipboard" translate="yes" xml:space="preserve">
+        <source>Email address copied to clipboard</source>
+        <target state="translated">E-posta adresi panoya kopyalandı</target>
+      </trans-unit>
+        <trans-unit id="EnterLicense" translate="yes" xml:space="preserve">
+        <source>Enter license</source>
+        <target state="translated">Lisansı girin</target>
+      </trans-unit>
+        <trans-unit id="ExeLocation" translate="yes" xml:space="preserve">
+        <source>Exe location</source>
+        <target state="translated">Uygulama konumunu aç</target>
+      </trans-unit>
+        <trans-unit id="Forum" translate="yes" xml:space="preserve">
+        <source>Forum</source>
+        <target state="translated">Forum</target>
+      </trans-unit>
+        <trans-unit id="FullVersion" translate="yes" xml:space="preserve">
+        <source>Full version - PRO license</source>
+        <target state="translated">Tam sürüm - Pro lisansı</target>
+          <note from="MultilingualBuild">In about dialog</note>
+        <note from="resx">In about dialog</note>
+      </trans-unit>
+        <trans-unit id="KickstarterBackers" translate="yes" xml:space="preserve">
+        <source>The first version of this program has been funded thanks to these 406 Kickstarter backers (names shown as in the Kickstarter profile):</source>
+        <target state="translated">Bu programın ilk sürümü, aşağıda bulunan 406 Kickstarter destekçisi sayesinde finanse edildi:</target>
+      </trans-unit>
+        <trans-unit id="LicenseAgreement" translate="yes" xml:space="preserve">
+        <source>License Agreement</source>
+        <target state="translated">Lisans Sözleşmesi</target>
+      </trans-unit>
+        <trans-unit id="LicensedTo" translate="yes" xml:space="preserve">
+        <source>Licensed to:</source>
+        <target state="translated">Lisans sahibi:</target>
+          <note from="MultilingualBuild">Future type of named licenses</note>
+        <note from="resx">Future type of named licenses</note>
+      </trans-unit>
+        <trans-unit id="NonCommercialUse" translate="yes" xml:space="preserve">
+        <source>Non-commercial use</source>
+        <target state="translated">Ticari olmayan kullanım</target>
+      </trans-unit>
+        <trans-unit id="OpensWebBrowser" translate="yes" xml:space="preserve">
+        <source>Opens web browser</source>
+        <target state="translated">İnternet tarayıcısını açar</target>
+      </trans-unit>
+        <trans-unit id="ProLicenseRequired" translate="yes" xml:space="preserve">
+        <source>The Pro license is required for commercial use</source>
+        <target state="translated">Ticari kullanım için Pro lisansı gereklidir</target>
+      </trans-unit>
+        <trans-unit id="RateOnMicrosoftStore" translate="yes" xml:space="preserve">
+        <source>Rate on Microsoft Store</source>
+        <target state="translated">Microsoft Store'da Değerlendirin</target>
+      </trans-unit>
+        <trans-unit id="ReadUserManual" translate="yes" xml:space="preserve">
+        <source>Before contacting support, please read the user manual</source>
+        <target state="translated">Destek ile iletişime geçmeden önce lütfen kullanım kılavuzunu okuyun</target>
+      </trans-unit>
+        <trans-unit id="SearchName" translate="yes" xml:space="preserve">
+        <source>Search name</source>
+        <target state="translated">İsim ara</target>
+          <note from="MultilingualBuild">Textbox watermark in about dialog</note>
+        <note from="resx">Textbox watermark in about dialog</note>
+      </trans-unit>
+        <trans-unit id="SettingsLocation" translate="yes" xml:space="preserve">
+        <source>Settings location</source>
+        <target state="translated">Ayarların kaydedildiği konumu aç</target>
+      </trans-unit>
+        <trans-unit id="Shortcuts" translate="yes" xml:space="preserve">
+        <source>Shortcuts</source>
+        <target state="translated">Kısayollar</target>
+      </trans-unit>
+        <trans-unit id="TabAbout" translate="yes" xml:space="preserve">
+        <source>About</source>
+        <target state="translated">Hakkında</target>
+          <note from="MultilingualBuild">AboutWindow Tab</note>
+        <note from="resx">AboutWindow Tab</note>
+      </trans-unit>
+        <trans-unit id="TabBackers" translate="yes" xml:space="preserve">
+        <source>Backers</source>
+        <target state="translated">Destekleyenler</target>
+          <note from="MultilingualBuild">AboutWindow Tab</note>
+        <note from="resx">AboutWindow Tab</note>
+      </trans-unit>
+        <trans-unit id="TabHelp" translate="yes" xml:space="preserve">
+        <source>Help</source>
+        <target state="translated">Yardım</target>
+          <note from="MultilingualBuild">AboutWindow Tab</note>
+        <note from="resx">AboutWindow Tab</note>
+      </trans-unit>
+        <trans-unit id="TabLicenses" translate="yes" xml:space="preserve">
+        <source>Licenses</source>
+        <target state="translated">Lisanslar</target>
+          <note from="MultilingualBuild">AboutWindow Tab</note>
+        <note from="resx">AboutWindow Tab</note>
+      </trans-unit>
+        <trans-unit id="TipShortcutEditor" translate="yes" xml:space="preserve">
+        <source>See Shortcuts Editor in Settings 🡢 Advanced</source>
+        <target state="translated">Kısayolları değiştirmek için Ayarlar 🡢 Gelişmiş kısmından Kısayol Düzenleyici'ye bakın</target>
+          <note from="MultilingualBuild">Copy this arrow</note>
+        <note from="resx">Copy this arrow</note>
+      </trans-unit>
+        <trans-unit id="TransferLicense" translate="yes" xml:space="preserve">
+        <source>Transfer license from another PC</source>
+        <target state="translated">Transfer license from another PC</target>
+      </trans-unit>
+        <trans-unit id="UpgradeToUserBasedLicense" translate="yes" xml:space="preserve">
+        <source>Upgrade to User-based license</source>
+        <target state="translated">Kullanıcı tabanlı lisansa yükseltme</target>
+          <note from="MultilingualBuild">Shown in about dialog for users with Machine-Based license</note>
+        <note from="resx">Shown in about dialog for users with Machine-Based license</note>
+      </trans-unit>
+        <trans-unit id="UserManual" translate="yes" xml:space="preserve">
+        <source>User Manual</source>
+        <target state="translated">Kullanım Kılavuzu</target>
+      </trans-unit>
+        <trans-unit id="UsingDlls" translate="yes" xml:space="preserve">
+        <source>OneCommander uses following DLLs (Libraries)</source>
+        <target state="translated">OneCommander aşağıdaki DLL'leri (Yazılım Kitaplıkları) kullanır</target>
+      </trans-unit>
+        <trans-unit id="Website" translate="yes" xml:space="preserve">
+        <source>Website</source>
+        <target state="translated">İnternet sitesi</target>
+      </trans-unit>
+        <trans-unit id="WindowAbout" translate="yes" xml:space="preserve">
+        <source>About / Help</source>
+        <target state="translated">Hakkında / Yardım</target>
+          <note from="MultilingualBuild">About window title</note>
+        <note from="resx">About window title</note>
+      </trans-unit>
+      </group>
+    </body>
+  </file>
+  <file datatype="xml" source-language="en-US" target-language="tr" original="RAPIDRIVE/PROPERTIES/RESOURCESFILEAUTOMATOR.RESX" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <body>
+      <group id="RAPIDRIVE/PROPERTIES/RESOURCESFILEAUTOMATOR.RESX" datatype="resx">
+        <trans-unit id="AddRule" translate="yes" xml:space="preserve">
+        <source>Add rule</source>
+        <target state="translated">Kural ekle</target>
+          <note from="MultilingualBuild">FA rule</note>
+        <note from="resx">FA rule</note>
+      </trans-unit>
+        <trans-unit id="AddWatermark" translate="yes" xml:space="preserve">
+        <source>Add watermark</source>
+        <target state="translated">Filigran ekle</target>
+          <note from="MultilingualBuild">FA files list watermark</note>
+        <note from="resx">FA files list watermark</note>
+      </trans-unit>
+        <trans-unit id="Cancel" translate="yes" xml:space="preserve">
+        <source>Cancel</source>
+        <target state="translated">İptal</target>
+          <note from="MultilingualBuild">FA button</note>
+        <note from="resx">FA button</note>
+      </trans-unit>
+        <trans-unit id="CaseExtension" translate="yes" xml:space="preserve">
+        <source>Extension letter case</source>
+        <target state="translated">Uzantı harfleri</target>
+      </trans-unit>
+        <trans-unit id="CaseFileName" translate="yes" xml:space="preserve">
+        <source>File name letter case</source>
+        <target state="translated">Dosya adı harfleri</target>
+      </trans-unit>
+        <trans-unit id="ChangeColorProfile" translate="yes" xml:space="preserve">
+        <source>Change Color Profile to</source>
+        <target state="translated">Renk profilini değiştir</target>
+      </trans-unit>
+        <trans-unit id="ChangeDPI" translate="yes" xml:space="preserve">
+        <source>Change DPI to</source>
+        <target state="translated">DPI değiştir</target>
+      </trans-unit>
+        <trans-unit id="ChangeQuality" translate="yes" xml:space="preserve">
+        <source>Change quality</source>
+        <target state="translated">Kalite değiştir</target>
+      </trans-unit>
+        <trans-unit id="Clear" translate="yes" xml:space="preserve">
+        <source>Clear</source>
+        <target state="translated">Temizle</target>
+          <note from="MultilingualBuild">FA button</note>
+        <note from="resx">FA button</note>
+      </trans-unit>
+        <trans-unit id="ColumnDestination" translate="yes" xml:space="preserve">
+        <source>Destination</source>
+        <target state="translated">Hedef</target>
+          <note from="MultilingualBuild">FA Column</note>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ColumnErrors_TT" translate="yes" xml:space="preserve">
+        <source>Number of errors. Click to sort.</source>
+        <target state="translated">Hata sayısı. Sıralamak için tıklayın.</target>
+          <note from="MultilingualBuild">FA Column</note>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ColumnFile" translate="yes" xml:space="preserve">
+        <source>File</source>
+        <target state="translated">Dosya</target>
+          <note from="MultilingualBuild">FA Column</note>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ColumnIsNameValid_TT" translate="yes" xml:space="preserve">
+        <source>Name validity</source>
+        <target state="translated">İsim geçerliliği</target>
+          <note from="MultilingualBuild">FA Column</note>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ColumnNewName" translate="yes" xml:space="preserve">
+        <source>New file name</source>
+        <target state="translated">Yeni dosya adı</target>
+          <note from="MultilingualBuild">FA Column</note>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ColumnOperation" translate="yes" xml:space="preserve">
+        <source>Operation</source>
+        <target state="translated">İşlem</target>
+          <note from="MultilingualBuild">FA Column</note>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ColumnSource" translate="yes" xml:space="preserve">
+        <source>Source</source>
+        <target state="translated">Kaynak</target>
+          <note from="MultilingualBuild">FA Column</note>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ColumnStatus" translate="yes" xml:space="preserve">
+        <source>Status</source>
+        <target state="translated">Durum</target>
+          <note from="MultilingualBuild">FA Column</note>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ConvertHashtag" translate="yes" xml:space="preserve">
+        <source>Convert # into sequential number starting at</source>
+        <target state="translated">"#" karakterlerini sağdaki sayıdan başlayarak ardışık sayılara çevir</target>
+      </trans-unit>
+        <trans-unit id="ConvertHashtag_TT" translate="yes" xml:space="preserve">
+        <source>Tip: To add 4 trailing zeros write #### in rule</source>
+        <target state="translated">Birden fazla # kullanarak sayıların yanına sıfır ekleyebilirsiniz. 0001 için #### gibi</target>
+      </trans-unit>
+        <trans-unit id="DateTimeDay" translate="yes" xml:space="preserve">
+        <source>Day</source>
+        <target state="translated">Gün</target>
+      </trans-unit>
+        <trans-unit id="DateTimeHour" translate="yes" xml:space="preserve">
+        <source>Hour</source>
+        <target state="translated">Saat</target>
+      </trans-unit>
+        <trans-unit id="DateTimeMinute" translate="yes" xml:space="preserve">
+        <source>Minute</source>
+        <target state="translated">Dakika</target>
+      </trans-unit>
+        <trans-unit id="DateTimeMonth" translate="yes" xml:space="preserve">
+        <source>Month</source>
+        <target state="translated">Ay</target>
+      </trans-unit>
+        <trans-unit id="DateTimeYear" translate="yes" xml:space="preserve">
+        <source>Year</source>
+        <target state="translated">Yıl</target>
+      </trans-unit>
+        <trans-unit id="Description" translate="yes" xml:space="preserve">
+        <source>Description</source>
+        <target state="translated">Açıklama</target>
+      </trans-unit>
+        <trans-unit id="DestinationDir" translate="yes" xml:space="preserve">
+        <source>Output folder defined by folder rules</source>
+        <target state="translated">Klasör kuralları tarafından belirlenen çıktı klasörü</target>
+          <note from="MultilingualBuild">FA Tooltip explanation of argument</note>
+        <note from="resx">FA Tooltip explanation of argument</note>
+      </trans-unit>
+        <trans-unit id="DestinationFile" translate="yes" xml:space="preserve">
+        <source>Output filename as result of folder and file rules</source>
+        <target state="translated">Dosya ve klasör kuralları tarafından belirlenen dosya çıktısı adı</target>
+          <note from="MultilingualBuild">FA Tooltip explanation of argument</note>
+        <note from="resx">FA Tooltip explanation of argument</note>
+      </trans-unit>
+        <trans-unit id="DLG_Busy" translate="yes" xml:space="preserve">
+        <source>Please wait operation to finish before adding new items</source>
+        <target state="translated">Lütfen yeni öğeler eklemeden önce işlemin bitmesini bekleyin</target>
+      </trans-unit>
+        <trans-unit id="FileNamingRules" translate="yes" xml:space="preserve">
+        <source>File naming rules</source>
+        <target state="translated">Dosya adlandırma kuralları</target>
+          <note from="MultilingualBuild">FA</note>
+        <note from="resx">FA</note>
+      </trans-unit>
+        <trans-unit id="FolderRules" translate="yes" xml:space="preserve">
+        <source>Destination folder rules</source>
+        <target state="translated">Hedef klasör kuralları</target>
+          <note from="MultilingualBuild">FA</note>
+        <note from="resx">FA</note>
+      </trans-unit>
+        <trans-unit id="FolderSameAsSource" translate="yes" xml:space="preserve">
+        <source>Same as source folder</source>
+        <target state="translated">Kaynak klasörle aynı</target>
+      </trans-unit>
+        <trans-unit id="ForcedExtension" translate="yes" xml:space="preserve">
+        <source>Forced new file extension</source>
+        <target state="translated">Dosya uzantısını değiştir</target>
+          <note from="MultilingualBuild">FA</note>
+        <note from="resx">FA</note>
+      </trans-unit>
+        <trans-unit id="ForcedExtension_TT" translate="yes" xml:space="preserve">
+        <source>Leave blank to keep the original extension</source>
+        <target state="translated">Mevcut uzantının kalması için boş bırakın</target>
+          <note from="MultilingualBuild">FA</note>
+        <note from="resx">FA</note>
+      </trans-unit>
+        <trans-unit id="HeaderNaming" translate="yes" xml:space="preserve">
+        <source>Naming</source>
+        <target state="translated">Adlandırma</target>
+          <note from="MultilingualBuild">FA control group header</note>
+        <note from="resx">FA control group header</note>
+      </trans-unit>
+        <trans-unit id="HeaderOperation" translate="yes" xml:space="preserve">
+        <source>Operation</source>
+        <target state="translated">İşlem</target>
+      </trans-unit>
+        <trans-unit id="IgnoreCase" translate="yes" xml:space="preserve">
+        <source>Ignore case</source>
+        <target state="translated">Büyük/küçük harfi yoksay</target>
+      </trans-unit>
+        <trans-unit id="InvalidRegExSyntax" translate="yes" xml:space="preserve">
+        <source>Invalid RegEx syntax</source>
+        <target state="translated">Geçersiz RegEx sözdizimi</target>
+      </trans-unit>
+        <trans-unit id="Lowercase" translate="yes" xml:space="preserve">
+        <source>lowercase</source>
+        <target state="translated">küçük harf</target>
+      </trans-unit>
+        <trans-unit id="MSG_FileAlreadyExists" translate="yes" xml:space="preserve">
+        <source>File with this name already exists</source>
+        <target state="translated">Bu ada sahip dosya zaten var</target>
+      </trans-unit>
+        <trans-unit id="MSG_FileNameConflict" translate="yes" xml:space="preserve">
+        <source>File name conflict</source>
+        <target state="translated">Dosya adı çakışması</target>
+          <note from="MultilingualBuild">Another file name exists with this name (for Automator rename)</note>
+        <note from="resx">Another file name exists with this name (for Automator rename)</note>
+      </trans-unit>
+        <trans-unit id="MSG_FileNameConflict2" translate="yes" xml:space="preserve">
+        <source>Another file will get the same name (check file name rules)</source>
+        <target state="translated">Başka bir dosya aynı şekilde yeniden adlandırılacaktır, dosya adı kurallarını kontrol edin</target>
+      </trans-unit>
+        <trans-unit id="MSG_FileNameInvalidCharacters" translate="yes" xml:space="preserve">
+        <source>File contains invalid characters</source>
+        <target state="translated">Dosya geçersiz karakterler içeriyor</target>
+      </trans-unit>
+        <trans-unit id="MSG_FolderNameInvalidCharacters" translate="yes" xml:space="preserve">
+        <source>Folder name contains invalid characters</source>
+        <target state="translated">Klasör adı geçersiz karakterler içeriyor</target>
+      </trans-unit>
+        <trans-unit id="MSG_NotImage" translate="yes" xml:space="preserve">
+        <source>Not image</source>
+        <target state="translated">Görsel değil</target>
+      </trans-unit>
+        <trans-unit id="MSG_Processing" translate="yes" xml:space="preserve">
+        <source>Processing...</source>
+        <target state="translated">İşleniyor...</target>
+      </trans-unit>
+        <trans-unit id="MSG_RunningScript" translate="yes" xml:space="preserve">
+        <source>Running script...</source>
+        <target state="translated">Komut dosyası çalıştırılıyor...</target>
+      </trans-unit>
+        <trans-unit id="MSG_RunScript" translate="yes" xml:space="preserve">
+        <source>Run script</source>
+        <target state="translated">Komut dosyasını çalıştır</target>
+      </trans-unit>
+        <trans-unit id="MSG_SameName" translate="yes" xml:space="preserve">
+        <source>Same name</source>
+        <target state="translated">Aynı isim</target>
+      </trans-unit>
+        <trans-unit id="OperationConvert" translate="yes" xml:space="preserve">
+        <source>Convert to</source>
+        <target state="translated">Şuna dönüştür</target>
+          <note from="MultilingualBuild">FA operation Convert to JPG</note>
+        <note from="resx">FA operation Convert to JPG</note>
+      </trans-unit>
+        <trans-unit id="OperationRename" translate="yes" xml:space="preserve">
+        <source>Rename</source>
+        <target state="translated">Yeniden Adlandır</target>
+          <note from="MultilingualBuild">FA operation rename</note>
+        <note from="resx">FA operation rename</note>
+      </trans-unit>
+        <trans-unit id="OperationRunScript" translate="yes" xml:space="preserve">
+        <source>Run script</source>
+        <target state="translated">Komut dosyası çalıştır</target>
+          <note from="MultilingualBuild">FA operation Run script operation</note>
+        <note from="resx">FA operation Run script operation</note>
+      </trans-unit>
+        <trans-unit id="ParentName" translate="yes" xml:space="preserve">
+        <source>Parent folder name</source>
+        <target state="translated">Üst klasör adı</target>
+          <note from="MultilingualBuild">FA Tooltip explanation of argument</note>
+        <note from="resx">FA Tooltip explanation of argument</note>
+      </trans-unit>
+        <trans-unit id="Presets" translate="yes" xml:space="preserve">
+        <source>Presets</source>
+        <target state="translated">Hazır ayarlar</target>
+      </trans-unit>
+        <trans-unit id="Preview" translate="yes" xml:space="preserve">
+        <source>Preview</source>
+        <target state="translated">Ön izleme</target>
+          <note from="MultilingualBuild">FA button</note>
+        <note from="resx">FA button</note>
+      </trans-unit>
+        <trans-unit id="Process" translate="yes" xml:space="preserve">
+        <source>Process</source>
+        <target state="translated">İşlem</target>
+          <note from="MultilingualBuild">FA button</note>
+        <note from="resx">FA button</note>
+      </trans-unit>
+        <trans-unit id="RegExEndOfString" translate="yes" xml:space="preserve">
+        <source>End of string</source>
+        <target state="translated">Dizenin sonu</target>
+          <note from="MultilingualBuild">FA - in Regex tooltip</note>
+        <note from="resx">FA - in Regex tooltip</note>
+      </trans-unit>
+        <trans-unit id="RegExMatchNumbers" translate="yes" xml:space="preserve">
+        <source>Match numbers</source>
+        <target state="translated">Rakamlar</target>
+          <note from="MultilingualBuild">FA - in Regex tooltip</note>
+        <note from="resx">FA - in Regex tooltip</note>
+      </trans-unit>
+        <trans-unit id="RegExMatchWord" translate="yes" xml:space="preserve">
+        <source>Match word</source>
+        <target state="translated">Karakterler</target>
+          <note from="MultilingualBuild">FA - in Regex tooltip</note>
+        <note from="resx">FA - in Regex tooltip</note>
+      </trans-unit>
+        <trans-unit id="RegExReplacePattern" translate="yes" xml:space="preserve">
+        <source>Replace pattern</source>
+        <target state="translated">Değiştirme biçimi</target>
+          <note from="MultilingualBuild">FA - in Regex tooltip (NOT USED)</note>
+        <note from="resx">FA - in Regex tooltip (NOT USED)</note>
+      </trans-unit>
+        <trans-unit id="RegExStartOfString" translate="yes" xml:space="preserve">
+        <source>Start of string</source>
+        <target state="translated">Dizenin başı</target>
+          <note from="MultilingualBuild">FA - in Regex tooltip</note>
+        <note from="resx">FA - in Regex tooltip</note>
+      </trans-unit>
+        <trans-unit id="RegExWordToReplace" translate="yes" xml:space="preserve">
+        <source>Word to replace or RegEx pattern</source>
+        <target state="translated">Değiştirilecek kelime veya RegEx ifadesi</target>
+          <note from="MultilingualBuild">FA - in Regex tooltip</note>
+        <note from="resx">FA - in Regex tooltip</note>
+      </trans-unit>
+        <trans-unit id="ReplaceInvalidChars" translate="yes" xml:space="preserve">
+        <source>Replace invalid characters with</source>
+        <target state="translated">Geçersiz karakterleri şununla değiştir</target>
+          <note from="MultilingualBuild">FA - follows with textbox</note>
+        <note from="resx">FA - follows with textbox</note>
+      </trans-unit>
+        <trans-unit id="Resize" translate="yes" xml:space="preserve">
+        <source>Resize</source>
+        <target state="translated">Yeniden yükle</target>
+      </trans-unit>
+        <trans-unit id="ResizeFilter" translate="yes" xml:space="preserve">
+        <source>Resize filter</source>
+        <target state="translated">Yeniden boyutlandırma filtresi</target>
+          <note from="MultilingualBuild">FA; as in image interpolation filter</note>
+        <note from="resx">FA; as in image interpolation filter</note>
+      </trans-unit>
+        <trans-unit id="ResizeInterpolation" translate="yes" xml:space="preserve">
+        <source>Resize interpolation</source>
+        <target state="translated">Yeniden boyutlandırma enterpolasyonu</target>
+      </trans-unit>
+        <trans-unit id="ResizeModeFitWithin" translate="yes" xml:space="preserve">
+        <source>Fit within</source>
+        <target state="translated">Sığdır</target>
+          <note from="MultilingualBuild">Resizing mode</note>
+        <note from="resx">Resizing mode</note>
+      </trans-unit>
+        <trans-unit id="ResizeModeFixedHeight" translate="yes" xml:space="preserve">
+        <source>Fixed height</source>
+        <target state="translated">Sabit yükseklik</target>
+          <note from="MultilingualBuild">Resizing mode</note>
+        <note from="resx">Resizing mode</note>
+      </trans-unit>
+        <trans-unit id="ResizeModeFixedWidth" translate="yes" xml:space="preserve">
+        <source>Fixed width</source>
+        <target state="translated">Sabit genişlik</target>
+          <note from="MultilingualBuild">Resizing mode</note>
+        <note from="resx">Resizing mode</note>
+      </trans-unit>
+        <trans-unit id="ResizeModeMinimumSize" translate="yes" xml:space="preserve">
+        <source>Minimum size</source>
+        <target state="translated">En küçük boyut</target>
+          <note from="MultilingualBuild">Resizing mode</note>
+        <note from="resx">Resizing mode</note>
+      </trans-unit>
+        <trans-unit id="ResizeMoreOptions" translate="yes" xml:space="preserve">
+        <source>More options</source>
+        <target state="translated">Daha fazla seçenek</target>
+          <note from="MultilingualBuild">Button to revel more resizing options</note>
+        <note from="resx">Button to revel more resizing options</note>
+      </trans-unit>
+        <trans-unit id="ResizeShrinkOnly" translate="yes" xml:space="preserve">
+        <source>Shrink only</source>
+        <target state="translated">Yalnızca küçült</target>
+          <note from="MultilingualBuild">Checkbox to only make images smaller</note>
+        <note from="resx">Checkbox to only make images smaller</note>
+      </trans-unit>
+        <trans-unit id="Result_Done" translate="yes" xml:space="preserve">
+        <source>Done</source>
+        <target state="translated">Bitti</target>
+          <note from="MultilingualBuild">Status or operation that is finished</note>
+        <note from="resx">Status or operation that is finished</note>
+      </trans-unit>
+        <trans-unit id="Result_OperationError" translate="yes" xml:space="preserve">
+        <source>Error performing operation</source>
+        <target state="translated">İşlem gerçekleştirilirken sorun çıktı</target>
+          <note from="MultilingualBuild">Status or operation</note>
+        <note from="resx">Status or operation</note>
+      </trans-unit>
+        <trans-unit id="Result_TaskCancelled" translate="yes" xml:space="preserve">
+        <source>Task cancelled</source>
+        <target state="translated">İşlem iptal edildi</target>
+          <note from="MultilingualBuild">Status or operation</note>
+        <note from="resx">Status or operation</note>
+      </trans-unit>
+        <trans-unit id="Rotate" translate="yes" xml:space="preserve">
+        <source>Rotate</source>
+        <target state="translated">Döndür</target>
+      </trans-unit>
+        <trans-unit id="RuleReplace" translate="yes" xml:space="preserve">
+        <source>Replace</source>
+        <target state="translated">Değiştir</target>
+          <note from="MultilingualBuild">FA rule type</note>
+        <note from="resx">FA rule type</note>
+      </trans-unit>
+        <trans-unit id="RuleTypeDocument" translate="yes" xml:space="preserve">
+        <source>Document</source>
+        <target state="translated">Belge</target>
+          <note from="MultilingualBuild">FA rule type</note>
+        <note from="resx">FA rule type</note>
+      </trans-unit>
+        <trans-unit id="RuleTypeImage" translate="yes" xml:space="preserve">
+        <source>Image</source>
+        <target state="translated">Görsel</target>
+          <note from="MultilingualBuild">FA rule type</note>
+        <note from="resx">FA rule type</note>
+      </trans-unit>
+        <trans-unit id="RuleTypeSimple" translate="yes" xml:space="preserve">
+        <source>Simple</source>
+        <target state="translated">Temel</target>
+          <note from="MultilingualBuild">FA rule type</note>
+        <note from="resx">FA rule type</note>
+      </trans-unit>
+        <trans-unit id="RuleTypeVideo" translate="yes" xml:space="preserve">
+        <source>Video</source>
+        <target state="translated">Görüntü</target>
+          <note from="MultilingualBuild">FA rule type</note>
+        <note from="resx">FA rule type</note>
+      </trans-unit>
+        <trans-unit id="ScriptOptions" translate="yes" xml:space="preserve">
+        <source>Script Options</source>
+        <target state="translated">Komut seçenekleri</target>
+      </trans-unit>
+        <trans-unit id="ScriptShowInStatus" translate="yes" xml:space="preserve">
+        <source>Show shell output in Status area (otherwise CMD window will open)</source>
+        <target state="translated">Durum alanında komut çıktısını göster (aksi takdirde CMD penceresi açılır)</target>
+          <note from="MultilingualBuild">Checkbox text</note>
+        <note from="resx">Checkbox text</note>
+      </trans-unit>
+        <trans-unit id="ScriptShowInStatus_TT" translate="yes" xml:space="preserve">
+        <source>Uncheck if you want it to be cancelable. Press Ctrl+C in CMD window to cancel operation</source>
+        <target state="translated">İptal edilemez olması için işaretleyin. Açılan CMD penceresindeki işlemi iptal etmek için CTRL + C tuşlarına basın</target>
+          <note from="MultilingualBuild">Checkbox text tooltip</note>
+        <note from="resx">Checkbox text tooltip</note>
+      </trans-unit>
+        <trans-unit id="ShowSourceAndDestColumns" translate="yes" xml:space="preserve">
+        <source>Show Source and Destination columns in the files list</source>
+        <target state="translated">Dosya listesinde kaynak ve hedef sütunlarını göster</target>
+          <note from="MultilingualBuild">Checkbox text</note>
+        <note from="resx">Checkbox text</note>
+      </trans-unit>
+        <trans-unit id="SourceDir" translate="yes" xml:space="preserve">
+        <source>Source folder of the file</source>
+        <target state="translated">Dosyanın kaynak klasörü</target>
+          <note from="MultilingualBuild">FA Tooltip explanation of argument</note>
+        <note from="resx">FA Tooltip explanation of argument</note>
+      </trans-unit>
+        <trans-unit id="SourceFile" translate="yes" xml:space="preserve">
+        <source>Full path to file</source>
+        <target state="translated">Dosyanın tam dizini</target>
+          <note from="MultilingualBuild">FA Tooltip explanation of argument</note>
+        <note from="resx">FA Tooltip explanation of argument</note>
+      </trans-unit>
+        <trans-unit id="TT_Example" translate="yes" xml:space="preserve">
+        <source>Example</source>
+        <target state="translated">Örnek</target>
+          <note from="MultilingualBuild">Tooltip as in Example: File Name</note>
+        <note from="resx">Tooltip as in Example: File Name</note>
+      </trans-unit>
+        <trans-unit id="TT_ExampleOutput" translate="yes" xml:space="preserve">
+        <source>Out</source>
+        <target state="translated">Çıktı</target>
+          <note from="MultilingualBuild">Tooltip as in Out: File Name</note>
+        <note from="resx">Tooltip as in Out: File Name</note>
+      </trans-unit>
+        <trans-unit id="TT_OriginalFilename" translate="yes" xml:space="preserve">
+        <source>Original filename</source>
+        <target state="translated">Dosyanın asıl adı</target>
+      </trans-unit>
+        <trans-unit id="TT_PreviousRuleOutput" translate="yes" xml:space="preserve">
+        <source>Output from previous rule</source>
+        <target state="translated">Önceki kuralın çıktısı</target>
+      </trans-unit>
+        <trans-unit id="TT_SequentialNumber" translate="yes" xml:space="preserve">
+        <source>Seqential number</source>
+        <target state="translated">Ardışık sayı</target>
+      </trans-unit>
+        <trans-unit id="Unchanged" translate="yes" xml:space="preserve">
+        <source>Unchanged</source>
+        <target state="translated">Değiştirme</target>
+          <note from="MultilingualBuild">Option in dropdown</note>
+        <note from="resx">Option in dropdown</note>
+      </trans-unit>
+        <trans-unit id="Uppercase" translate="yes" xml:space="preserve">
+        <source>UPPERCASE</source>
+        <target state="translated">BÜYÜK HARF</target>
+      </trans-unit>
+        <trans-unit id="Watermark_DragFilesHereOrPaste" translate="yes" xml:space="preserve">
+        <source>Drag files here or paste with Ctrl+V</source>
+        <target state="translated">Dosyaları buraya sürükleyip bırakın veya CTRL + V ile yapıştırın</target>
+      </trans-unit>
+      </group>
+    </body>
+  </file>
+  <file datatype="xml" source-language="en-US" target-language="tr" original="RAPIDRIVE/PROPERTIES/RESOURCESLICENSING.RESX" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <body>
+      <group id="RAPIDRIVE/PROPERTIES/RESOURCESLICENSING.RESX" datatype="resx">
+        <trans-unit id="AlreadyPurchased" translate="yes" xml:space="preserve">
+        <source>Already purchased?</source>
+        <target state="translated">Zaten satın aldınız mı?</target>
+      </trans-unit>
+        <trans-unit id="AnonymizedHardwareID" translate="yes" xml:space="preserve">
+        <source>Machine ID:</source>
+        <target state="translated">Makine Kimliği:</target>
+      </trans-unit>
+        <trans-unit id="AnonymizedHardwareIDCopy" translate="yes" xml:space="preserve">
+        <source>Click to copy Hardware ID to clipboard and open OneCommander.com</source>
+        <target state="translated">Makine kimliğini panoya kopyalamak ve OneCommander.com adresini açmak için tıklayın</target>
+          <note from="MultilingualBuild">NOT USED</note>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
+        <trans-unit id="AnonymizedHardwareIDGenerating" translate="yes" xml:space="preserve">
+        <source>Generating Anonymized Machine ID... </source>
+        <target state="translated">Anonimleştirilmiş Makine Kimliği Oluşturuluyor... </target>
+      </trans-unit>
+        <trans-unit id="DLG_LicenseCodeWrong" translate="yes" xml:space="preserve">
+        <source>The entered license key doesn't match this Machine ID. If you have purchased Pro license for another machine and would like to move it to this one, reply to the original purchase confirmation email and include the Machine ID from above.</source>
+        <target state="translated">Girilen lisans anahtarı bu Makine Kimliği ile eşleşmiyor. Başka bir makine için Pro lisansı satın aldıysanız ve bu makineye taşımak istiyorsanız, satın alma onayı e-postasını bulun ve e-postaya yanıt olarak yukarıdaki Makine Kimliğini gönderin.</target>
+      </trans-unit>
+        <trans-unit id="DLG_ThankYou" translate="yes" xml:space="preserve">
+        <source>Thank you for the purchase and supporting program development. Please restart the program to enable all features</source>
+        <target state="translated">Satın aldığınız ve programın gelişimini desteklediğiniz için teşekkür ederiz. Tüm özellikleri etkinleştirmek için lütfen programı yeniden başlatın.</target>
+      </trans-unit>
+        <trans-unit id="GetMSI" translate="yes" xml:space="preserve">
+        <source>Get Pro license without Microsoft account</source>
+        <target state="translated">Microsoft hesabı olmadan Pro lisansı alın</target>
+      </trans-unit>
+        <trans-unit id="GetOnMicrosoftStore" translate="yes" xml:space="preserve">
+        <source>Get it on Microsoft Store</source>
+        <target state="translated">Microsoft Store'dan edinin</target>
+      </trans-unit>
+        <trans-unit id="LicenseCode" translate="yes" xml:space="preserve">
+        <source>License key:</source>
+        <target state="translated">Lisans anahtarı:</target>
+      </trans-unit>
+        <trans-unit id="LicenseCodeWrong" translate="yes" xml:space="preserve">
+        <source>Wrong license length</source>
+        <target state="translated">Lisans uzunluğu yanlış</target>
+      </trans-unit>
+        <trans-unit id="LicenseSiteOpenError" translate="yes" xml:space="preserve">
+        <source>Couldn't open website. Open manually in web browser</source>
+        <target state="translated">İnternet sitesi açılamadı. Siteyi tarayıcınıza el ile girmeyi deneyin</target>
+      </trans-unit>
+        <trans-unit id="LicenseSiteOpenError2" translate="yes" xml:space="preserve">
+        <source>Windows refused to open default web browser to https://onecommander.com/license.html. Please open web browser manually and paste the Machine ID (it is already copied on the clipboard and ready to paste)</source>
+        <target state="translated">Varsayılan tarayıcınız ile lisans sitesi açılamadı. Lütfen tarayıcınızı açıp panonuza kopyalanan ve makine kimliğinizi içeren bağlantıyı yapıştırın</target>
+      </trans-unit>
+        <trans-unit id="MoreOptions" translate="yes" xml:space="preserve">
+        <source>More options</source>
+        <target state="translated">Diğer seçenekler</target>
+      </trans-unit>
+        <trans-unit id="NetworkError" translate="yes" xml:space="preserve">
+        <source>Network error</source>
+        <target state="translated">Ağ hatası</target>
+      </trans-unit>
+        <trans-unit id="PortableLicenseInfo" translate="yes" xml:space="preserve">
+        <source>The license is valid for this computer only</source>
+        <target state="translated">Lisans yalnızca bu bilgisayar için geçerlidir</target>
+          <note from="MultilingualBuild">NOT USED</note>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
+        <trans-unit id="ProLicenseInfo" translate="yes" xml:space="preserve">
+        <source>OneCommander is free for HOME use with a limited features set.
+
+For commercial use, the PRO license is required, regardless if the user needs these additional features (labeled with PRO in Settings).</source>
+        <target state="needs-review-translation">OneCommander, bazı özellikleri kısıtlı haliyle kişisel kullanıma açık ve ücretsizdir.
+
+Herhangi bir şekilde Ticari kullanımı veya tüm özelliklerin açılması için Pro lisans gereklidir.</target>
+      </trans-unit>
+        <trans-unit id="PurchaseOnWebsite" translate="yes" xml:space="preserve">
+        <source>Purchase on OneCommander.com</source>
+        <target state="translated">OneCommander.com adresinden satın alın</target>
+      </trans-unit>
+        <trans-unit id="PurchaseStepsPart1" translate="yes" xml:space="preserve">
+        <source>1. Using the above button open the purchase page and paste the Hardware ID (it should already be on clipboard) and enter your email
+2. After completing the purchase, you should receive an automatic email with activation code (check spam also)
+3. Paste the license from the email into the field below</source>
+        <target state="needs-review-translation">1. Yukarıdaki tuşu kullanarak satın alma sayfasını açın ve Donanım Kimliğini yapıştırın (panonuza kopyalanmıştır) ve e-postanızı girin
+2. Satın alma işlemini tamamladıktan sonra, lisans anahtarınızı içeren bir e-posta alacaksınız (e-posta adresinizdeki Spam ve Gereksiz klasörlerinizi kontrol etmeyi unutmayın)
+3. E-postadaki lisans anahtarını aşağıdaki alana yapıştırın</target>
+          <note from="MultilingualBuild">NOT USED</note>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
+        <trans-unit id="PurchaseStepsPart2" translate="yes" xml:space="preserve">
+        <source>4. Restart program to activate all features</source>
+        <target state="translated">4. Programı yeniden başlatın</target>
+          <note from="MultilingualBuild">NOT USED</note>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
+        <trans-unit id="StoreErrorChecking" translate="yes" xml:space="preserve">
+        <source>Error checking Microsoft Store</source>
+        <target state="translated">Microsoft Store kontrol edilirken sorun çıktı</target>
+      </trans-unit>
+        <trans-unit id="StoreLicenseInfo" translate="yes" xml:space="preserve">
+        <source>Before making a purchase, please make sure you are signed into Microsoft Store with an account that you'd like to associate with this purchase, so you can reinstall it in the future and on additional computers with the same account.
+
+The license will be valid for up to 10 computers used with the same Microsoft Account (as defined in Microsoft Store policy)</source>
+        <target state="needs-review-translation">Satın alma işlemi yapmadan önce, Microsoft Store'da bu satın alma işlemiyle ilişkilendirmek istediğiniz bir hesapla oturum açtığınızdan emin olun, böylece lisansınızı gelecekte aynı hesaba sahip başka bilgisayarlara yeniden yükleyebilirsiniz.
+
+Lisans, aynı Microsoft Hesabı ile kullanılan en fazla 10 bilgisayar için geçerli olacaktır (Microsoft Store ilkesinde tanımlandığı gibi)</target>
+      </trans-unit>
+        <trans-unit id="StoreLicenseRequired" translate="yes" xml:space="preserve">
+        <source>Pro license is required to use in a commercial setting.[NEWLINE]Please test it for a couple of days but if you find the program useful please purchase the license from the Microsoft Store (through About dialog)</source>
+        <target state="translated">Ticari kullanım için Pro lisansı gereklidir.[NEWLINE]Lütfen programı satın almadan önce deneyin ve işinize yarayacağınızı düşünüyorsanız lütfen Microsoft Store üzerinden (programın Hakkında diyaloğundan) satın alın</target>
+      </trans-unit>
+        <trans-unit id="StoreNoValidLicenseFound" translate="yes" xml:space="preserve">
+        <source>Couldn't find a valid license with the current Microsoft account. Please check your email for the original purchase receipt and then click the button below to log into the same account that was used to purchase the license.</source>
+        <target state="translated">Mevcut Microsoft hesabına bağlı geçerli bir lisans bulunamadı. Orijinal satın alma makbuzunuzun gönderildiği e-posta adresini kontrol edin ve aşağıdaki tuşa basarak aynı hesaba giriş yapın.</target>
+      </trans-unit>
+        <trans-unit id="StoreOpen" translate="yes" xml:space="preserve">
+        <source>Connect to Microsoft Store</source>
+        <target state="translated">Microsoft Store'u aç</target>
+      </trans-unit>
+        <trans-unit id="StorePleaseWait" translate="yes" xml:space="preserve">
+        <source>Please wait for the Microsoft Store...</source>
+        <target state="translated">Microsoft Store'u bekleniyor...</target>
+      </trans-unit>
+        <trans-unit id="StorePurchaseVerified" translate="yes" xml:space="preserve">
+        <source>Existing purchase verified. Please restart program to unlock all features.</source>
+        <target state="translated">Mevcut satın alma doğrulandı. Tüm özelliklerin kilidini açmak için lütfen programı yeniden başlatın.</target>
+      </trans-unit>
+        <trans-unit id="StoreStatusPurchaseNotComplete" translate="yes" xml:space="preserve">
+        <source>The purchase did not complete. You can complete the purchase anytime Microsoft Store is available.</source>
+        <target state="translated">Satın alma işlemi tamamlanmadı. İşlemi istediğiniz zaman tamamlayabilirsiniz.</target>
+      </trans-unit>
+        <trans-unit id="TransferLicenseNotice" translate="yes" xml:space="preserve">
+        <source>Machine-based licenses are being discontinued. If your license was purchased less than [BOLD]1 year ago[/BOLD], you can transfer it by replying to the licensing email with Machine ID shown below. [NEWLINE]For a permanent option, upgrade to a lifetime user-based license by covering the price difference. Contact support or use the link "{0}" in the "About" dialog of the licensed machine to upgrade.</source>
+        <target state="translated">Machine-based licenses are being discontinued. If your license was purchased less than [BOLD]1 year ago[/BOLD], you can transfer it by replying to the licensing email with Machine ID shown below. [NEWLINE]For a permanent option, upgrade to a lifetime user-based license by covering the price difference. Contact support or use the link "{0}" in the "About" dialog of the licensed machine to upgrade.</target>
+      </trans-unit>
+        <trans-unit id="VolumeLicenseInfo" translate="yes" xml:space="preserve">
+        <source>Volume licenses (10+) available if purchased for domain:</source>
+        <target state="translated">Toplu lisanslar (10+) etki alanı için satın alınırsa kullanılabilir:</target>
+          <note from="MultilingualBuild">NOT USED</note>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
+      </group>
+    </body>
+  </file>
+  <file datatype="xml" source-language="en-US" target-language="tr" original="RAPIDRIVE/PROPERTIES/RESOURCESSHORTCUTS.RESX" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <body>
+      <group id="RAPIDRIVE/PROPERTIES/RESOURCESSHORTCUTS.RESX" datatype="resx">
+        <trans-unit id="CloseTab" translate="yes" xml:space="preserve">
+        <source>Close current tab</source>
+        <target state="translated">Mevcut sekmeyi kapat</target>
+      </trans-unit>
+        <trans-unit id="CopyFolderPath" translate="yes" xml:space="preserve">
+        <source>Copy full path of the currently opened folder to Windows Clipboard</source>
+        <target state="translated">Açık klasörün tam dizinini panoya kopyala</target>
+      </trans-unit>
+        <trans-unit id="DLG_ShortcutsSaved" translate="yes" xml:space="preserve">
+        <source>Shortcuts saved in {0}.</source>
+        <target state="translated">Kısayollar {0} konumuna kaydedildi.</target>
+      </trans-unit>
+        <trans-unit id="DLG_ShortcutsSavingFailed" translate="yes" xml:space="preserve">
+        <source>Not saved. [NEWLINE]Conflicting shortcuts detected. [NEWLINE]Fix all conflicts (see 'Conflict with' column) and then try saving again.</source>
+        <target state="translated">Kaydedilmedi. [NEWLINE]Kısayol çakışması algılandı. [NEWLINE]Tüm çakışmaları düzeltin (Çakışmalar sütununa bakın) ve tekrar kaydetmeyi deneyin.</target>
+      </trans-unit>
+        <trans-unit id="DLG_YN_SaveShortcuts" translate="yes" xml:space="preserve">
+        <source>Save and enable custom shortcuts?</source>
+        <target state="translated">Özel kısayollar kaydedilsin ve etkinleştirilsin mi?</target>
+      </trans-unit>
+        <trans-unit id="Duplicate" translate="yes" xml:space="preserve">
+        <source>Duplicate file</source>
+        <target state="translated">Yinelenen dosya</target>
+      </trans-unit>
+        <trans-unit id="FileProperties" translate="yes" xml:space="preserve">
+        <source>Open Windows file info/properties dialog</source>
+        <target state="translated">Dosya bilgilerini aç</target>
+      </trans-unit>
+        <trans-unit id="FocusOtherBrowser" translate="yes" xml:space="preserve">
+        <source>Switch focus between browsers</source>
+        <target state="translated">Odaklanan dosya gezgini penceresini değiştir</target>
+      </trans-unit>
+        <trans-unit id="MoveWindowToCenter" translate="yes" xml:space="preserve">
+        <source>Move window to center of screen</source>
+        <target state="translated">Pencereyi ekranın ortasına taşı</target>
+      </trans-unit>
+        <trans-unit id="NewTabFromClipboard" translate="yes" xml:space="preserve">
+        <source>Create New Tab from a Clipboard path</source>
+        <target state="translated">Panodaki dizini yeni sekmede aç</target>
+      </trans-unit>
+        <trans-unit id="OpenCMD" translate="yes" xml:space="preserve">
+        <source>Open default command line shell</source>
+        <target state="translated">Varsayılan komut satırını aç</target>
+      </trans-unit>
+        <trans-unit id="OpenCMDElevated" translate="yes" xml:space="preserve">
+        <source>Open default command line shell elevated</source>
+        <target state="translated">Varsayılan komut satırını yönetici yetkileriyle aç</target>
+      </trans-unit>
+        <trans-unit id="OpenContextMenu" translate="yes" xml:space="preserve">
+        <source>Open shell context menu</source>
+        <target state="translated">Bağlam menüsünü aç</target>
+      </trans-unit>
+        <trans-unit id="PreviewCommand" translate="yes" xml:space="preserve">
+        <source>Preview file in a separate window</source>
+        <target state="translated">Dosyayı ayrı bir pencerede önizle</target>
+      </trans-unit>
+        <trans-unit id="QuickTag" translate="yes" xml:space="preserve">
+        <source>Quick tag/untag selection</source>
+        <target state="translated">Seçilenleri etiketle/etiketini kaldır</target>
+      </trans-unit>
+        <trans-unit id="Search" translate="yes" xml:space="preserve">
+        <source>Open search window</source>
+        <target state="translated">Arama penceresini aç</target>
+      </trans-unit>
+        <trans-unit id="ShortcutsEditorTips" translate="yes" xml:space="preserve">
+        <source>Keys labeled with OEM are keyboard/language specific</source>
+        <target state="translated">OEM ile belirtilen tuşlar klavyeye/dile özeldir</target>
+      </trans-unit>
+        <trans-unit id="Tag" translate="yes" xml:space="preserve">
+        <source>Tag selected items</source>
+        <target state="translated">Seçili öğeleri etiketle</target>
+      </trans-unit>
+        <trans-unit id="ToggleHidden" translate="yes" xml:space="preserve">
+        <source>Toggle hidden files</source>
+        <target state="translated">Gizli dosyaları göster/gizle</target>
+      </trans-unit>
+        <trans-unit id="ToggleNotifications" translate="yes" xml:space="preserve">
+        <source>Open/Close notifications panel. Usually Shift + key under Esc</source>
+        <target state="translated">Bildirim panelini aç/kapat. Shift + " veya é (ESC'nin altındaki tuş)</target>
+      </trans-unit>
+        <trans-unit id="TogglePreviewPane" translate="yes" xml:space="preserve">
+        <source>Toggle visibility of preview pane (not preview window)</source>
+        <target state="translated">Önizleme çubuğunu göster/gizle</target>
+      </trans-unit>
+        <trans-unit id="ToggleSecondBrowser" translate="yes" xml:space="preserve">
+        <source>Toggle visibility of second browser pane</source>
+        <target state="translated">İkinci dosya gezgininin görünürlüğünü aç/kapat</target>
+      </trans-unit>
+        <trans-unit id="ToggleSidebarPane" translate="yes" xml:space="preserve">
+        <source>Toggle visibility of sidebar pane</source>
+        <target state="translated">Kenar çubuğunun görünürlüğünü aç/kapat</target>
+      </trans-unit>
       </group>
     </body>
   </file>

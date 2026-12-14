@@ -645,8 +645,8 @@ Drag moves if the same drive, otherwise copies. Ctrl+Drag to copy if the same dr
           <source>File operations handler</source>
           <target state="new"></target>
         </trans-unit>
-        <trans-unit id="FileOperationsHandlerInfo" translate="yes" xml:space="preserve">
-          <source>Choice between default (Explorer), TeraCopy (must be already installed), and Taskmaster (New)</source>
+        <trans-unit id="FileOperationsHandlerInfo" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Choice between Explorer, TeraCopy (must be already installed), and Taskmaster (default)</source>
           <target state="new"></target>
           <note from="MultilingualBuild">Taskmaster is the name of new OC file operations manager; don't translate</note></trans-unit>
         <trans-unit id="FileSizeMB_TT" translate="yes" xml:space="preserve">
@@ -886,8 +886,8 @@ Program restart required</source>
           <source>Hotkey action</source>
           <target state="new"></target>
         </trans-unit>
-        <trans-unit id="HotkeySuggestion" translate="yes" xml:space="preserve">
-          <source>To open program even when not running, pin as the first item on taskbar and use Win+1 to open</source>
+        <trans-unit id="HotkeySuggestion" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Win+1  Launches or opens OneCommander if it's pinned as first icon on the taskbar</source>
           <target state="new"></target>
         </trans-unit>
         <trans-unit id="HotkeyVizor" translate="yes" xml:space="preserve">
@@ -1105,8 +1105,8 @@ Some translations may include machine-translated text. Community improvements ar
           <source>File context menu needs to be opened at least once</source>
           <target state="new"></target>
           <note from="MultilingualBuild">Message if context menu is empty</note></trans-unit>
-        <trans-unit id="NoUpdatesFound" translate="yes" xml:space="preserve">
-          <source>No updates found</source>
+        <trans-unit id="NoUpdatesFound" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>You are up to date</source>
           <target state="new"></target>
         </trans-unit>
         <trans-unit id="NotificationLevel" translate="yes" xml:space="preserve">
@@ -1650,8 +1650,8 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Always sort folders by name</source>
           <target state="new"></target>
         </trans-unit>
-        <trans-unit id="SortFoldersByNameInfo" translate="yes" xml:space="preserve">
-          <source>Folders remain alphabetized, even when files are sorted by date</source>
+        <trans-unit id="SortFoldersByNameInfo" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Folders remain alphabetized, even when files are sorted by date or size</source>
           <target state="new"></target>
         </trans-unit>
         <trans-unit id="SortItemsBy" translate="yes" xml:space="preserve">
@@ -1742,8 +1742,8 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Affects only text in files list. If you have mutiple screens it may look different on each if they have different Windows Display Scale or Pixel Layouts, so calibrate to the lowest-quality screen. Changing program font size will affect this. Windows ClearType option affects this.</source>
           <target state="new"></target>
         </trans-unit>
-        <trans-unit id="TextRenderingSelect" translate="yes" xml:space="preserve">
-          <source>Select the best looking text option</source>
+        <trans-unit id="TextRenderingSelect" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Choose the clearest text rendering for your screen</source>
           <target state="new"></target>
         </trans-unit>
         <trans-unit id="ThemeAuthor" translate="yes" xml:space="preserve">
@@ -1810,8 +1810,8 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Machine translated using Microsoft Translator</source>
           <target state="new"></target>
           <note from="MultilingualBuild">Add your self; Don't translate</note></trans-unit>
-        <trans-unit id="TranslationContribute" translate="yes" xml:space="preserve">
-          <source>Learn how to contribute translations</source>
+        <trans-unit id="TranslationContribute" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Help improve translations</source>
           <target state="new"></target>
         </trans-unit>
         <trans-unit id="TransparencyEffectsDisabled" translate="yes" xml:space="preserve">
@@ -2021,6 +2021,284 @@ Adobe Acrobat page-insert doesn't work with either. Use Combine Files from conte
           <source>Windows default</source>
           <target state="new"></target>
         </trans-unit>
+        <trans-unit id="ColumnAutosizeContent" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Size this column to content</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="ColumnsAutosizeContent" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Size columns to content</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="ColumnsStartAtSidebarFolder" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Collapse parent columns when opening a folder from the sidebar</source>
+  <target state="translated">Collapse parent columns when opening a folder from the sidebar</target>
+</trans-unit>
+        <trans-unit id="ReloadIconPack" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Reload pack</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="ReloadIconPackInfo" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Reload this icon pack after changing its files</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="DefaultFileManagerOpenInNewTab" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Open folders in a new tab (otherwise use the current tab)</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="EvenRowOpacity" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Even row shading</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="EvenRowOpacityInfo" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Opacity of alternating rows in file lists. Set to 0% to turn off shading. Grid view is unaffected.</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="ShowMetadataInPreview" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Show metadata in preview</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="ShowMetadataInPreviewInfo" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="RefreshFolderSizesAfterHourClosed" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Refresh folder sizes after the app was closed for over an hour</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="RefreshFolderSizesAfterHourClosedInfo" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>When the app was closed for more than one hour, recalculate cached folder sizes as they are requested. This can increase CPU and disk use.</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="ShowMetadataOnNetworkInFileList" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Show network file metadata in the file list</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="ShowMetadataOnNetworkInDetails" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Show network file metadata in the Details pane</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="PathSeparatorPadding" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Padding on each side of the path separator</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="CheckingForUpdates" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Checking for updates…</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="UpdateCheckFailed" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Couldn’t check for updates.</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="RestoreSessionWindowsActionQuestion" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>When restored windows belong to another virtual desktop:</source>
+  <target state="translated">When restored windows belong to another virtual desktop:</target>
+</trans-unit>
+        <trans-unit id="RestoreSessionWindowsActionCreateBlank" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Create a blank window on the current desktop</source>
+  <target state="translated">Create a blank window on the current desktop</target>
+</trans-unit>
+        <trans-unit id="RestoreSessionWindowsActionSwitchDesktop" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Switch to the virtual desktop containing the restored windows</source>
+  <target state="translated">Switch to the virtual desktop containing the restored windows</target>
+</trans-unit>
+        <trans-unit id="RestoreSessionWindowsActionMoveCurrent" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Bring the restored windows to the current desktop</source>
+  <target state="translated">Bring the restored windows to the current desktop</target>
+</trans-unit>
+        <trans-unit id="RestoreSessionWindowsActionDoNothing" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Do nothing</source>
+  <target state="translated">Do nothing</target>
+</trans-unit>
+        <trans-unit id="UseAcrylicDialogs" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Use acrylic effect in dialogs</source>
+  <target state="translated">Use acrylic effect in dialogs</target>
+</trans-unit>
+        <trans-unit id="TeraCopyLimitations" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Limited OneCommander integration&#xD;
+No Undo support&#xD;
+No color tag preservation on move&#xD;
+No folder/thumbnail database updates</source>
+  <target state="translated">Limited OneCommander integration&#xD;
+No Undo support&#xD;
+No color tag preservation on move&#xD;
+No folder/thumbnail database updates</target>
+</trans-unit>
+        <trans-unit id="SettingsNoSearchResults" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>No settings matched your search</source>
+  <target state="translated">No settings matched your search</target>
+</trans-unit>
+        <trans-unit id="FailedToRegisterHotkey" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Windows refused to give OneCommander this hotkey ({0}) because it is already reserved by another application</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="RevertsOnNextStart" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>These settings revert on next start in free version</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="TextRenderingSample" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>The quick brown fox jumps over lazy dog 1234567890</source>
+  <target state="translated">Ταχύς ποντικός διασχίζει ξέχειλο κήπο με βράχους 1234567890</target>
+</trans-unit>
+        <trans-unit id="EnteredColor" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Entered color</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="AccentText" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Accent text (WCAG AA)</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="AccentContrastNotice" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>The accent text color was adjusted to meet WCAG AA contrast against the theme background. Other accent uses keep the original color.</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="SettingsBackupTitle" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Back up settings</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="SettingsBackupComplete" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Your settings and user resources have been backed up.</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="SettingsBackupCompleteTitle" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Backup complete</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="SettingsBackupDialogTitle" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Back up OneCommander settings</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="SettingsBackupFailed" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Backup failed</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="SettingsBackupMenu" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Backup settings…</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="SettingsBackupPreparing" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Preparing backup…</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="SettingsBackupRestoreMenu" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Backup / restore</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="SettingsBackupSavingWindows" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Saving open windows and tabs…</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="SettingsBackupCancelling" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Cancelling backup…</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="SettingsImportFailed" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Import failed</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="SettingsImportV3Menu" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Import from v3…</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="SettingsResetAllMenu" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Reset all settings to defaults…</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="SettingsResetComplete" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>All settings were reset to their defaults.</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="SettingsResetConfirm" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Reset all OneCommander settings to their defaults? Your license and activation will be kept.</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="SettingsResetFailed" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Reset failed</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="SettingsResetTitle" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Settings reset</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="SettingsRestoreBackupMenu" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Restore backup…</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="SettingsRestoreFailed" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Restore failed</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="FirstRunPreparingResources" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Preparing settings and resources…</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="FirstRunResourceSetupFailed" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Resources could not be prepared. Check that the program folder is writable and all program files are present, then try again.</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="FontNumbersInfo" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Displays numbers in bold, fixed-width characters so they stand out in file names.</source>
+  <target state="translated">Displays numbers in bold, fixed-width characters so they stand out in file names.</target>
+</trans-unit>
+        <trans-unit id="WinEUnavailableInfo" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>⚠ Recent Windows 11 updates prevent OneCommander from replacing the Win+E shortcut.</source>
+  <target state="translated">⚠ Recent Windows 11 updates prevent OneCommander from replacing the Win+E shortcut.</target>
+</trans-unit>
+        <trans-unit id="FolderSizeCache" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Folder size cache</source>
+  <target state="translated">Folder size cache</target>
+</trans-unit>
+        <trans-unit id="FolderSizeCacheClear" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Clear folder size cache</source>
+  <target state="translated">Clear folder size cache</target>
+</trans-unit>
+        <trans-unit id="FolderSizeCacheClearConfirm" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Clear the folder size cache? Running folder size scans will be stopped and the cache will be deleted. It will be created again automatically.</source>
+  <target state="translated">Clear the folder size cache? Running folder size scans will be stopped and the cache will be deleted. It will be created again automatically.</target>
+</trans-unit>
+        <trans-unit id="FolderSizeCacheClearing" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Clearing folder size cache…</source>
+  <target state="translated">Clearing folder size cache…</target>
+</trans-unit>
+        <trans-unit id="FolderSizeCacheCleared" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Folder size cache cleared. It will be created again automatically.</source>
+  <target state="translated">Folder size cache cleared. It will be created again automatically.</target>
+</trans-unit>
+        <trans-unit id="FolderSizeCacheClearFailed" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Unable to clear the folder size cache: {0}</source>
+  <target state="translated">Unable to clear the folder size cache: {0}</target>
+</trans-unit>
+        <trans-unit id="KeepTabNameOnFolderChange" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Keep tab name when changing folders</source>
+  <target state="translated">Keep tab name when changing folders</target>
+</trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignment" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Collapsed folder label alignment</source>
+  <target state="translated">Collapsed folder label alignment</target>
+</trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignmentInfo" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Choose where folder names appear in collapsed navigation columns.</source>
+  <target state="translated">Choose where folder names appear in collapsed navigation columns.</target>
+</trans-unit>
+        <trans-unit id="AddShortcutSuffix" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Add the localized “Shortcut” suffix to new shortcut names</source>
+  <target state="translated">Add the localized “Shortcut” suffix to new shortcut names</target>
+</trans-unit>
+        <trans-unit id="LimitAutomaticThumbnailExclusion" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Limit automatic thumbnail exclusion to certain file types</source>
+  <target state="translated">Limit automatic thumbnail exclusion to certain file types</target>
+</trans-unit>
+        <trans-unit id="WindowsAccent" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Windows accent</source>
+  <target state="translated">Windows accent</target>
+</trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperations" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Use alternative Windows copy and move handler (experimental)</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperationsInfo" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Applies to copy and move operations handled by Explorer. Try this if moving OneDrive or SharePoint files changes their sharing links.</source>
+  <target state="new" />
+</trans-unit>
       </group>
     </body>
   </file>
@@ -2612,8 +2890,8 @@ Choose how to extract them:</source>
           <source>Folders are sorted only if total size has been calculated</source>
           <target state="new"></target>
         </trans-unit>
-        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve">
-          <source>Full refresh. Force-checks for new items and recalculates all folder sizes</source>
+        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="new"></target>
           <note from="MultilingualBuild">tooltip on refresh in UI. \ n makes new line</note></trans-unit>
         <trans-unit id="GlobalSettings" translate="yes" xml:space="preserve">
@@ -2672,8 +2950,8 @@ Choose how to extract them:</source>
           <source>Standard</source>
           <target state="new">Standard</target>
           <note from="MultilingualBuild">Layout name in NewWindow dialog, make short</note></trans-unit>
-        <trans-unit id="LayoutSwitch_TT" translate="yes" xml:space="preserve">
-          <source>Switch between Standard and Columns layouts</source>
+        <trans-unit id="LayoutSwitch_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Switch between window layouts</source>
           <target state="new">Switch between Standard and Columns layouts</target>
         </trans-unit>
         <trans-unit id="LocateItem_TT" translate="yes" xml:space="preserve">
@@ -3352,8 +3630,8 @@ Choose how to extract them:</source>
           <source>Browse phone</source>
           <target state="new">Browse phone</target>
           <note from="MultilingualBuild">In drives menu</note></trans-unit>
-        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve">
-          <source>Refresh everything</source>
+        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh drives and folders</source>
           <target state="new">Refresh everything</target>
         </trans-unit>
         <trans-unit id="Menu_RegenerateThumbnail" translate="yes" xml:space="preserve">
@@ -4002,8 +4280,8 @@ Choose how to proceed:</source>
           <source>Recycle Bin</source>
           <target state="new">Recycle Bin</target>
         </trans-unit>
-        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve">
-          <source>Refresh content (this type of folder cannot be auto-refreshed)</source>
+        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="new">Refresh content (this type of folder cannot be auto-refreshed)</target>
           <note from="MultilingualBuild">Tooltip for refresh button for recycle bin and changes pane</note></trans-unit>
         <trans-unit id="RememberChoice" translate="yes" xml:space="preserve">
@@ -4350,6 +4628,113 @@ Folders can't be sorted</target>
           <source>Window layout</source>
           <target state="new">Window layout</target>
           <note from="MultilingualBuild">Tooltip for layout button and window menu item</note></trans-unit>
+        <trans-unit id="Menu_OpenLocation" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Open Location</source>
+  <target state="translated">Open Location</target>
+</trans-unit>
+        <trans-unit id="Menu_OpenLocationInNewTab" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Open Location in new tab</source>
+  <target state="translated">Open Location in new tab</target>
+</trans-unit>
+        <trans-unit id="ReportIssue_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Report a problem to the developer</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="Taskmaster_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Open Taskmaster to view and manage file operation jobs</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="Loading" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Loading...</source>
+  <target state="translated">Loading...</target>
+</trans-unit>
+        <trans-unit id="ShutdownTaskmasterMessage" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>File operations running. Closing risks data loss.</source>
+  <target state="translated">File operations running. Closing risks data loss.</target>
+  <note from="resx">Message on shutdown screen while Taskmaster has queued or active file operations</note>
+</trans-unit>
+        <trans-unit id="MSG_I_TaskmasterPaused" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Taskmaster is paused. This operation will be processed when you unpause it</source>
+  <target state="translated">Taskmaster is paused. This operation will be processed when you unpause it</target>
+</trans-unit>
+        <trans-unit id="InitializingVideoEngine" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Initializing video engine (FFmpeg)...</source>
+  <target state="new" />
+  <note from="resx">First time preview loads a video</note>
+</trans-unit>
+        <trans-unit id="WizardStepNext" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Next</source>
+  <target state="new" />
+  <note from="resx">Wizard next step</note>
+</trans-unit>
+        <trans-unit id="WizardStepStart" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Start</source>
+  <target state="new" />
+  <note from="resx">Wizard step start the program</note>
+</trans-unit>
+        <trans-unit id="FirstRunChooseTheme" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Choose a theme</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="ThemeDark" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Dark theme</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="ThemeLight" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Light theme</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="FirstRunChooseDefaultLayout" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Choose a default layout</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="FirstRunSizeFormat" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Size format</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="Megabyte" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Megabyte</source>
+  <target state="new" />
+  <note from="resx">Size format; in onboarding dialog only for now</note>
+</trans-unit>
+        <trans-unit id="Mebibyte" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Mebibyte</source>
+  <target state="new" />
+  <note from="resx">Size format; in onboarding dialog only for now</note>
+</trans-unit>
+        <trans-unit id="FolderSizeCpuNote" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Higher CPU use until all folder sizes are calculated in the current view</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="FirstRunReadTermsToEnd" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Read the terms until the end before continuing.</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="FirstRunSupportNote" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>For any issues, the program developer is a click away from the ⓘ About dialog</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="InstantSearch" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Instant Search</source>
+  <target state="new" />
+</trans-unit>
+        <trans-unit id="Preview_DownloadAndPreview" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Download and preview</source>
+  <target state="translated">Download and preview</target>
+</trans-unit>
+        <trans-unit id="DetailsExtension" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Extension</source>
+  <target state="translated">Extension</target>
+</trans-unit>
+        <trans-unit id="DetailsTime" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Time</source>
+  <target state="translated">Time</target>
+  <note from="resx">Clock time shown for a file timestamp.</note>
+</trans-unit>
+        <trans-unit id="DetailsOwner" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Owner</source>
+  <target state="translated">Owner</target>
+</trans-unit>
       </group>
     </body>
   </file>
@@ -4468,6 +4853,11 @@ Folders can't be sorted</target>
           <source>Y offset</source>
           <target state="new"></target>
         </trans-unit>
+        <trans-unit id="CustomViewAssignmentLicenseNotice" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Assigning custom views to folders requires a Pro license.</source>
+  <target state="new" />
+  <note from="resx">License notice in the file view designer, shown only to users without a Pro license.</note>
+</trans-unit>
       </group>
     </body>
   </file>

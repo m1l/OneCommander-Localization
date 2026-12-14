@@ -902,6 +902,10 @@ Giấy phép sẽ có hiệu lực cho tối đa 10 máy tính được sử d�
           <source>Acrylic effect may reduce readability depending on what is behind the window. Add a solid background color and increase opacity for better contrast.</source>
           <target state="new">Hiệu ứng acrylic có thể làm giảm khả năng đọc tùy thuộc vào nội dung đằng sau cửa sổ. Thêm màu nền đồng nhất và tăng độ mờ để có độ tương phản tốt hơn.</target>
         </trans-unit>
+        <trans-unit id="AddShortcutSuffix" translate="yes" xml:space="preserve">
+          <source>Add the localized “Shortcut” suffix to new shortcut names</source>
+          <target state="new">Thêm hậu tố “Phím tắt” được bản địa hóa vào tên lối tắt mới</target>
+        </trans-unit>
         <trans-unit id="AddToEnvironmentPath" translate="yes" xml:space="preserve">
           <source>Add to user PATH variable</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Thêm vào biến PATH người dùng</target>
@@ -1003,6 +1007,10 @@ Giấy phép sẽ có hiệu lực cho tối đa 10 máy tính được sử d�
           <source>Check for updates</source>
           <target state="new">Kiểm tra các bản cập nhật</target>
         </trans-unit>
+        <trans-unit id="CheckingForUpdates" translate="yes" xml:space="preserve">
+          <source>Checking for updates…</source>
+          <target state="new">Đang kiểm tra bản cập nhật…</target>
+        </trans-unit>
         <trans-unit id="ChooseImage" translate="yes" xml:space="preserve">
           <source>Choose image</source>
           <target state="new">Chọn hình ảnh</target>
@@ -1031,6 +1039,14 @@ Giấy phép sẽ có hiệu lực cho tối đa 10 máy tính được sử d�
         <trans-unit id="CloseOnLastTabClose" translate="yes" xml:space="preserve">
           <source>Close window when last tab is closed</source>
           <target state="new">Đóng cửa sổ khi tab cuối cùng được đóng</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignment" translate="yes" xml:space="preserve">
+          <source>Collapsed folder label alignment</source>
+          <target state="new">Căn chỉnh nhãn thư mục đã thu gọn</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignmentInfo" translate="yes" xml:space="preserve">
+          <source>Choose where folder names appear in collapsed navigation columns.</source>
+          <target state="new">Chọn vị trí tên thư mục xuất hiện trong cột điều hướng được thu gọn.</target>
         </trans-unit>
         <trans-unit id="ColorFileAge" translate="yes" xml:space="preserve">
           <source>Color</source>
@@ -1107,6 +1123,10 @@ Giấy phép sẽ có hiệu lực cho tối đa 10 máy tính được sử d�
           <source>Expand Column when cursor enters it (Standard layout)</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Mở rộng Cột khi con trỏ nhập vào cột (Bố cục chuẩn)</target>
         </trans-unit>
+        <trans-unit id="ColumnAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size this column to content</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="ColumnMinimumWidth" translate="yes" xml:space="preserve">
           <source>Columns minimum width</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Chiều rộng tối thiểu của cột</target>
@@ -1153,6 +1173,14 @@ Giấy phép sẽ có hiệu lực cho tối đa 10 máy tính được sử d�
           <source>If there isn't enough space, left-most columns will contract up to this width:</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Nếu không có đủ không gian, các cột ngoài cùng bên trái sẽ co lại đến chiều rộng này:</target>
           <note from="MultilingualBuild" annotates="source" priority="2">In Columns - Advanced</note>
+        </trans-unit>
+        <trans-unit id="ColumnsAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size columns to content</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="ColumnsStartAtSidebarFolder" translate="yes" xml:space="preserve">
+          <source>Collapse parent columns when opening a folder from the sidebar</source>
+          <target state="new">Thu gọn các cột cha khi mở thư mục từ thanh bên</target>
         </trans-unit>
         <trans-unit id="CommandShell" translate="yes" xml:space="preserve">
           <source>Command shell</source>
@@ -1553,9 +1581,37 @@ Kéo di chuyển nếu cùng một ổ đĩa, nếu không thì sao chép. Ctrl+
           <source>Folder icons pack</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Gói biểu tượng thư mục</target>
         </trans-unit>
+        <trans-unit id="FolderSizeCache" translate="yes" xml:space="preserve">
+          <source>Folder size cache</source>
+          <target state="new">Bộ đệm kích thước thư mục</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClear" translate="yes" xml:space="preserve">
+          <source>Clear folder size cache</source>
+          <target state="new">Xóa bộ nhớ đệm kích thước thư mục</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearConfirm" translate="yes" xml:space="preserve">
+          <source>Clear the folder size cache? Running folder size scans will be stopped and the cache will be deleted. It will be created again automatically.</source>
+          <target state="new">Xóa bộ nhớ đệm kích thước thư mục? Việc chạy quét kích thước thư mục sẽ bị dừng và bộ đệm sẽ bị xóa. Nó sẽ được tạo lại tự động.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearFailed" translate="yes" xml:space="preserve">
+          <source>Unable to clear the folder size cache: {0}</source>
+          <target state="new">Không thể xóa bộ nhớ đệm kích thước thư mục: {0}</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheCleared" translate="yes" xml:space="preserve">
+          <source>Folder size cache cleared. It will be created again automatically.</source>
+          <target state="new">Đã xóa bộ nhớ đệm kích thước thư mục. Nó sẽ được tạo lại tự động.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearing" translate="yes" xml:space="preserve">
+          <source>Clearing folder size cache…</source>
+          <target state="new">Đang xóa bộ nhớ đệm kích thước thư mục…</target>
+        </trans-unit>
         <trans-unit id="Font" translate="yes" xml:space="preserve">
           <source>Font</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Phông</target>
+        </trans-unit>
+        <trans-unit id="FontNumbersInfo" translate="yes" xml:space="preserve">
+          <source>Displays numbers in bold, fixed-width characters so they stand out in file names.</source>
+          <target state="new">Hiển thị số bằng ký tự in đậm, có chiều rộng cố định để chúng nổi bật trong tên tệp.</target>
         </trans-unit>
         <trans-unit id="FontSize" translate="yes" xml:space="preserve">
           <source>Font size</source>
@@ -1787,6 +1843,10 @@ This should be enabled if program is set as a default file manager</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Nếu Bật, chương trình sẽ ở trong Khay Hệ thống để bắt đầu tiếp theo nhanh hơn.
 Điều này sẽ được bật nếu chương trình được đặt làm trình quản lý tệp mặc định</target>
         </trans-unit>
+        <trans-unit id="KeepTabNameOnFolderChange" translate="yes" xml:space="preserve">
+          <source>Keep tab name when changing folders</source>
+          <target state="new">Giữ tên tab khi thay đổi thư mục</target>
+        </trans-unit>
         <trans-unit id="Language" translate="yes" xml:space="preserve">
           <source>Language</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Ngôn ngữ</target>
@@ -1799,6 +1859,10 @@ Some translations may include machine-translated text. Community improvements ar
         <trans-unit id="LastUpdateXDays" translate="yes" xml:space="preserve">
           <source>This version was built {0} day(s) ago</source>
           <target state="new">Phiên bản này được xây dựng cách đây {0} ngày</target>
+        </trans-unit>
+        <trans-unit id="LimitAutomaticThumbnailExclusion" translate="yes" xml:space="preserve">
+          <source>Limit automatic thumbnail exclusion to certain file types</source>
+          <target state="new">Giới hạn loại trừ hình thu nhỏ tự động đối với một số loại tệp nhất định</target>
         </trans-unit>
         <trans-unit id="LimitFileNameLength" translate="yes" xml:space="preserve">
           <source>Limit file name length for maximum compatibility with other software (Windows' 260 character full path limit)</source>
@@ -1915,7 +1979,7 @@ Some translations may include machine-translated text. Community improvements ar
           <note from="MultilingualBuild" annotates="source" priority="2">Message if context menu is empty</note>
         </trans-unit>
         <trans-unit id="NoUpdatesFound" translate="yes" xml:space="preserve">
-          <source>No updates found</source>
+          <source>You are up to date</source>
           <target state="new">Không tìm thấy bản cập nhật nào</target>
         </trans-unit>
         <trans-unit id="OnStartup" translate="yes" xml:space="preserve">
@@ -2470,13 +2534,13 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
           <target state="new">Hiển thị các thuộc tính tệp, trạng thái đồng bộ hóa, thông tin mã hóa và phân tích lại trong bản xem trước.</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
-          <source>Show Metadata on network files</source>
-          <target state="needs-review-translation" state-qualifier="mt-suggestion">Hiển thị siêu dữ liệu trên các tệp mạng</target>
+        <trans-unit id="ShowMetadataOnNetworkInDetails" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the Details pane</source>
+          <target state="new">Hiển thị siêu dữ liệu của tệp mạng trong ngăn chi tiết</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetworkInfo" translate="yes" xml:space="preserve">
-          <source>Off by default as it makes browsing network folders slower</source>
-          <target state="needs-review-translation" state-qualifier="mt-suggestion">Tắt theo mặc định vì nó làm cho việc duyệt các thư mục mạng chậm hơn</target>
+        <trans-unit id="ShowMetadataOnNetworkInFileList" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the file list</source>
+          <target state="new">Hiển thị siêu dữ liệu của tệp mạng trong danh sách tệp</target>
         </trans-unit>
         <trans-unit id="ShowNetworksInSidebar" translate="yes" xml:space="preserve">
           <source>Show Networks group in sidebar</source>
@@ -2777,6 +2841,10 @@ Không cập nhật cơ sở dữ liệu thư mục/hình thu nhỏ</target>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Coi các tệp bắt đầu bằng dấu chấm là ẩn</target>
           <note from="MultilingualUpdate" annotates="source" priority="2">Please verify the translation’s accuracy as the source string was updated after it was translated.</note>
         </trans-unit>
+        <trans-unit id="UpdateCheckFailed" translate="yes" xml:space="preserve">
+          <source>Couldn’t check for updates.</source>
+          <target state="new">Không thể kiểm tra bản cập nhật.</target>
+        </trans-unit>
         <trans-unit id="UpdateCheckFrequency_Daily" translate="yes" xml:space="preserve">
           <source>Daily</source>
           <target state="new">Hằng ngày</target>
@@ -2911,6 +2979,14 @@ Chèn trang Adobe Acrobat cũng không hoạt động với. Thay vào đó, hã
           <source>This will show slow items from SendTo submenu, but opening menu will take longer or cause freezing if send-to destinations are slow to respond, so it is off by default</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Thao tác này sẽ hiển thị các mục chậm từ menu con SendTo, nhưng việc mở menu sẽ mất nhiều thời gian hơn hoặc gây đóng băng nếu các điểm đến gửi đến phản hồi chậm, vì vậy nó bị tắt theo mặc định</target>
         </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperations" translate="yes" xml:space="preserve">
+          <source>Use alternative Windows copy and move handler (experimental)</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperationsInfo" translate="yes" xml:space="preserve">
+          <source>Applies to copy and move operations handled by Explorer. Try this if moving OneDrive or SharePoint files changes their sharing links.</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="UseSmoothScrolling" translate="yes" xml:space="preserve">
           <source>Smooth scrolling with mouse wheel</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Cuộn mượt mà với bánh xe chuột</target>
@@ -2928,10 +3004,18 @@ Chèn trang Adobe Acrobat cũng không hoạt động với. Thay vào đó, hã
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Bình chọn cho nhóm UserVoice for Acrobat để khắc phục điều này</target>
           <note from="MultilingualBuild" annotates="source" priority="2">NOT USED</note>
         </trans-unit>
+        <trans-unit id="WinEUnavailableInfo" translate="yes" xml:space="preserve">
+          <source>⚠ Recent Windows 11 updates prevent OneCommander from replacing the Win+E shortcut.</source>
+          <target state="new">⚠ Các bản cập nhật Windows 11 gần đây ngăn OneCommander thay thế phím tắt Win+E.</target>
+        </trans-unit>
         <trans-unit id="WindowBackgroundType" translate="yes" xml:space="preserve">
           <source>Background type</source>
           <target state="new">Loại nền</target>
           <note from="MultilingualBuild">In Theme, options are None, Solid color, image...</note></trans-unit>
+        <trans-unit id="WindowsAccent" translate="yes" xml:space="preserve">
+          <source>Windows accent</source>
+          <target state="new">Màu nhấn Windows</target>
+        </trans-unit>
         <trans-unit id="WindowsDefault" translate="yes" xml:space="preserve">
           <source>Windows default</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Windows mặc định</target>
@@ -3769,8 +3853,8 @@ Chọn cách trích xuất chúng:</target>
           <source>Folders are sorted only if total size has been calculated</source>
           <target state="new">Các thư mục chỉ được sắp xếp nếu tổng kích thước đã được tính toán</target>
         </trans-unit>
-        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve">
-          <source>Full refresh. Force-checks for new items and recalculates all folder sizes</source>
+        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="new">Làm mới đầy đủ. Buộc kiểm tra các mục mới và tính toán lại tất cả kích thước thư mục</target>
           <note from="MultilingualBuild">tooltip on refresh in UI. \ n makes new line</note></trans-unit>
         <trans-unit id="GlobalSettings" translate="yes" xml:space="preserve">
@@ -4049,8 +4133,8 @@ Chọn cách trích xuất chúng:</target>
           <source>Open Location in new tab</source>
           <target state="new">Mở vị trí trong tab mới</target>
         </trans-unit>
-        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve">
-          <source>Refresh everything</source>
+        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh drives and folders</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Làm mới mọi thứ</target>
         </trans-unit>
         <trans-unit id="Menu_RemoveHistory" translate="yes" xml:space="preserve">
@@ -4943,10 +5027,6 @@ Choose how to proceed:</source>
           <source>Couldn't load text preview</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Không thể tải bản xem trước văn bản</target>
         </trans-unit>
-        <trans-unit id="Preview_Loading" translate="yes" xml:space="preserve">
-          <source>Loading...</source>
-          <target state="needs-review-translation" state-qualifier="mt-suggestion">Tải...</target>
-        </trans-unit>
         <trans-unit id="Preview_NextPage_TT" translate="yes" xml:space="preserve">
           <source>Next page</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Trang tiếp theo</target>
@@ -4998,8 +5078,8 @@ Choose how to proceed:</source>
           <source>Recycle Bin</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Thùng rác</target>
         </trans-unit>
-        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve">
-          <source>Refresh content (this type of folder cannot be auto-refreshed)</source>
+        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Làm mới nội dung (không thể tự động làm mới loại thư mục này)</target>
           <note from="MultilingualBuild" annotates="source" priority="2">Tooltip for refresh button for recycle bin and changes pane</note>
         </trans-unit>
@@ -5820,6 +5900,24 @@ Không thể sắp xếp thư mục</target>
           <target state="new">Bắt đầu</target>
           <note from="MultilingualBuild">Wizard step start the program</note>
         </trans-unit>
+        <trans-unit id="Loading" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Loading...</source>
+  <target state="translated">Tải...</target>
+</trans-unit>
+        <trans-unit id="DetailsExtension" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Extension</source>
+  <target state="translated">Phần mở rộng</target>
+</trans-unit>
+        <trans-unit id="DetailsTime" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Time</source>
+  <target state="translated">Giờ</target>
+          <note from="MultilingualBuild">Clock time shown for a file timestamp.</note>
+  <note from="resx">Clock time shown for a file timestamp.</note>
+</trans-unit>
+        <trans-unit id="DetailsOwner" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Owner</source>
+  <target state="translated">Chủ sở hữu</target>
+</trans-unit>
       </group>
     </body>
   </file>

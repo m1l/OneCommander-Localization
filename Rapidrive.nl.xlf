@@ -908,6 +908,10 @@ De licentie is geldig voor maximaal 10 computers die worden gebruikt met hetzelf
           <source>Acrylic effect may reduce readability depending on what is behind the window. Add a solid background color and increase opacity for better contrast.</source>
           <target state="new">Acryleffect kan de leesbaarheid verminderen, afhankelijk van wat zich achter het raam bevindt. Voeg een effen achtergrondkleur toe en verhoog de dekking voor een beter contrast.</target>
         </trans-unit>
+        <trans-unit id="AddShortcutSuffix" translate="yes" xml:space="preserve">
+          <source>Add the localized “Shortcut” suffix to new shortcut names</source>
+          <target state="new">Voeg het gelokaliseerde achtervoegsel “Snelkoppeling” toe aan nieuwe namen van snelkoppelingen</target>
+        </trans-unit>
         <trans-unit id="AddToToolbar" translate="yes" xml:space="preserve">
           <source>Add to Toolbar</source>
           <target state="new">Toevoegen aan werkbalk</target>
@@ -995,6 +999,10 @@ De licentie is geldig voor maximaal 10 computers die worden gebruikt met hetzelf
           <source>Check for updates</source>
           <target state="new">Controleer op updates</target>
         </trans-unit>
+        <trans-unit id="CheckingForUpdates" translate="yes" xml:space="preserve">
+          <source>Checking for updates…</source>
+          <target state="new">Controleren op updates…</target>
+        </trans-unit>
         <trans-unit id="ChooseImage" translate="yes" xml:space="preserve">
           <source>Choose image</source>
           <target state="new">Kies afbeelding</target>
@@ -1010,6 +1018,14 @@ De licentie is geldig voor maximaal 10 computers die worden gebruikt met hetzelf
         <trans-unit id="CloseOnLastTabClose" translate="yes" xml:space="preserve">
           <source>Close window when last tab is closed</source>
           <target state="new">Sluit venster wanneer het laatste tabblad is gesloten</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignment" translate="yes" xml:space="preserve">
+          <source>Collapsed folder label alignment</source>
+          <target state="new">Uitlijning van samengevouwen maplabels</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignmentInfo" translate="yes" xml:space="preserve">
+          <source>Choose where folder names appear in collapsed navigation columns.</source>
+          <target state="new">Kies waar mapnamen verschijnen in samengevouwen navigatiekolommen.</target>
         </trans-unit>
         <trans-unit id="ColorFileAge" translate="yes" xml:space="preserve">
           <source>Color</source>
@@ -1068,6 +1084,10 @@ De licentie is geldig voor maximaal 10 computers die worden gebruikt met hetzelf
           <source>Expand Column when cursor enters it (Standard layout)</source>
           <target state="translated">Kolom uitvouwen wanneer de cursor deze binnen komt (standaardindeling)</target>
         </trans-unit>
+        <trans-unit id="ColumnAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size this column to content</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="ColumnMinimumWidth" translate="yes" xml:space="preserve">
           <source>Columns minimum width</source>
           <target state="translated" state-qualifier="mt-suggestion">Minimale breedte kolommen</target>
@@ -1099,6 +1119,14 @@ De licentie is geldig voor maximaal 10 computers die worden gebruikt met hetzelf
         <trans-unit id="ColumnWidthSmall" translate="yes" xml:space="preserve">
           <source>Columns small width</source>
           <target state="translated">Kolommen smalle breedte</target>
+        </trans-unit>
+        <trans-unit id="ColumnsAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size columns to content</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="ColumnsStartAtSidebarFolder" translate="yes" xml:space="preserve">
+          <source>Collapse parent columns when opening a folder from the sidebar</source>
+          <target state="new">Bovenliggende kolommen samenvouwen bij het openen van een map vanuit de zijbalk</target>
         </trans-unit>
         <trans-unit id="CommandShell" translate="yes" xml:space="preserve">
           <source>Command shell</source>
@@ -1387,9 +1415,37 @@ Slepen verplaatst als hetzelfde station, anders kopieën. Ctrl+Slepen om te kopi
           <source>Folder icons pack</source>
           <target state="translated">Mappictogrammen pakket</target>
         </trans-unit>
+        <trans-unit id="FolderSizeCache" translate="yes" xml:space="preserve">
+          <source>Folder size cache</source>
+          <target state="new">Cache van mapgrootte</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClear" translate="yes" xml:space="preserve">
+          <source>Clear folder size cache</source>
+          <target state="new">Wis de cache van de mapgrootte</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearConfirm" translate="yes" xml:space="preserve">
+          <source>Clear the folder size cache? Running folder size scans will be stopped and the cache will be deleted. It will be created again automatically.</source>
+          <target state="new">De cache van de mapgrootte wissen? Het uitvoeren van scans op mapgrootte wordt gestopt en de cache wordt verwijderd. Het wordt automatisch opnieuw aangemaakt.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearFailed" translate="yes" xml:space="preserve">
+          <source>Unable to clear the folder size cache: {0}</source>
+          <target state="new">Kan de cache van de mapgrootte niet wissen: {0}</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheCleared" translate="yes" xml:space="preserve">
+          <source>Folder size cache cleared. It will be created again automatically.</source>
+          <target state="new">Cache van mapgrootte gewist. Het wordt automatisch opnieuw aangemaakt.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearing" translate="yes" xml:space="preserve">
+          <source>Clearing folder size cache…</source>
+          <target state="new">Cache van mapgrootte wissen…</target>
+        </trans-unit>
         <trans-unit id="Font" translate="yes" xml:space="preserve">
           <source>Font</source>
           <target state="translated" state-qualifier="tm-suggestion">Lettertype</target>
+        </trans-unit>
+        <trans-unit id="FontNumbersInfo" translate="yes" xml:space="preserve">
+          <source>Displays numbers in bold, fixed-width characters so they stand out in file names.</source>
+          <target state="new">Geeft getallen vetgedrukte tekens met een vaste breedte weer, zodat ze opvallen in bestandsnamen.</target>
         </trans-unit>
         <trans-unit id="FontWeight" translate="yes" xml:space="preserve">
           <source>Font weight</source>
@@ -1512,6 +1568,10 @@ This should be enabled if program is set as a default file manager</source>
           <target state="translated">Als het programma is ingeschakeld, blijft het programma in het systeemvak staan voor een snellere volgende start.
 Dit moet worden ingeschakeld als het programma is ingesteld als de standaard Verkenner</target>
         </trans-unit>
+        <trans-unit id="KeepTabNameOnFolderChange" translate="yes" xml:space="preserve">
+          <source>Keep tab name when changing folders</source>
+          <target state="new">Behoud de tabbladnaam bij het wisselen van map</target>
+        </trans-unit>
         <trans-unit id="Language" translate="yes" xml:space="preserve">
           <source>Language</source>
           <target state="translated" state-qualifier="tm-suggestion">Taal</target>
@@ -1524,6 +1584,10 @@ Some translations may include machine-translated text. Community improvements ar
         <trans-unit id="LastUpdateXDays" translate="yes" xml:space="preserve">
           <source>This version was built {0} day(s) ago</source>
           <target state="new">Deze versie is {0} dag(en) geleden gebouwd</target>
+        </trans-unit>
+        <trans-unit id="LimitAutomaticThumbnailExclusion" translate="yes" xml:space="preserve">
+          <source>Limit automatic thumbnail exclusion to certain file types</source>
+          <target state="new">Beperk de automatische uitsluiting van miniaturen tot bepaalde bestandstypen</target>
         </trans-unit>
         <trans-unit id="MediaPlaybackEngine" translate="yes" xml:space="preserve">
           <source>Media playback engine</source>
@@ -1578,7 +1642,7 @@ Some translations may include machine-translated text. Community improvements ar
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Het maken van een nieuw tabblad moet:</target>
         </trans-unit>
         <trans-unit id="NoUpdatesFound" translate="yes" xml:space="preserve">
-          <source>No updates found</source>
+          <source>You are up to date</source>
           <target state="new">Geen updates gevonden</target>
         </trans-unit>
         <trans-unit id="OnStartup" translate="yes" xml:space="preserve">
@@ -1972,13 +2036,13 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
           <target state="new">Toont bestandsattributen, synchronisatiestatus, versleutelde gegevens en informatie over het opnieuw parseren in de preview.</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
-          <source>Show Metadata on network files</source>
-          <target state="translated" state-qualifier="mt-suggestion">Metagegevens weergeven in netwerkbestanden</target>
+        <trans-unit id="ShowMetadataOnNetworkInDetails" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the Details pane</source>
+          <target state="new">Metagegevens van netwerkbestanden in het detailvenster weergeven</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetworkInfo" translate="yes" xml:space="preserve">
-          <source>Off by default as it makes browsing network folders slower</source>
-          <target state="translated" state-qualifier="mt-suggestion">Standaard uitgeschakeld omdat het bladeren door netwerkmappen langzamer wordt</target>
+        <trans-unit id="ShowMetadataOnNetworkInFileList" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the file list</source>
+          <target state="new">Metagegevens van netwerkbestanden in de bestandslijst weergeven</target>
         </trans-unit>
         <trans-unit id="ShowScriptsButton" translate="yes" xml:space="preserve">
           <source></source>
@@ -2213,6 +2277,10 @@ Geen updates van de map/thumbnail database</target>
           <source>Help improve translations</source>
           <target state="new">Leer om geen bijdrage te leveren aan de vertaling</target>
         </trans-unit>
+        <trans-unit id="UpdateCheckFailed" translate="yes" xml:space="preserve">
+          <source>Couldn’t check for updates.</source>
+          <target state="new">Controleren op updates is niet gelukt.</target>
+        </trans-unit>
         <trans-unit id="UpdateCheckFrequency_Daily" translate="yes" xml:space="preserve">
           <source>Daily</source>
           <target state="new">Dagelijks</target>
@@ -2310,10 +2378,26 @@ Adobe Acrobat page-insert doesn't work with either. Use Combine Files from conte
           <source>Custom .pdf and .ai thumbnail extraction</source>
           <target state="translated" state-qualifier="mt-suggestion">Aangepaste .pdf en .ai miniatuurextractie</target>
         </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperations" translate="yes" xml:space="preserve">
+          <source>Use alternative Windows copy and move handler (experimental)</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperationsInfo" translate="yes" xml:space="preserve">
+          <source>Applies to copy and move operations handled by Explorer. Try this if moving OneDrive or SharePoint files changes their sharing links.</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="WinEUnavailableInfo" translate="yes" xml:space="preserve">
+          <source>⚠ Recent Windows 11 updates prevent OneCommander from replacing the Win+E shortcut.</source>
+          <target state="new">⚠ Recente Windows 11-updates voorkomen dat OneCommander de Win+E-snelkoppeling vervangt.</target>
+        </trans-unit>
         <trans-unit id="WindowBackgroundType" translate="yes" xml:space="preserve">
           <source>Background type</source>
           <target state="new">Achtergrondtype</target>
           <note from="MultilingualBuild">In Theme, options are None, Solid color, image...</note></trans-unit>
+        <trans-unit id="WindowsAccent" translate="yes" xml:space="preserve">
+          <source>Windows accent</source>
+          <target state="new">Windows-accentkleur</target>
+        </trans-unit>
         <trans-unit id="WindowsDefault" translate="yes" xml:space="preserve">
           <source>Windows default</source>
           <target state="translated" state-qualifier="tm-suggestion">Windows-standaard</target>
@@ -3630,8 +3714,8 @@ Kies hoe je ze extraheert:</target>
           <source>Folders are sorted only if total size has been calculated</source>
           <target state="new">Mappen worden alleen gesorteerd als de totale grootte is berekend</target>
         </trans-unit>
-        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve">
-          <source>Full refresh. Force-checks for new items and recalculates all folder sizes</source>
+        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="new">Volledige vernieuwing. Forceert controles op nieuwe items en herberekent alle mapgroottes</target>
           <note from="MultilingualBuild">tooltip on refresh in UI. \ n makes new line</note></trans-unit>
         <trans-unit id="GlobalSettings" translate="yes" xml:space="preserve">
@@ -3840,9 +3924,9 @@ Kies hoe je ze extraheert:</target>
           <source>Open Location in new tab</source>
           <target state="new">Locatie openen in een nieuw tabblad</target>
         </trans-unit>
-        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve">
-          <source>Refresh everything</source>
-          <target state="translated" state-qualifier="mt-suggestion">Alles vernieuwen</target>
+        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh drives and folders</source>
+          <target state="needs-review-translation" state-qualifier="mt-suggestion">Alles vernieuwen</target>
         </trans-unit>
         <trans-unit id="Menu_RemovePath" translate="yes" xml:space="preserve">
           <source>Remove from group</source>
@@ -4584,10 +4668,6 @@ Choose how to proceed:</source>
           <source>Couldn't load text preview</source>
           <target state="translated" state-qualifier="mt-suggestion">Kan tekstvoorbeeld niet laden</target>
         </trans-unit>
-        <trans-unit id="Preview_Loading" translate="yes" xml:space="preserve">
-          <source>Loading...</source>
-          <target state="translated" state-qualifier="tm-suggestion">Laden...</target>
-        </trans-unit>
         <trans-unit id="Preview_NextPage_TT" translate="yes" xml:space="preserve">
           <source>Next page</source>
           <target state="translated" state-qualifier="tm-suggestion">Volgende pagina</target>
@@ -4979,8 +5059,8 @@ Folders are sorted only if total size has been calculated</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Wijzigingen in {0} schijf</target>
           <note from="MultilingualBuild" annotates="source" priority="2">Shows as pane title when listing changes in files for certain drive/disk</note>
         </trans-unit>
-        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve">
-          <source>Refresh content (this type of folder cannot be auto-refreshed)</source>
+        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Inhoud vernieuwen (dit type map kan niet automatisch worden vernieuwd)</target>
           <note from="MultilingualBuild" annotates="source" priority="2">Tooltip for refresh button for recycle bin and changes pane</note>
         </trans-unit>
@@ -5854,6 +5934,24 @@ Sommige programma's kunnen dit bestand niet openen</target>
           <target state="new">Begin</target>
           <note from="MultilingualBuild">Wizard step start the program</note>
         </trans-unit>
+        <trans-unit id="Loading" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Loading...</source>
+  <target state="translated">Laden...</target>
+</trans-unit>
+        <trans-unit id="DetailsExtension" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Extension</source>
+  <target state="translated">Extensie</target>
+</trans-unit>
+        <trans-unit id="DetailsTime" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Time</source>
+  <target state="translated">Tijd</target>
+          <note from="MultilingualBuild">Clock time shown for a file timestamp.</note>
+  <note from="resx">Clock time shown for a file timestamp.</note>
+</trans-unit>
+        <trans-unit id="DetailsOwner" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Owner</source>
+  <target state="translated">Eigenaar</target>
+</trans-unit>
       </group>
     </body>
   </file>

@@ -35,6 +35,10 @@
           <source>Acrylic effect may reduce readability depending on what is behind the window. Add a solid background color and increase opacity for better contrast.</source>
           <target state="new">Akrylový efekt může snížit čitelnost v závislosti na tom, co je za oknem. Přidejte plnou barvu pozadí a zvyšte krytí pro lepší kontrast.</target>
         </trans-unit>
+        <trans-unit id="AddShortcutSuffix" translate="yes" xml:space="preserve">
+          <source>Add the localized “Shortcut” suffix to new shortcut names</source>
+          <target state="new">K novým názvům zkratek přidejte lokalizovanou příponu „Zkratka“.</target>
+        </trans-unit>
         <trans-unit id="AddToEnvironmentPath" translate="yes" xml:space="preserve">
           <source>Add to user PATH variable</source>
           <target state="new">Přidat do uživatelské proměnné PATH</target>
@@ -156,6 +160,10 @@
           <source>Check for updates</source>
           <target state="new">Zkontrolujte aktualizace</target>
         </trans-unit>
+        <trans-unit id="CheckingForUpdates" translate="yes" xml:space="preserve">
+          <source>Checking for updates…</source>
+          <target state="new">Kontrola aktualizací…</target>
+        </trans-unit>
         <trans-unit id="ChooseImage" translate="yes" xml:space="preserve">
           <source>Choose image</source>
           <target state="new">Vyberte obrázek</target>
@@ -188,6 +196,14 @@
         <trans-unit id="CloseOnLastTabClose" translate="yes" xml:space="preserve">
           <source>Close window when last tab is closed</source>
           <target state="new">Zavřít okno při zavření poslední karty</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignment" translate="yes" xml:space="preserve">
+          <source>Collapsed folder label alignment</source>
+          <target state="new">Zarovnání štítků sbalené složky</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignmentInfo" translate="yes" xml:space="preserve">
+          <source>Choose where folder names appear in collapsed navigation columns.</source>
+          <target state="new">Vyberte, kde se ve sbalených navigačních sloupcích zobrazí názvy složek.</target>
         </trans-unit>
         <trans-unit id="ColorFileAge" translate="yes" xml:space="preserve">
           <source>Color</source>
@@ -264,6 +280,10 @@
           <source>Expand Column when cursor enters it (Standard layout)</source>
           <target state="new">Rozšířit sloupec, když na něj najede kurzor  (standardní rozložení)</target>
         </trans-unit>
+        <trans-unit id="ColumnAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size this column to content</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="ColumnMinimumWidth" translate="yes" xml:space="preserve">
           <source>Columns minimum width</source>
           <target state="new">Minimální šířka sloupce</target>
@@ -311,6 +331,14 @@
           <target state="new">Při nedostatku místa se sloupce nejvíce vlevo zmenší až na tuto šířku:</target>
           <note from="resx">In Columns - Advanced</note>
           <note from="MultilingualBuild">In Columns - Advanced</note></trans-unit>
+        <trans-unit id="ColumnsAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size columns to content</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="ColumnsStartAtSidebarFolder" translate="yes" xml:space="preserve">
+          <source>Collapse parent columns when opening a folder from the sidebar</source>
+          <target state="new">Sbalit nadřazené sloupce při otevření složky z postranního panelu</target>
+        </trans-unit>
         <trans-unit id="CommandShell" translate="yes" xml:space="preserve">
           <source>Command shell</source>
           <target state="new">Příkazový řádek</target>
@@ -781,6 +809,30 @@ Přetažením v rámci stejné jednotky dojde k přesunutí, v opačném přípa
           <source>Folder icons pack</source>
           <target state="new">Balíček ikon složek</target>
         </trans-unit>
+        <trans-unit id="FolderSizeCache" translate="yes" xml:space="preserve">
+          <source>Folder size cache</source>
+          <target state="new">Mezipaměť velikosti složky</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClear" translate="yes" xml:space="preserve">
+          <source>Clear folder size cache</source>
+          <target state="new">Vymažte mezipaměť velikosti složky</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearConfirm" translate="yes" xml:space="preserve">
+          <source>Clear the folder size cache? Running folder size scans will be stopped and the cache will be deleted. It will be created again automatically.</source>
+          <target state="new">Vymazat mezipaměť velikosti složky? Spuštění kontroly velikosti složky bude zastaveno a mezipaměť bude odstraněna. Znovu se automaticky vytvoří.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearFailed" translate="yes" xml:space="preserve">
+          <source>Unable to clear the folder size cache: {0}</source>
+          <target state="new">Nelze vymazat mezipaměť velikosti složky: {0}</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheCleared" translate="yes" xml:space="preserve">
+          <source>Folder size cache cleared. It will be created again automatically.</source>
+          <target state="new">Mezipaměť velikosti složky byla vymazána. Znovu se automaticky vytvoří.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearing" translate="yes" xml:space="preserve">
+          <source>Clearing folder size cache…</source>
+          <target state="new">Mazání mezipaměti velikosti složky…</target>
+        </trans-unit>
         <trans-unit id="FolderThumbStyleChangeNotice" translate="yes" xml:space="preserve">
           <source>Changing thumbnail style requires clearing all stored thumbnails (use button above)</source>
           <target state="new">Při změně stylu miniatur je nutné vymazat místní databázi miniatur (použijte tlačítko výše).</target>
@@ -792,6 +844,10 @@ Přetažením v rámci stejné jednotky dojde k přesunutí, v opačném přípa
         <trans-unit id="Font" translate="yes" xml:space="preserve">
           <source>Font</source>
           <target state="new">Písmo</target>
+        </trans-unit>
+        <trans-unit id="FontNumbersInfo" translate="yes" xml:space="preserve">
+          <source>Displays numbers in bold, fixed-width characters so they stand out in file names.</source>
+          <target state="new">Zobrazuje čísla tučným písmem s pevnou šířkou, aby vynikla v názvech souborů.</target>
         </trans-unit>
         <trans-unit id="FontSize" translate="yes" xml:space="preserve">
           <source>Font size</source>
@@ -1049,6 +1105,10 @@ Je nutné program restartovat.</target>
 This should be enabled if program is set as a default file manager</source>
           <target state="new">Pokud je volba zapnuta, program zůstane v systémové liště a bude ho možné spustit rychleji. Pokud je program nastaven jako výchozí správce souborů, měli byste tuto volbu zapnout.</target>
         </trans-unit>
+        <trans-unit id="KeepTabNameOnFolderChange" translate="yes" xml:space="preserve">
+          <source>Keep tab name when changing folders</source>
+          <target state="new">Při změně složek ponechte název karty</target>
+        </trans-unit>
         <trans-unit id="Language" translate="yes" xml:space="preserve">
           <source>Language</source>
           <target state="new">Jazyk</target>
@@ -1061,6 +1121,10 @@ Some translations may include machine-translated text. Community improvements ar
         <trans-unit id="LastUpdateXDays" translate="yes" xml:space="preserve">
           <source>This version was built {0} day(s) ago</source>
           <target state="new">Tato verze byla vytvořena před {0} dny</target>
+        </trans-unit>
+        <trans-unit id="LimitAutomaticThumbnailExclusion" translate="yes" xml:space="preserve">
+          <source>Limit automatic thumbnail exclusion to certain file types</source>
+          <target state="new">Omezte automatické vyloučení miniatur na určité typy souborů</target>
         </trans-unit>
         <trans-unit id="LimitFileNameLength" translate="yes" xml:space="preserve">
           <source>Limit file name length for maximum compatibility with other software (Windows' 260 character full path limit)</source>
@@ -1201,7 +1265,7 @@ Some translations may include machine-translated text. Community improvements ar
           <note from="resx">Message if context menu is empty</note>
           <note from="MultilingualBuild">Message if context menu is empty</note></trans-unit>
         <trans-unit id="NoUpdatesFound" translate="yes" xml:space="preserve">
-          <source>No updates found</source>
+          <source>You are up to date</source>
           <target state="new">Nebyly nalezeny žádné aktualizace</target>
         </trans-unit>
         <trans-unit id="NotificationLevel" translate="yes" xml:space="preserve">
@@ -1780,13 +1844,13 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
           <target state="new">V náhledu zobrazuje atributy souborů, stav synchronizace, šifrované informace a informace o opětovném zpracování.</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
-          <source>Show Metadata on network files</source>
-          <target state="new">Zobrazit metadata síťových souborů</target>
+        <trans-unit id="ShowMetadataOnNetworkInDetails" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the Details pane</source>
+          <target state="new">Zobrazovat metadata síťových souborů v podokně podrobností</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetworkInfo" translate="yes" xml:space="preserve">
-          <source>Off by default as it makes browsing network folders slower</source>
-          <target state="new">Ve výchozím nastavení je volba vypnuta, protože zpomaluje procházení síťových složek</target>
+        <trans-unit id="ShowMetadataOnNetworkInFileList" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the file list</source>
+          <target state="new">Zobrazovat metadata síťových souborů v seznamu souborů</target>
         </trans-unit>
         <trans-unit id="ShowNetworksInSidebar" translate="yes" xml:space="preserve">
           <source>Show Networks group in sidebar</source>
@@ -2100,6 +2164,10 @@ Podpora bez Undo
           <source>Files starting with dot</source>
           <target state="new">Soubory začínající tečkou</target>
         </trans-unit>
+        <trans-unit id="UpdateCheckFailed" translate="yes" xml:space="preserve">
+          <source>Couldn’t check for updates.</source>
+          <target state="new">Aktualizace se nepodařilo zkontrolovat.</target>
+        </trans-unit>
         <trans-unit id="UpdateCheckFrequency_Daily" translate="yes" xml:space="preserve">
           <source>Daily</source>
           <target state="new">Denní</target>
@@ -2233,6 +2301,14 @@ Vkládání stránek do programu Adobe Acrobat však nefunguje ani s jednou volb
           <source>This will show slow items from SendTo submenu, but opening menu will take longer or cause freezing if send-to destinations are slow to respond, so it is off by default</source>
           <target state="new">Umožní zobrazit i pomalé položky z podnabídky Odeslat, ale otevření nabídky bude trvat déle nebo může způsobit zamrznutí, pokud cíle odesílání reagují pomalu, takže je volba ve výchozím nastavení vypnuta</target>
         </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperations" translate="yes" xml:space="preserve">
+          <source>Use alternative Windows copy and move handler (experimental)</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperationsInfo" translate="yes" xml:space="preserve">
+          <source>Applies to copy and move operations handled by Explorer. Try this if moving OneDrive or SharePoint files changes their sharing links.</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="UseSingleNewItemButton" translate="yes" xml:space="preserve">
           <source>Show a single New Item button instead of 3 buttons for New File/Folder/Note</source>
           <target state="new">Zobrazit jediné tlačítko Nová položka namísto tří tlačítek pro Nový soubor/složku/poznámku.</target>
@@ -2274,6 +2350,10 @@ Vkládání stránek do programu Adobe Acrobat však nefunguje ani s jednou volb
           <source>Register Win+E hotkey</source>
           <target state="new">Zaregistrujte klávesovou zkratku Win+E</target>
         </trans-unit>
+        <trans-unit id="WinEUnavailableInfo" translate="yes" xml:space="preserve">
+          <source>⚠ Recent Windows 11 updates prevent OneCommander from replacing the Win+E shortcut.</source>
+          <target state="new">⚠ Nedávné aktualizace Windows 11 brání OneCommanderu nahradit zkratku Win+E.</target>
+        </trans-unit>
         <trans-unit id="WinEUnregister" translate="yes" xml:space="preserve">
           <source>Unregister hotkey</source>
           <target state="new">Zrušení registrace klávesové zkratky</target>
@@ -2302,6 +2382,10 @@ Vkládání stránek do programu Adobe Acrobat však nefunguje ani s jednou volb
         <trans-unit id="WindowSettings" translate="yes" xml:space="preserve">
           <source>OneCommander Settings</source>
           <target state="new">Nastavení OneCommander</target>
+        </trans-unit>
+        <trans-unit id="WindowsAccent" translate="yes" xml:space="preserve">
+          <source>Windows accent</source>
+          <target state="new">Barva zvýraznění Windows</target>
         </trans-unit>
         <trans-unit id="WindowsDefault" translate="yes" xml:space="preserve">
           <source>Windows default</source>
@@ -2923,8 +3007,8 @@ Zvolte způsob, jak je extrahovat:</target>
           <source>Folders are sorted only if total size has been calculated</source>
           <target state="new">Složky jsou seřazeny pouze v případě, že byla vypočtena celková velikost</target>
         </trans-unit>
-        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve">
-          <source>Full refresh. Force-checks for new items and recalculates all folder sizes</source>
+        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="new">Úplné obnovení. Vynutí kontroly nových položek a přepočítá všechny velikosti složek</target>
           <note from="MultilingualBuild">tooltip on refresh in UI. \ n makes new line</note></trans-unit>
         <trans-unit id="GlobalSettings" translate="yes" xml:space="preserve">
@@ -3694,8 +3778,8 @@ Zvolte způsob, jak je extrahovat:</target>
           <source>Browse phone</source>
           <target state="new">Procházet složky telefonu</target>
           <note from="MultilingualBuild">In drives menu</note></trans-unit>
-        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve">
-          <source>Refresh everything</source>
+        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh drives and folders</source>
           <target state="new">Obnovit vše</target>
         </trans-unit>
         <trans-unit id="Menu_RegenerateThumbnail" translate="yes" xml:space="preserve">
@@ -4296,10 +4380,6 @@ Choose how to proceed:</source>
           <source>Couldn't load text preview</source>
           <target state="new">Nelze načíst náhled textu</target>
         </trans-unit>
-        <trans-unit id="Preview_Loading" translate="yes" xml:space="preserve">
-          <source>Loading...</source>
-          <target state="new">Nahrávám...</target>
-        </trans-unit>
         <trans-unit id="Preview_NextPage_TT" translate="yes" xml:space="preserve">
           <source>Next page</source>
           <target state="new">Další stránka</target>
@@ -4348,8 +4428,8 @@ Choose how to proceed:</source>
           <source>Recycle Bin</source>
           <target state="new">Koš</target>
         </trans-unit>
-        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve">
-          <source>Refresh content (this type of folder cannot be auto-refreshed)</source>
+        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="new">Aktualizuj obsah (tento typ složky nelze aktualizovat automatizovaně)</target>
           <note from="MultilingualBuild">Tooltip for refresh button for recycle bin and changes pane</note></trans-unit>
         <trans-unit id="RememberChoice" translate="yes" xml:space="preserve">
@@ -4724,6 +4804,24 @@ Složky nelze řadit</target>
           <source>Start</source>
           <target state="new">Start</target>
           <note from="MultilingualBuild">Wizard step start the program</note></trans-unit>
+        <trans-unit id="Loading" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Loading...</source>
+  <target state="translated">Nahrávám...</target>
+</trans-unit>
+        <trans-unit id="DetailsExtension" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Extension</source>
+  <target state="translated">Přípona</target>
+</trans-unit>
+        <trans-unit id="DetailsTime" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Time</source>
+  <target state="translated">Čas</target>
+          <note from="MultilingualBuild">Clock time shown for a file timestamp.</note>
+  <note from="resx">Clock time shown for a file timestamp.</note>
+</trans-unit>
+        <trans-unit id="DetailsOwner" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Owner</source>
+  <target state="translated">Vlastník</target>
+</trans-unit>
       </group>
     </body>
   </file>
@@ -4847,6 +4945,831 @@ Složky nelze řadit</target>
           <source>Y offset</source>
           <target state="new">Posun Y</target>
         </trans-unit>
+      </group>
+    </body>
+  </file>
+  <file datatype="xml" source-language="en-US" target-language="cs" original="RAPIDRIVE/PROPERTIES/RESOURCESABOUT.RESX" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <body>
+      <group id="RAPIDRIVE/PROPERTIES/RESOURCESABOUT.RESX" datatype="resx">
+        <trans-unit id="ChangesLog" translate="yes" xml:space="preserve">
+        <source>Changes log / release notes</source>
+        <target state="translated">Přehled změn / poznámky k vydání</target>
+        <note from="resx">We may end up using only one, both shown for now</note>
+      </trans-unit>
+        <trans-unit id="CreditsAndContributors" translate="yes" xml:space="preserve">
+        <source>Credits and contributors</source>
+        <target state="translated">Přispěvatelé a zásluhy</target>
+      </trans-unit>
+        <trans-unit id="DeactivateLicense" translate="yes" xml:space="preserve">
+        <source>Deactivate license</source>
+        <target state="translated">Deaktivovat licenci</target>
+      </trans-unit>
+        <trans-unit id="DLG_DeactivateLicenseConfirmation" translate="yes" xml:space="preserve">
+        <source>Are you sure you want to deactivate license? You will need to enter Pro License key to activate it again</source>
+        <target state="translated">Opravdu chcete deaktivovat licenci? Pro opětovnou aktivaci budete muset zadat licenční klíč</target>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
+        <trans-unit id="EduLicense" translate="yes" xml:space="preserve">
+        <source>Educational institution license</source>
+        <target state="translated">Licence pro vzdělávací instituce</target>
+      </trans-unit>
+        <trans-unit id="Email" translate="yes" xml:space="preserve">
+        <source>Email</source>
+        <target state="translated">E-mail</target>
+      </trans-unit>
+        <trans-unit id="EmailCopiedToClipboard" translate="yes" xml:space="preserve">
+        <source>Email address copied to clipboard</source>
+        <target state="translated">E-mailová adresa je zkopírována do schránky</target>
+      </trans-unit>
+        <trans-unit id="EnterLicense" translate="yes" xml:space="preserve">
+        <source>Enter license</source>
+        <target state="translated">Zadejte licenci</target>
+      </trans-unit>
+        <trans-unit id="ExeLocation" translate="yes" xml:space="preserve">
+        <source>Exe location</source>
+        <target state="translated">Umístění exe souboru</target>
+      </trans-unit>
+        <trans-unit id="Forum" translate="yes" xml:space="preserve">
+        <source>Forum</source>
+        <target state="translated">Fórum</target>
+      </trans-unit>
+        <trans-unit id="FullVersion" translate="yes" xml:space="preserve">
+        <source>Full version - PRO license</source>
+        <target state="translated">Plná verze - licence PRO</target>
+        <note from="resx">In about dialog</note>
+      </trans-unit>
+        <trans-unit id="KickstarterBackers" translate="yes" xml:space="preserve">
+        <source>The first version of this program has been funded thanks to these 406 Kickstarter backers (names shown as in the Kickstarter profile):</source>
+        <target state="translated">První verze tohoto programu byla financována díky těmto 406 podporovatelům Kickstarteru (jména jsou uvedena v profilu Kickstarter):</target>
+      </trans-unit>
+        <trans-unit id="LicenseAgreement" translate="yes" xml:space="preserve">
+        <source>License Agreement</source>
+        <target state="translated">Licenční smlouva</target>
+      </trans-unit>
+        <trans-unit id="LicensedTo" translate="yes" xml:space="preserve">
+        <source>Licensed to:</source>
+        <target state="translated">Licence je udělena:</target>
+        <note from="resx">Future type of named licenses</note>
+      </trans-unit>
+        <trans-unit id="NonCommercialUse" translate="yes" xml:space="preserve">
+        <source>Non-commercial use</source>
+        <target state="translated">Nekomerční použití</target>
+      </trans-unit>
+        <trans-unit id="OpensWebBrowser" translate="yes" xml:space="preserve">
+        <source>Opens web browser</source>
+        <target state="translated">Otevře webový prohlížeč</target>
+      </trans-unit>
+        <trans-unit id="ProLicenseRequired" translate="yes" xml:space="preserve">
+        <source>The Pro license is required for commercial use</source>
+        <target state="translated">Pro komerční použití je vyžadována licence verze Pro</target>
+      </trans-unit>
+        <trans-unit id="RateOnMicrosoftStore" translate="yes" xml:space="preserve">
+        <source>Rate on Microsoft Store</source>
+        <target state="translated">Ohodnotit v Microsoft Storu</target>
+      </trans-unit>
+        <trans-unit id="ReadUserManual" translate="yes" xml:space="preserve">
+        <source>Before contacting support, please read the user manual</source>
+        <target state="translated">Než se obrátíte na podporu, přečtěte si uživatelskou příručku</target>
+      </trans-unit>
+        <trans-unit id="SearchName" translate="yes" xml:space="preserve">
+        <source>Search name</source>
+        <target state="translated">Hledaný název</target>
+        <note from="resx">Textbox watermark in about dialog</note>
+      </trans-unit>
+        <trans-unit id="SettingsLocation" translate="yes" xml:space="preserve">
+        <source>Settings location</source>
+        <target state="translated">Umístění nastavení</target>
+      </trans-unit>
+        <trans-unit id="Shortcuts" translate="yes" xml:space="preserve">
+        <source>Shortcuts</source>
+        <target state="translated">Klávesové zkratky</target>
+      </trans-unit>
+        <trans-unit id="TabAbout" translate="yes" xml:space="preserve">
+        <source>About</source>
+        <target state="translated">O aplikaci</target>
+        <note from="resx">AboutWindow Tab</note>
+      </trans-unit>
+        <trans-unit id="TabBackers" translate="yes" xml:space="preserve">
+        <source>Backers</source>
+        <target state="translated">Podporovatelé</target>
+        <note from="resx">AboutWindow Tab</note>
+      </trans-unit>
+        <trans-unit id="TabHelp" translate="yes" xml:space="preserve">
+        <source>Help</source>
+        <target state="translated">Pomoc</target>
+        <note from="resx">AboutWindow Tab</note>
+      </trans-unit>
+        <trans-unit id="TabLicenses" translate="yes" xml:space="preserve">
+        <source>Licenses</source>
+        <target state="translated">Licence</target>
+        <note from="resx">AboutWindow Tab</note>
+      </trans-unit>
+        <trans-unit id="TipShortcutEditor" translate="yes" xml:space="preserve">
+        <source>See Shortcuts Editor in Settings 🡢 Advanced</source>
+        <target state="translated">Viz Editor klávesových zkratek v Nastavení 🡢 Pokročilé</target>
+        <note from="resx">Copy this arrow </note>
+      </trans-unit>
+        <trans-unit id="TransferLicense" translate="yes" xml:space="preserve">
+        <source>Transfer license from another PC</source>
+        <target state="translated">Přenesení licence z jiného počítače</target>
+      </trans-unit>
+        <trans-unit id="UpgradeToUserBasedLicense" translate="yes" xml:space="preserve">
+        <source>Upgrade to User-based license</source>
+        <target state="translated">Upgrade na licencování na pojmenovaného uživatele</target>
+        <note from="resx">Shown in about dialog for users with Machine-Based license</note>
+      </trans-unit>
+        <trans-unit id="UserManual" translate="yes" xml:space="preserve">
+        <source>User Manual</source>
+        <target state="translated">Uživatelská příručka</target>
+      </trans-unit>
+        <trans-unit id="UsingDlls" translate="yes" xml:space="preserve">
+        <source>OneCommander uses following DLLs (Libraries)</source>
+        <target state="translated">OneCommander používá následující DLL knihovny:</target>
+      </trans-unit>
+        <trans-unit id="Website" translate="yes" xml:space="preserve">
+        <source>Website</source>
+        <target state="translated">Domovská stránka</target>
+      </trans-unit>
+        <trans-unit id="WindowAbout" translate="yes" xml:space="preserve">
+        <source>About / Help</source>
+        <target state="translated">O aplikaci / Nápověda</target>
+        <note from="resx">About window title</note>
+      </trans-unit>
+      </group>
+    </body>
+  </file>
+  <file datatype="xml" source-language="en-US" target-language="cs" original="RAPIDRIVE/PROPERTIES/RESOURCESFILEAUTOMATOR.RESX" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <body>
+      <group id="RAPIDRIVE/PROPERTIES/RESOURCESFILEAUTOMATOR.RESX" datatype="resx">
+        <trans-unit id="AddRule" translate="yes" xml:space="preserve">
+        <source>Add rule</source>
+        <target state="translated">Přidat pravidlo</target>
+        <note from="resx">FA rule</note>
+      </trans-unit>
+        <trans-unit id="AddWatermark" translate="yes" xml:space="preserve">
+        <source>Add watermark</source>
+        <target state="translated">Přidat vodoznak</target>
+        <note from="resx">FA files list watermark</note>
+      </trans-unit>
+        <trans-unit id="Cancel" translate="yes" xml:space="preserve">
+        <source>Cancel</source>
+        <target state="translated">Storno</target>
+        <note from="resx">FA button</note>
+      </trans-unit>
+        <trans-unit id="CaseExtension" translate="yes" xml:space="preserve">
+        <source>Extension letter case</source>
+        <target state="translated">Velikost písmen v příponě</target>
+      </trans-unit>
+        <trans-unit id="CaseFileName" translate="yes" xml:space="preserve">
+        <source>File name letter case</source>
+        <target state="translated">Velikost písmen v názvu souboru</target>
+      </trans-unit>
+        <trans-unit id="ChangeColorProfile" translate="yes" xml:space="preserve">
+        <source>Change Color Profile to</source>
+        <target state="translated">Změnit barevný profil na</target>
+      </trans-unit>
+        <trans-unit id="ChangeDPI" translate="yes" xml:space="preserve">
+        <source>Change DPI to</source>
+        <target state="translated">Změnit DPI na</target>
+      </trans-unit>
+        <trans-unit id="ChangeQuality" translate="yes" xml:space="preserve">
+        <source>Change quality</source>
+        <target state="translated">Změnit kvalitu</target>
+      </trans-unit>
+        <trans-unit id="Clear" translate="yes" xml:space="preserve">
+        <source>Clear</source>
+        <target state="translated">Vyčistit</target>
+        <note from="resx">FA button</note>
+      </trans-unit>
+        <trans-unit id="ColumnDestination" translate="yes" xml:space="preserve">
+        <source>Destination</source>
+        <target state="translated">Cíl</target>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ColumnErrors_TT" translate="yes" xml:space="preserve">
+        <source>Number of errors. Click to sort.</source>
+        <target state="translated">Počet chyb. Kliknutím seřaďte.</target>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ColumnFile" translate="yes" xml:space="preserve">
+        <source>File</source>
+        <target state="translated">Soubor</target>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ColumnIsNameValid_TT" translate="yes" xml:space="preserve">
+        <source>Name validity</source>
+        <target state="translated">Platnost názvu</target>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ColumnNewName" translate="yes" xml:space="preserve">
+        <source>New file name</source>
+        <target state="translated">Nový název souboru</target>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ColumnOperation" translate="yes" xml:space="preserve">
+        <source>Operation</source>
+        <target state="translated">Operace</target>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ColumnSource" translate="yes" xml:space="preserve">
+        <source>Source</source>
+        <target state="translated">Zdroj</target>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ColumnStatus" translate="yes" xml:space="preserve">
+        <source>Status</source>
+        <target state="translated">Stav</target>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ConvertHashtag" translate="yes" xml:space="preserve">
+        <source>Convert # into sequential number starting at</source>
+        <target state="translated">Převeďte # na pořadové číslo začínající na</target>
+      </trans-unit>
+        <trans-unit id="ConvertHashtag_TT" translate="yes" xml:space="preserve">
+        <source>Tip: To add 4 trailing zeros write #### in rule</source>
+        <target state="translated">Tip: Chcete-li přidat 4 koncové nuly, napište do pravidla ####</target>
+      </trans-unit>
+        <trans-unit id="DateTimeDay" translate="yes" xml:space="preserve">
+        <source>Day</source>
+        <target state="translated">Den</target>
+      </trans-unit>
+        <trans-unit id="DateTimeHour" translate="yes" xml:space="preserve">
+        <source>Hour</source>
+        <target state="translated">Hodina</target>
+      </trans-unit>
+        <trans-unit id="DateTimeMinute" translate="yes" xml:space="preserve">
+        <source>Minute</source>
+        <target state="translated">Minuta</target>
+      </trans-unit>
+        <trans-unit id="DateTimeMonth" translate="yes" xml:space="preserve">
+        <source>Month</source>
+        <target state="translated">Měsíc</target>
+      </trans-unit>
+        <trans-unit id="DateTimeYear" translate="yes" xml:space="preserve">
+        <source>Year</source>
+        <target state="translated">Rok</target>
+      </trans-unit>
+        <trans-unit id="Description" translate="yes" xml:space="preserve">
+        <source>Description</source>
+        <target state="translated">Popis</target>
+      </trans-unit>
+        <trans-unit id="DestinationDir" translate="yes" xml:space="preserve">
+        <source>Output folder defined by folder rules</source>
+        <target state="translated">Cílová složka určená pravidly složky</target>
+        <note from="resx">FA Tooltip explanation of argument</note>
+      </trans-unit>
+        <trans-unit id="DestinationFile" translate="yes" xml:space="preserve">
+        <source>Output filename as result of folder and file rules</source>
+        <target state="translated">Cílový název souboru určený pravidly složky a souboru</target>
+        <note from="resx">FA Tooltip explanation of argument</note>
+      </trans-unit>
+        <trans-unit id="DLG_Busy" translate="yes" xml:space="preserve">
+        <source>Please wait operation to finish before adding new items</source>
+        <target state="translated">Před přidáním nových položek počkejte na dokončení operace</target>
+      </trans-unit>
+        <trans-unit id="FileNamingRules" translate="yes" xml:space="preserve">
+        <source>File naming rules</source>
+        <target state="translated">Pravidla pro pojmenování souborů</target>
+        <note from="resx">FA</note>
+      </trans-unit>
+        <trans-unit id="FolderRules" translate="yes" xml:space="preserve">
+        <source>Destination folder rules</source>
+        <target state="translated">Pravidla pro pojmenování cílové složky</target>
+        <note from="resx">FA</note>
+      </trans-unit>
+        <trans-unit id="FolderSameAsSource" translate="yes" xml:space="preserve">
+        <source>Same as source folder</source>
+        <target state="translated">Shodně jako zdrojová složka</target>
+      </trans-unit>
+        <trans-unit id="ForcedExtension" translate="yes" xml:space="preserve">
+        <source>Forced new file extension</source>
+        <target state="translated">Vynucená nová přípona souboru</target>
+        <note from="resx">FA</note>
+      </trans-unit>
+        <trans-unit id="ForcedExtension_TT" translate="yes" xml:space="preserve">
+        <source>Leave blank to keep the original extension</source>
+        <target state="translated">Ponechte prázdné, chcete-li zachovat původní příponu</target>
+        <note from="resx">FA</note>
+      </trans-unit>
+        <trans-unit id="HeaderNaming" translate="yes" xml:space="preserve">
+        <source>Naming</source>
+        <target state="translated">Pojmenování</target>
+        <note from="resx">FA control group header</note>
+      </trans-unit>
+        <trans-unit id="HeaderOperation" translate="yes" xml:space="preserve">
+        <source>Operation</source>
+        <target state="translated">Operace</target>
+      </trans-unit>
+        <trans-unit id="IgnoreCase" translate="yes" xml:space="preserve">
+        <source>Ignore case</source>
+        <target state="translated">Ignorovat velikost písmen</target>
+      </trans-unit>
+        <trans-unit id="InvalidRegExSyntax" translate="yes" xml:space="preserve">
+        <source>Invalid RegEx syntax</source>
+        <target state="translated">Neplatná syntaxe regulárního výrazu</target>
+      </trans-unit>
+        <trans-unit id="Lowercase" translate="yes" xml:space="preserve">
+        <source>lowercase</source>
+        <target state="translated">malými písmeny</target>
+      </trans-unit>
+        <trans-unit id="MSG_FileAlreadyExists" translate="yes" xml:space="preserve">
+        <source>File with this name already exists</source>
+        <target state="translated">Soubor s tímto názvem již existuje</target>
+      </trans-unit>
+        <trans-unit id="MSG_FileNameConflict" translate="yes" xml:space="preserve">
+        <source>File name conflict</source>
+        <target state="translated">Konflikt v názvu souboru</target>
+        <note from="resx">Another file name exists with this name (for Automator rename)</note>
+      </trans-unit>
+        <trans-unit id="MSG_FileNameConflict2" translate="yes" xml:space="preserve">
+        <source>Another file will get the same name (check file name rules)</source>
+        <target state="translated">Další soubor bude mít shodný název souboru (zkontrolujte pravidla pro název souboru)</target>
+      </trans-unit>
+        <trans-unit id="MSG_FileNameInvalidCharacters" translate="yes" xml:space="preserve">
+        <source>File contains invalid characters</source>
+        <target state="translated">Název souboru obsahuje neplatné znaky</target>
+      </trans-unit>
+        <trans-unit id="MSG_FolderNameInvalidCharacters" translate="yes" xml:space="preserve">
+        <source>Folder name contains invalid characters</source>
+        <target state="translated">Název složky obsahuje neplatné znaky</target>
+      </trans-unit>
+        <trans-unit id="MSG_NotImage" translate="yes" xml:space="preserve">
+        <source>Not image</source>
+        <target state="translated">Není to obrázek</target>
+      </trans-unit>
+        <trans-unit id="MSG_Processing" translate="yes" xml:space="preserve">
+        <source>Processing...</source>
+        <target state="translated">Probíhá zpracování...</target>
+      </trans-unit>
+        <trans-unit id="MSG_RunningScript" translate="yes" xml:space="preserve">
+        <source>Running script...</source>
+        <target state="translated">Skript je spuštěn...</target>
+      </trans-unit>
+        <trans-unit id="MSG_RunScript" translate="yes" xml:space="preserve">
+        <source>Run script</source>
+        <target state="translated">Spustí se skript</target>
+      </trans-unit>
+        <trans-unit id="MSG_SameName" translate="yes" xml:space="preserve">
+        <source>Same name</source>
+        <target state="translated">Shodný název</target>
+      </trans-unit>
+        <trans-unit id="OperationConvert" translate="yes" xml:space="preserve">
+        <source>Convert to</source>
+        <target state="translated">Převést na</target>
+        <note from="resx">FA operation Convert to JPG</note>
+      </trans-unit>
+        <trans-unit id="OperationRename" translate="yes" xml:space="preserve">
+        <source>Rename</source>
+        <target state="translated">Přejmenovat</target>
+        <note from="resx">FA operation rename</note>
+      </trans-unit>
+        <trans-unit id="OperationRunScript" translate="yes" xml:space="preserve">
+        <source>Run script</source>
+        <target state="translated">Spuštění skriptu</target>
+        <note from="resx">FA operation Run script operation</note>
+      </trans-unit>
+        <trans-unit id="ParentName" translate="yes" xml:space="preserve">
+        <source>Parent folder name</source>
+        <target state="translated">Název nadřazené složky</target>
+        <note from="resx">FA Tooltip explanation of argument</note>
+      </trans-unit>
+        <trans-unit id="Presets" translate="yes" xml:space="preserve">
+        <source>Presets</source>
+        <target state="translated">Předvolby</target>
+      </trans-unit>
+        <trans-unit id="Preview" translate="yes" xml:space="preserve">
+        <source>Preview</source>
+        <target state="translated">Náhled</target>
+        <note from="resx">FA button</note>
+      </trans-unit>
+        <trans-unit id="Process" translate="yes" xml:space="preserve">
+        <source>Process</source>
+        <target state="translated">Zpracovat</target>
+        <note from="resx">FA button</note>
+      </trans-unit>
+        <trans-unit id="RegExEndOfString" translate="yes" xml:space="preserve">
+        <source>End of string</source>
+        <target state="translated">Konec řetězce</target>
+        <note from="resx">FA - in Regex tooltip</note>
+      </trans-unit>
+        <trans-unit id="RegExMatchNumbers" translate="yes" xml:space="preserve">
+        <source>Match numbers</source>
+        <target state="translated">Jakékoli číslo</target>
+        <note from="resx">FA - in Regex tooltip</note>
+      </trans-unit>
+        <trans-unit id="RegExMatchWord" translate="yes" xml:space="preserve">
+        <source>Match word</source>
+        <target state="translated">Jakékoli slovo</target>
+        <note from="resx">FA - in Regex tooltip</note>
+      </trans-unit>
+        <trans-unit id="RegExReplacePattern" translate="yes" xml:space="preserve">
+        <source>Replace pattern</source>
+        <target state="translated">Nahradit podle vzoru</target>
+        <note from="resx">FA - in Regex tooltip (NOT USED)</note>
+      </trans-unit>
+        <trans-unit id="RegExStartOfString" translate="yes" xml:space="preserve">
+        <source>Start of string</source>
+        <target state="translated">Začátek řetězce</target>
+        <note from="resx">FA - in Regex tooltip</note>
+      </trans-unit>
+        <trans-unit id="RegExWordToReplace" translate="yes" xml:space="preserve">
+        <source>Word to replace or RegEx pattern</source>
+        <target state="translated">Slovo, které chcete nahradit nebo regulární výraz</target>
+        <note from="resx">FA - in Regex tooltip</note>
+      </trans-unit>
+        <trans-unit id="ReplaceInvalidChars" translate="yes" xml:space="preserve">
+        <source>Replace invalid characters with</source>
+        <target state="translated">Nahradit neplatné znaky</target>
+        <note from="resx">FA - follows with textbox</note>
+      </trans-unit>
+        <trans-unit id="Resize" translate="yes" xml:space="preserve">
+        <source>Resize</source>
+        <target state="translated">Změnit velikost</target>
+      </trans-unit>
+        <trans-unit id="ResizeFilter" translate="yes" xml:space="preserve">
+        <source>Resize filter</source>
+        <target state="translated">Filtr pro změnu velikosti</target>
+        <note from="resx">FA; as in image interpolation filter</note>
+      </trans-unit>
+        <trans-unit id="ResizeInterpolation" translate="yes" xml:space="preserve">
+        <source>Resize interpolation</source>
+        <target state="translated">Interpolace změny velikosti</target>
+      </trans-unit>
+        <trans-unit id="ResizeModeFitWithin" translate="yes" xml:space="preserve">
+        <source>Fit within</source>
+        <target state="translated">Umístit do</target>
+        <note from="resx">Resizing mode</note>
+      </trans-unit>
+        <trans-unit id="ResizeModeFixedHeight" translate="yes" xml:space="preserve">
+        <source>Fixed height</source>
+        <target state="translated">Pevná výška</target>
+        <note from="resx">Resizing mode</note>
+      </trans-unit>
+        <trans-unit id="ResizeModeFixedWidth" translate="yes" xml:space="preserve">
+        <source>Fixed width</source>
+        <target state="translated">Pevná šířka</target>
+        <note from="resx">Resizing mode</note>
+      </trans-unit>
+        <trans-unit id="ResizeModeMinimumSize" translate="yes" xml:space="preserve">
+        <source>Minimum size</source>
+        <target state="translated">Minimální velikost</target>
+        <note from="resx">Resizing mode</note>
+      </trans-unit>
+        <trans-unit id="ResizeMoreOptions" translate="yes" xml:space="preserve">
+        <source>More options</source>
+        <target state="translated">Další možnosti</target>
+        <note from="resx">Button to revel more resizing options</note>
+      </trans-unit>
+        <trans-unit id="ResizeShrinkOnly" translate="yes" xml:space="preserve">
+        <source>Shrink only</source>
+        <target state="translated">Pouze zmenšit</target>
+        <note from="resx">Checkbox to only make images smaller</note>
+      </trans-unit>
+        <trans-unit id="Result_Done" translate="yes" xml:space="preserve">
+        <source>Done</source>
+        <target state="translated">Dokončeno</target>
+        <note from="resx">Status or operation that is finished</note>
+      </trans-unit>
+        <trans-unit id="Result_OperationError" translate="yes" xml:space="preserve">
+        <source>Error performing operation</source>
+        <target state="translated">Chyba při provádění operace</target>
+        <note from="resx">Status or operation</note>
+      </trans-unit>
+        <trans-unit id="Result_TaskCancelled" translate="yes" xml:space="preserve">
+        <source>Task cancelled</source>
+        <target state="translated">Úloha byla zrušena</target>
+        <note from="resx">Status or operation</note>
+      </trans-unit>
+        <trans-unit id="Rotate" translate="yes" xml:space="preserve">
+        <source>Rotate</source>
+        <target state="translated">Otočit</target>
+      </trans-unit>
+        <trans-unit id="RuleReplace" translate="yes" xml:space="preserve">
+        <source>Replace</source>
+        <target state="translated">Nahradit</target>
+        <note from="resx">FA rule type</note>
+      </trans-unit>
+        <trans-unit id="RuleTypeDocument" translate="yes" xml:space="preserve">
+        <source>Document</source>
+        <target state="translated">Dokument</target>
+        <note from="resx">FA rule type</note>
+      </trans-unit>
+        <trans-unit id="RuleTypeImage" translate="yes" xml:space="preserve">
+        <source>Image</source>
+        <target state="translated">Obrázek</target>
+        <note from="resx">FA rule type</note>
+      </trans-unit>
+        <trans-unit id="RuleTypeSimple" translate="yes" xml:space="preserve">
+        <source>Simple</source>
+        <target state="translated">Snadné</target>
+        <note from="resx">FA rule type</note>
+      </trans-unit>
+        <trans-unit id="RuleTypeVideo" translate="yes" xml:space="preserve">
+        <source>Video</source>
+        <target state="translated">Video</target>
+        <note from="resx">FA rule type</note>
+      </trans-unit>
+        <trans-unit id="ScriptOptions" translate="yes" xml:space="preserve">
+        <source>Script Options</source>
+        <target state="translated">Možnosti skriptu</target>
+      </trans-unit>
+        <trans-unit id="ScriptShowInStatus" translate="yes" xml:space="preserve">
+        <source>Show shell output in Status area (otherwise CMD window will open)</source>
+        <target state="translated">Zobrazit výstup příkazového řádku ve stavové oblasti (jinak bude otevřeno okno CMD)</target>
+        <note from="resx">Checkbox text</note>
+      </trans-unit>
+        <trans-unit id="ScriptShowInStatus_TT" translate="yes" xml:space="preserve">
+        <source>Uncheck if you want it to be cancelable. Press Ctrl+C in CMD window to cancel operation</source>
+        <target state="translated">Zrušte zaškrtnutí, pokud chcete, aby bylo možné běh skritpu zrušit. Pro zrušení stiskněte v okně CMD klávesy Ctrl+C</target>
+        <note from="resx">Checkbox text tooltip</note>
+      </trans-unit>
+        <trans-unit id="ShowSourceAndDestColumns" translate="yes" xml:space="preserve">
+        <source>Show Source and Destination columns in the files list</source>
+        <target state="translated">Zobrazit sloupce Zdroj a Cíl v seznamu souborů</target>
+        <note from="resx">Checkbox text</note>
+      </trans-unit>
+        <trans-unit id="SourceDir" translate="yes" xml:space="preserve">
+        <source>Source folder of the file</source>
+        <target state="translated">Zdrojová složka souboru</target>
+        <note from="resx">FA Tooltip explanation of argument</note>
+      </trans-unit>
+        <trans-unit id="SourceFile" translate="yes" xml:space="preserve">
+        <source>Full path to file</source>
+        <target state="translated">Úplná cesta k souboru</target>
+        <note from="resx">FA Tooltip explanation of argument</note>
+      </trans-unit>
+        <trans-unit id="TT_Example" translate="yes" xml:space="preserve">
+        <source>Example</source>
+        <target state="translated">Příklad</target>
+        <note from="resx">Tooltip as in Example: File Name</note>
+      </trans-unit>
+        <trans-unit id="TT_ExampleOutput" translate="yes" xml:space="preserve">
+        <source>Out</source>
+        <target state="translated">Výstup</target>
+        <note from="resx">Tooltip as in Out: File Name</note>
+      </trans-unit>
+        <trans-unit id="TT_OriginalFilename" translate="yes" xml:space="preserve">
+        <source>Original filename</source>
+        <target state="translated">Původní název souboru</target>
+      </trans-unit>
+        <trans-unit id="TT_PreviousRuleOutput" translate="yes" xml:space="preserve">
+        <source>Output from previous rule</source>
+        <target state="translated">Výstup z předchozího pravidla</target>
+      </trans-unit>
+        <trans-unit id="TT_SequentialNumber" translate="yes" xml:space="preserve">
+        <source>Seqential number</source>
+        <target state="translated">Sekvence čísel</target>
+      </trans-unit>
+        <trans-unit id="Unchanged" translate="yes" xml:space="preserve">
+        <source>Unchanged</source>
+        <target state="translated">Neměnit</target>
+        <note from="resx">Option in dropdown</note>
+      </trans-unit>
+        <trans-unit id="Uppercase" translate="yes" xml:space="preserve">
+        <source>UPPERCASE</source>
+        <target state="translated">VELKÝMI PÍSMENY</target>
+      </trans-unit>
+        <trans-unit id="Watermark_DragFilesHereOrPaste" translate="yes" xml:space="preserve">
+        <source>Drag files here or paste with Ctrl+V</source>
+        <target state="translated">Přetáhněte sem soubory nebo je vložte pomocí Ctrl+V</target>
+      </trans-unit>
+      </group>
+    </body>
+  </file>
+  <file datatype="xml" source-language="en-US" target-language="cs" original="RAPIDRIVE/PROPERTIES/RESOURCESLICENSING.RESX" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <body>
+      <group id="RAPIDRIVE/PROPERTIES/RESOURCESLICENSING.RESX" datatype="resx">
+        <trans-unit id="AlreadyPurchased" translate="yes" xml:space="preserve">
+        <source>Already purchased?</source>
+        <target state="translated">Už jste zakoupili licenci?</target>
+      </trans-unit>
+        <trans-unit id="AnonymizedHardwareID" translate="yes" xml:space="preserve">
+        <source>Machine ID:</source>
+        <target state="translated">ID počítače:</target>
+      </trans-unit>
+        <trans-unit id="AnonymizedHardwareIDCopy" translate="yes" xml:space="preserve">
+        <source>Click to copy Hardware ID to clipboard and open OneCommander.com</source>
+        <target state="translated">Kliknutím zkopírujte ID hardwaru do schránky a otevřete stránku OneCommander.com</target>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
+        <trans-unit id="AnonymizedHardwareIDGenerating" translate="yes" xml:space="preserve">
+        <source>Generating Anonymized Machine ID... </source>
+        <target state="translated">Generuje se anonymizované ID počítače... </target>
+      </trans-unit>
+        <trans-unit id="DLG_LicenseCodeWrong" translate="yes" xml:space="preserve">
+        <source>The entered license key doesn't match this Machine ID. If you have purchased Pro license for another machine and would like to move it to this one, reply to the original purchase confirmation email and include the Machine ID from above.</source>
+        <target state="translated">Zadaný licenční klíč neodpovídá tomuto ID počítače. Pokud jste zakoupili licenci Pro pro jiný počítač a chcete ji přesunout na tento, odpovězte na původní e-mail s potvrzením nákupu a uveďte ID počítače shora.</target>
+      </trans-unit>
+        <trans-unit id="DLG_ThankYou" translate="yes" xml:space="preserve">
+        <source>Thank you for the purchase and supporting program development. Please restart the program to enable all features</source>
+        <target state="translated">Děkujeme za nákup a podporu rozvoje programu. Chcete-li začít používat všechny funkce, restartujte program</target>
+      </trans-unit>
+        <trans-unit id="GetMSI" translate="yes" xml:space="preserve">
+        <source>Get Pro license without Microsoft account</source>
+        <target state="translated">Získejte Pro licenci bez účtu Microsoft</target>
+      </trans-unit>
+        <trans-unit id="GetOnMicrosoftStore" translate="yes" xml:space="preserve">
+        <source>Get it on Microsoft Store</source>
+        <target state="translated">Získat v Microsoft Storu</target>
+      </trans-unit>
+        <trans-unit id="LicenseCode" translate="yes" xml:space="preserve">
+        <source>License key:</source>
+        <target state="translated">Licenční klíč:</target>
+      </trans-unit>
+        <trans-unit id="LicenseCodeWrong" translate="yes" xml:space="preserve">
+        <source>Wrong license length</source>
+        <target state="translated">Špatná délka licenčního klíče</target>
+      </trans-unit>
+        <trans-unit id="LicenseSiteOpenError" translate="yes" xml:space="preserve">
+        <source>Couldn't open website. Open manually in web browser</source>
+        <target state="translated">Webové stránky nelze otevřít. Otevřete je ručně ve webovém prohlížeči</target>
+      </trans-unit>
+        <trans-unit id="LicenseSiteOpenError2" translate="yes" xml:space="preserve">
+        <source>Windows refused to open default web browser to https://onecommander.com/license.html. Please open web browser manually and paste the Machine ID (it is already copied on the clipboard and ready to paste)</source>
+        <target state="translated">Systém Windows odmítl otevřít výchozí webový prohlížeč pro https://onecommander.com/license.html. Otevřete webový prohlížeč ručně a vložte ID počítače (je již zkopírováno do schránky a připraveno k vložení)</target>
+      </trans-unit>
+        <trans-unit id="MoreOptions" translate="yes" xml:space="preserve">
+        <source>More options</source>
+        <target state="translated">Další možnosti</target>
+      </trans-unit>
+        <trans-unit id="NetworkError" translate="yes" xml:space="preserve">
+        <source>Network error</source>
+        <target state="translated">Chyba sítě</target>
+      </trans-unit>
+        <trans-unit id="PortableLicenseInfo" translate="yes" xml:space="preserve">
+        <source>The license is valid for this computer only</source>
+        <target state="translated">Licence je platná pouze pro tento počítač</target>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
+        <trans-unit id="ProLicenseInfo" translate="yes" xml:space="preserve">
+        <source>OneCommander is free for HOME use with a limited features set.
+
+For commercial use, the PRO license is required, regardless if the user needs these additional features (labeled with PRO in Settings).</source>
+        <target state="translated">OneCommander je zdarma pro domácké použití s omezenou funkcionalitou.
+
+Pro komerční použití je vyžadována PRO licence, a to i v případě, že uživatel tyto další funkce (označené PRO v Nastavení) nepotřebuje.</target>
+      </trans-unit>
+        <trans-unit id="PurchaseOnWebsite" translate="yes" xml:space="preserve">
+        <source>Purchase on OneCommander.com</source>
+        <target state="translated">Nákup na OneCommander.com</target>
+      </trans-unit>
+        <trans-unit id="PurchaseStepsPart1" translate="yes" xml:space="preserve">
+        <source>1. Using the above button open the purchase page and paste the Hardware ID (it should already be on clipboard) and enter your email
+2. After completing the purchase, you should receive an automatic email with activation code (check spam also)
+3. Paste the license from the email into the field below</source>
+        <target state="translated">1. Pomocí výše uvedeného tlačítka otevřete stránku nákupu a vložte ID hardwaru (mělo by již být ve schránce) a zadejte svůj e-mail
+2. Po dokončení nákupu byste měli obdržet automatický e-mail s aktivačním kódem (zkontrolujte také spam)
+3. Vložte licenci z e-mailu do pole níže</target>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
+        <trans-unit id="PurchaseStepsPart2" translate="yes" xml:space="preserve">
+        <source>4. Restart program to activate all features</source>
+        <target state="translated">4. Restartováním programu se všechny funkce aktivují</target>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
+        <trans-unit id="StoreErrorChecking" translate="yes" xml:space="preserve">
+        <source>Error checking Microsoft Store</source>
+        <target state="translated">Kontrola chyb v Microsoft Storu</target>
+      </trans-unit>
+        <trans-unit id="StoreLicenseInfo" translate="yes" xml:space="preserve">
+        <source>Before making a purchase, please make sure you are signed into Microsoft Store with an account that you'd like to associate with this purchase, so you can reinstall it in the future and on additional computers with the same account.
+
+The license will be valid for up to 10 computers used with the same Microsoft Account (as defined in Microsoft Store policy)</source>
+        <target state="translated">Před nákupem se ujistěte, že jste přihlášeni k obchodu Microsoft Store pomocí účtu, který chcete k tomuto nákupu přidružit, abyste ho mohli v budoucnu znovu nainstalovat a použít na dalších počítačích se stejným účtem.
+
+Licence můžete využít až pro 10 počítačů používaných se stejným účtem Microsoft (jak je definováno v zásadách obchodu Microsoft Store)</target>
+      </trans-unit>
+        <trans-unit id="StoreLicenseRequired" translate="yes" xml:space="preserve">
+        <source>Pro license is required to use in a commercial setting.[NEWLINE]Please test it for a couple of days but if you find the program useful please purchase the license from the Microsoft Store (through About dialog)</source>
+        <target state="translated">Pro použití v komerčním prostředí je vyžadována licence Pro.[NEWLINE]Několik dní máte na vyzkoušení; pokud však program shledáte užitečným, zakupte si prosím licenci v obchodě Microsoft Store (prostřednictvím dialogového okna O aplikaci)</target>
+      </trans-unit>
+        <trans-unit id="StoreNoValidLicenseFound" translate="yes" xml:space="preserve">
+        <source>Couldn't find a valid license with the current Microsoft account. Please check your email for the original purchase receipt and then click the button below to log into the same account that was used to purchase the license.</source>
+        <target state="translated">Nepodařilo se najít platnou licenci s aktuálním účtem Microsoft. Zkontrolujte prosím svůj e-mail na původním dokladu o nákupu a poté se kliknutím na tlačítko níže přihlaste ke stejnému účtu, který byl použit k zakoupení licence.</target>
+      </trans-unit>
+        <trans-unit id="StoreOpen" translate="yes" xml:space="preserve">
+        <source>Connect to Microsoft Store</source>
+        <target state="translated">Připojení k Microsoft Storu</target>
+      </trans-unit>
+        <trans-unit id="StorePleaseWait" translate="yes" xml:space="preserve">
+        <source>Please wait for the Microsoft Store...</source>
+        <target state="translated">Počkejte prosím na Microsoft Store...</target>
+      </trans-unit>
+        <trans-unit id="StorePurchaseVerified" translate="yes" xml:space="preserve">
+        <source>Existing purchase verified. Please restart program to unlock all features.</source>
+        <target state="translated">Stávající nákup byl ověřen. Chcete-li odemknout všechny funkce, restartujte program.</target>
+      </trans-unit>
+        <trans-unit id="StoreStatusPurchaseNotComplete" translate="yes" xml:space="preserve">
+        <source>The purchase did not complete. You can complete the purchase anytime Microsoft Store is available.</source>
+        <target state="translated">Nákup nebyl dokončen. Nákup můžete dokončit kdykoli, když bude k dispozici Microsoft Store.</target>
+      </trans-unit>
+        <trans-unit id="TransferLicenseNotice" translate="yes" xml:space="preserve">
+        <source>Machine-based licenses are being discontinued. If your license was purchased less than [BOLD]1 year ago[/BOLD], you can transfer it by replying to the licensing email with Machine ID shown below. [NEWLINE]For a permanent option, upgrade to a lifetime user-based license by covering the price difference. Contact support or use the link "{0}" in the "About" dialog of the licensed machine to upgrade.</source>
+        <target state="translated">Vydávání licencí na zařízení končí. Pokud jste licenci zakoupili méně než [BOLD]před rokem[/BOLD], můžete ji na nový počítač přesunout; odpovězte na e-mail s licencí a pošlete ID zařízení uvedené níže. [NEWLINE]Chcete-li získat trvalou možnost používat svou licenci na jakémkoli počítači, upgradujte ji na doživotní licenci na pojmenovaného uživatele uhrazením cenového rozdílu. Pro upgrade kontaktujte podporu nebo použijte odkaz "{0}" v dialogovém okně "O aplikaci" licencovaného počítače.</target>
+      </trans-unit>
+        <trans-unit id="VolumeLicenseInfo" translate="yes" xml:space="preserve">
+        <source>Volume licenses (10+) available if purchased for domain:</source>
+        <target state="translated">Multilicence (10 a více) jsou dostupné při zakoupení pro doménu:</target>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
+      </group>
+    </body>
+  </file>
+  <file datatype="xml" source-language="en-US" target-language="cs" original="RAPIDRIVE/PROPERTIES/RESOURCESSHORTCUTS.RESX" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <body>
+      <group id="RAPIDRIVE/PROPERTIES/RESOURCESSHORTCUTS.RESX" datatype="resx">
+        <trans-unit id="CloseTab" translate="yes" xml:space="preserve">
+        <source>Close current tab</source>
+        <target state="translated">Zavřít aktuální kartu</target>
+      </trans-unit>
+        <trans-unit id="CopyFolderPath" translate="yes" xml:space="preserve">
+        <source>Copy full path of the currently opened folder to Windows Clipboard</source>
+        <target state="translated">Zkopírovat plnou cestu aktuálně otevřené složky do schránky systému Windows</target>
+      </trans-unit>
+        <trans-unit id="DLG_ShortcutsSaved" translate="yes" xml:space="preserve">
+        <source>Shortcuts saved in {0}.</source>
+        <target state="translated">Klávesové zkraty jsou uloženy do {0}.</target>
+      </trans-unit>
+        <trans-unit id="DLG_ShortcutsSavingFailed" translate="yes" xml:space="preserve">
+        <source>Not saved. [NEWLINE]Conflicting shortcuts detected. [NEWLINE]Fix all conflicts (see 'Conflict with' column) and then try saving again.</source>
+        <target state="translated">Změny nebyly uloženy. [NEWLINE]V nastavení klávesových zkratek došlo ke konfliktu. [NEWLINE]Opravte všechny konflikty (viz sloupec 'Konflikt s') a zkuste to znovu.</target>
+      </trans-unit>
+        <trans-unit id="DLG_YN_SaveShortcuts" translate="yes" xml:space="preserve">
+        <source>Save and enable custom shortcuts?</source>
+        <target state="translated">Uložit a povolit vlastní klávesové zkratky?</target>
+      </trans-unit>
+        <trans-unit id="Duplicate" translate="yes" xml:space="preserve">
+        <source>Duplicate file</source>
+        <target state="translated">Duplikovat soubor</target>
+      </trans-unit>
+        <trans-unit id="FileProperties" translate="yes" xml:space="preserve">
+        <source>Open Windows file info/properties dialog</source>
+        <target state="translated">Otevřít dialogové okno Vlastnosti souboru systému Windows</target>
+      </trans-unit>
+        <trans-unit id="FocusOtherBrowser" translate="yes" xml:space="preserve">
+        <source>Switch focus between browsers</source>
+        <target state="translated">Přepnout mezi levým a pravým panelem</target>
+      </trans-unit>
+        <trans-unit id="MoveWindowToCenter" translate="yes" xml:space="preserve">
+        <source>Move window to center of screen</source>
+        <target state="translated">Přesunout okno do středu obrazovky</target>
+      </trans-unit>
+        <trans-unit id="NewTabFromClipboard" translate="yes" xml:space="preserve">
+        <source>Create New Tab from a Clipboard path</source>
+        <target state="translated">Vytvořit novou kartu z cesty uložené ve schránce Windows</target>
+      </trans-unit>
+        <trans-unit id="OpenCMD" translate="yes" xml:space="preserve">
+        <source>Open default command line shell</source>
+        <target state="translated">Otevřít výchozí program příkazového řádku</target>
+      </trans-unit>
+        <trans-unit id="OpenCMDElevated" translate="yes" xml:space="preserve">
+        <source>Open default command line shell elevated</source>
+        <target state="translated">Otevřít výchozí program příkazového řádku jako správce</target>
+      </trans-unit>
+        <trans-unit id="OpenContextMenu" translate="yes" xml:space="preserve">
+        <source>Open shell context menu</source>
+        <target state="translated">Otevřít kontextovou nabídku Windows shellu</target>
+      </trans-unit>
+        <trans-unit id="PreviewCommand" translate="yes" xml:space="preserve">
+        <source>Preview file in a separate window</source>
+        <target state="translated">Zobrazit náhled souboru v samostatném okně</target>
+      </trans-unit>
+        <trans-unit id="QuickTag" translate="yes" xml:space="preserve">
+        <source>Quick tag/untag selection</source>
+        <target state="translated">Nastavit/odebrat rychlý štítek</target>
+      </trans-unit>
+        <trans-unit id="Search" translate="yes" xml:space="preserve">
+        <source>Open search window</source>
+        <target state="translated">Otevřít vyhledávací okno</target>
+      </trans-unit>
+        <trans-unit id="ShortcutsEditorTips" translate="yes" xml:space="preserve">
+        <source>Keys labeled with OEM are keyboard/language specific</source>
+        <target state="translated">Klávesy označené jako OEM se mohou u konkrétních rozložení klávesnic lišit.</target>
+      </trans-unit>
+        <trans-unit id="Tag" translate="yes" xml:space="preserve">
+        <source>Tag selected items</source>
+        <target state="translated">Označit vybrané položky štítkem</target>
+      </trans-unit>
+        <trans-unit id="ToggleHidden" translate="yes" xml:space="preserve">
+        <source>Toggle hidden files</source>
+        <target state="translated">Nastavit zobrazování skrytých souborů</target>
+      </trans-unit>
+        <trans-unit id="ToggleNotifications" translate="yes" xml:space="preserve">
+        <source>Open/Close notifications panel. Usually Shift + key under Esc</source>
+        <target state="translated">Otevření/zavření panelu oznámení. Obvykle Shift + klávesa pod Esc</target>
+      </trans-unit>
+        <trans-unit id="TogglePreviewPane" translate="yes" xml:space="preserve">
+        <source>Toggle visibility of preview pane (not preview window)</source>
+        <target state="translated">Zobrazit/skrýt podokno náhledu (nikoli samostatné okno náhledu)</target>
+      </trans-unit>
+        <trans-unit id="ToggleSecondBrowser" translate="yes" xml:space="preserve">
+        <source>Toggle visibility of second browser pane</source>
+        <target state="translated">Zobrazení/skrytí druhého panelu</target>
+      </trans-unit>
+        <trans-unit id="ToggleSidebarPane" translate="yes" xml:space="preserve">
+        <source>Toggle visibility of sidebar pane</source>
+        <target state="translated">Zobrazit/skrýt postranní panel</target>
+      </trans-unit>
       </group>
     </body>
   </file>

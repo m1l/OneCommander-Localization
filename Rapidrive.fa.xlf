@@ -613,8 +613,8 @@ Choose how to extract them:</source>
           <source>Folders are sorted only if total size has been calculated</source>
           <target state="new">پوشه ها فقط در صورتی مرتب می شوند که اندازه کل محاسبه شده باشد</target>
         </trans-unit>
-        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve">
-          <source>Full refresh. Force-checks for new items and recalculates all folder sizes</source>
+        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="new">رفرش کامل موارد جدید را اجباری بررسی می‌کند و تمام اندازه‌های پوشه را دوباره محاسبه می‌کند</target>
           <note from="MultilingualBuild">tooltip on refresh in UI. \ n makes new line</note></trans-unit>
         <trans-unit id="GlobalSettings" translate="yes" xml:space="preserve">
@@ -1384,8 +1384,8 @@ Choose how to extract them:</source>
           <source>Browse phone</source>
           <target state="new">تلفن را مرور کنید</target>
           <note from="MultilingualBuild">In drives menu</note></trans-unit>
-        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve">
-          <source>Refresh everything</source>
+        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh drives and folders</source>
           <target state="new">همه چیز را تازه کنید</target>
         </trans-unit>
         <trans-unit id="Menu_RegenerateThumbnail" translate="yes" xml:space="preserve">
@@ -1986,10 +1986,6 @@ Choose how to proceed:</source>
           <source>Couldn't load text preview</source>
           <target state="new">پیش نمایش متن بارگیری نشد</target>
         </trans-unit>
-        <trans-unit id="Preview_Loading" translate="yes" xml:space="preserve">
-          <source>Loading...</source>
-          <target state="new">در حال بارگیری...</target>
-        </trans-unit>
         <trans-unit id="Preview_NextPage_TT" translate="yes" xml:space="preserve">
           <source>Next page</source>
           <target state="new">صفحه بعدی</target>
@@ -2038,8 +2034,8 @@ Choose how to proceed:</source>
           <source>Recycle Bin</source>
           <target state="new">سطل بازیافت</target>
         </trans-unit>
-        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve">
-          <source>Refresh content (this type of folder cannot be auto-refreshed)</source>
+        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="new">بازخوانی محتوا (این نوع پوشه را نمی توان به طور خودکار رفرش کرد)</target>
           <note from="MultilingualBuild">Tooltip for refresh button for recycle bin and changes pane</note></trans-unit>
         <trans-unit id="RememberChoice" translate="yes" xml:space="preserve">
@@ -2416,6 +2412,24 @@ Folders are sorted only if total size has been calculated</source>
           <target state="new">شروع</target>
           <note from="MultilingualBuild">Wizard step start the program</note>
         </trans-unit>
+        <trans-unit id="Loading" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Loading...</source>
+  <target state="translated">در حال بارگیری...</target>
+</trans-unit>
+        <trans-unit id="DetailsExtension" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Extension</source>
+  <target state="translated">پسوند</target>
+</trans-unit>
+        <trans-unit id="DetailsTime" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Time</source>
+  <target state="translated">زمان</target>
+          <note from="MultilingualBuild">Clock time shown for a file timestamp.</note>
+  <note from="resx">Clock time shown for a file timestamp.</note>
+</trans-unit>
+        <trans-unit id="DetailsOwner" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Owner</source>
+  <target state="translated">مالک</target>
+</trans-unit>
       </group>
     </body>
   </file>
@@ -3092,6 +3106,10 @@ The license will be valid for up to 10 computers used with the same Microsoft Ac
           <source>Acrylic effect may reduce readability depending on what is behind the window. Add a solid background color and increase opacity for better contrast.</source>
           <target state="new">اثر اکریلیک بسته به آنچه در پشت پنجره است ممکن است خوانایی را کاهش دهد. یک رنگ پس‌زمینه ثابت اضافه کنید و شفافیت را برای کنتراست بهتر افزایش دهید.</target>
         </trans-unit>
+        <trans-unit id="AddShortcutSuffix" translate="yes" xml:space="preserve">
+          <source>Add the localized “Shortcut” suffix to new shortcut names</source>
+          <target state="new">پسوند محلی شده «میانبر» را به نام های میانبر جدید اضافه کنید</target>
+        </trans-unit>
         <trans-unit id="AddToEnvironmentPath" translate="yes" xml:space="preserve">
           <source>Add to user PATH variable</source>
           <target state="new">متغیر PATH را به کاربر اضافه کنید</target>
@@ -3208,6 +3226,10 @@ The license will be valid for up to 10 computers used with the same Microsoft Ac
           <source>Check for updates</source>
           <target state="new">به روز رسانی را بررسی کنید</target>
         </trans-unit>
+        <trans-unit id="CheckingForUpdates" translate="yes" xml:space="preserve">
+          <source>Checking for updates…</source>
+          <target state="new">در حال بررسی به‌روزرسانی‌ها…</target>
+        </trans-unit>
         <trans-unit id="ChooseImage" translate="yes" xml:space="preserve">
           <source>Choose image</source>
           <target state="new">تصویر را انتخاب کنید</target>
@@ -3239,6 +3261,14 @@ The license will be valid for up to 10 computers used with the same Microsoft Ac
         <trans-unit id="CloseOnLastTabClose" translate="yes" xml:space="preserve">
           <source>Close window when last tab is closed</source>
           <target state="new">وقتی آخرین برگه بسته شد، پنجره را ببندید</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignment" translate="yes" xml:space="preserve">
+          <source>Collapsed folder label alignment</source>
+          <target state="new">تراز برچسب پوشه جمع شد</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignmentInfo" translate="yes" xml:space="preserve">
+          <source>Choose where folder names appear in collapsed navigation columns.</source>
+          <target state="new">محل نمایش نام پوشه ها در ستون های پیمایش جمع شده را انتخاب کنید.</target>
         </trans-unit>
         <trans-unit id="ColorFileAge" translate="yes" xml:space="preserve">
           <source>Color</source>
@@ -3312,6 +3342,10 @@ The license will be valid for up to 10 computers used with the same Microsoft Ac
           <source>Expand Column when cursor enters it (Standard layout)</source>
           <target state="new">وقتی مکان نما وارد ستون می شود، ستون را بزرگ کنید (طرح بندی استاندارد)</target>
         </trans-unit>
+        <trans-unit id="ColumnAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size this column to content</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="ColumnMinimumWidth" translate="yes" xml:space="preserve">
           <source>Columns minimum width</source>
           <target state="new">حداقل عرض ستون ها</target>
@@ -3356,6 +3390,14 @@ The license will be valid for up to 10 computers used with the same Microsoft Ac
           <source>If there isn't enough space, left-most columns will contract up to this width:</source>
           <target state="new">اگر فضای کافی وجود نداشته باشد، اکثر ستون های سمت چپ تا این عرض منقبض می شوند:</target>
           <note from="MultilingualBuild">In Columns - Advanced</note></trans-unit>
+        <trans-unit id="ColumnsAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size columns to content</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="ColumnsStartAtSidebarFolder" translate="yes" xml:space="preserve">
+          <source>Collapse parent columns when opening a folder from the sidebar</source>
+          <target state="new">ستون‌های والد را هنگام باز کردن پوشه از نوار کناری جمع کن</target>
+        </trans-unit>
         <trans-unit id="CommandShell" translate="yes" xml:space="preserve">
           <source>Command shell</source>
           <target state="new">پوسته فرمان</target>
@@ -3798,6 +3840,30 @@ Drag moves if the same drive, otherwise copies. Ctrl+Drag to copy if the same dr
           <source>Folder icons pack</source>
           <target state="new">بسته آیکون های پوشه</target>
         </trans-unit>
+        <trans-unit id="FolderSizeCache" translate="yes" xml:space="preserve">
+          <source>Folder size cache</source>
+          <target state="new">حافظه پنهان اندازه پوشه</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClear" translate="yes" xml:space="preserve">
+          <source>Clear folder size cache</source>
+          <target state="new">حافظه پنهان اندازه پوشه را پاک کنید</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearConfirm" translate="yes" xml:space="preserve">
+          <source>Clear the folder size cache? Running folder size scans will be stopped and the cache will be deleted. It will be created again automatically.</source>
+          <target state="new">کش اندازه پوشه پاک شود؟ اجرای اسکن اندازه پوشه متوقف می شود و حافظه پنهان حذف می شود. دوباره به صورت خودکار ایجاد خواهد شد.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearFailed" translate="yes" xml:space="preserve">
+          <source>Unable to clear the folder size cache: {0}</source>
+          <target state="new">پاک کردن حافظه پنهان اندازه پوشه ممکن نیست: {0}</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheCleared" translate="yes" xml:space="preserve">
+          <source>Folder size cache cleared. It will be created again automatically.</source>
+          <target state="new">حافظه پنهان اندازه پوشه پاک شد. دوباره به صورت خودکار ایجاد خواهد شد.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearing" translate="yes" xml:space="preserve">
+          <source>Clearing folder size cache…</source>
+          <target state="new">در حال پاک کردن حافظه پنهان اندازه پوشه…</target>
+        </trans-unit>
         <trans-unit id="FolderThumbStyleChangeNotice" translate="yes" xml:space="preserve">
           <source>Changing thumbnail style requires clearing all stored thumbnails (use button above)</source>
           <target state="new">برای تغییر سبک تصویر کوچک نیاز به پاک کردن همه تصاویر کوچک ذخیره شده است (دکمه بالا استفاده کنید)</target>
@@ -3809,6 +3875,10 @@ Drag moves if the same drive, otherwise copies. Ctrl+Drag to copy if the same dr
         <trans-unit id="Font" translate="yes" xml:space="preserve">
           <source>Font</source>
           <target state="new">فونت</target>
+        </trans-unit>
+        <trans-unit id="FontNumbersInfo" translate="yes" xml:space="preserve">
+          <source>Displays numbers in bold, fixed-width characters so they stand out in file names.</source>
+          <target state="new">اعداد را با نویسه های پررنگ و با عرض ثابت نمایش می دهد تا در نام فایل ها برجسته شوند.</target>
         </trans-unit>
         <trans-unit id="FontSize" translate="yes" xml:space="preserve">
           <source>Font size</source>
@@ -4054,6 +4124,10 @@ This should be enabled if program is set as a default file manager</source>
           <target state="new">اگر روشن باشد، برنامه برای شروع سریعتر در سینی سیستم باقی می ماند.
 اگر برنامه به عنوان یک مدیر فایل پیش فرض تنظیم شده باشد، این باید فعال شود</target>
         </trans-unit>
+        <trans-unit id="KeepTabNameOnFolderChange" translate="yes" xml:space="preserve">
+          <source>Keep tab name when changing folders</source>
+          <target state="new">هنگام تغییر پوشه ها، نام برگه را حفظ کنید</target>
+        </trans-unit>
         <trans-unit id="Language" translate="yes" xml:space="preserve">
           <source>Language</source>
           <target state="new">زبان</target>
@@ -4066,6 +4140,10 @@ Some translations may include machine-translated text. Community improvements ar
         <trans-unit id="LastUpdateXDays" translate="yes" xml:space="preserve">
           <source>This version was built {0} day(s) ago</source>
           <target state="new">این نسخه {0} روز پیش ساخته شده است</target>
+        </trans-unit>
+        <trans-unit id="LimitAutomaticThumbnailExclusion" translate="yes" xml:space="preserve">
+          <source>Limit automatic thumbnail exclusion to certain file types</source>
+          <target state="new">حذف خودکار تصاویر کوچک را به انواع خاصی از فایل محدود کنید</target>
         </trans-unit>
         <trans-unit id="LimitFileNameLength" translate="yes" xml:space="preserve">
           <source>Limit file name length for maximum compatibility with other software (Windows' 260 character full path limit)</source>
@@ -4200,7 +4278,7 @@ Some translations may include machine-translated text. Community improvements ar
           <target state="new">منوی زمینه فایل باید حداقل یک بار باز شود</target>
           <note from="MultilingualBuild">Message if context menu is empty</note></trans-unit>
         <trans-unit id="NoUpdatesFound" translate="yes" xml:space="preserve">
-          <source>No updates found</source>
+          <source>You are up to date</source>
           <target state="new">هیچ به روز رسانی پیدا نشد</target>
         </trans-unit>
         <trans-unit id="NotificationLevel" translate="yes" xml:space="preserve">
@@ -4760,13 +4838,13 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
           <target state="new">ویژگی‌های فایل، وضعیت همگام‌سازی، رمزگذاری و اطلاعات تجزیه مجدد را در پیش‌نمایش نشان می‌دهد.</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
-          <source>Show Metadata on network files</source>
-          <target state="new">نمایش متادیتا در فایل های شبکه</target>
+        <trans-unit id="ShowMetadataOnNetworkInDetails" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the Details pane</source>
+          <target state="new">نمایش فرادادهٔ فایل‌های شبکه در پنل جزئیات</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetworkInfo" translate="yes" xml:space="preserve">
-          <source>Off by default as it makes browsing network folders slower</source>
-          <target state="new">به طور پیش فرض خاموش است زیرا مرور پوشه های شبکه را کندتر می کند</target>
+        <trans-unit id="ShowMetadataOnNetworkInFileList" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the file list</source>
+          <target state="new">نمایش فرادادهٔ فایل‌های شبکه در فهرست فایل‌ها</target>
         </trans-unit>
         <trans-unit id="ShowNetworksInSidebar" translate="yes" xml:space="preserve">
           <source>Show Networks group in sidebar</source>
@@ -5067,6 +5145,10 @@ No folder/thumbnail database updates</source>
           <source>Files starting with dot</source>
           <target state="new">فایل هایی که با نقطه شروع می شوند</target>
         </trans-unit>
+        <trans-unit id="UpdateCheckFailed" translate="yes" xml:space="preserve">
+          <source>Couldn’t check for updates.</source>
+          <target state="new">بررسی به‌روزرسانی‌ها انجام نشد.</target>
+        </trans-unit>
         <trans-unit id="UpdateCheckFrequency_Daily" translate="yes" xml:space="preserve">
           <source>Daily</source>
           <target state="new">روزانه</target>
@@ -5197,6 +5279,14 @@ Adobe Acrobat page-insert با هیچکدام کار نمی کند. به جای 
           <source>This will show slow items from SendTo submenu, but opening menu will take longer or cause freezing if send-to destinations are slow to respond, so it is off by default</source>
           <target state="new">این آیتم‌های کند را از منوی فرعی SendTo نشان می‌دهد، اما اگر مقصدهای ارسال به مقصد دیر پاسخ دهند، باز کردن منو بیشتر طول می‌کشد یا ثابت می‌شود، بنابراین به‌طور پیش‌فرض خاموش است.</target>
         </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperations" translate="yes" xml:space="preserve">
+          <source>Use alternative Windows copy and move handler (experimental)</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperationsInfo" translate="yes" xml:space="preserve">
+          <source>Applies to copy and move operations handled by Explorer. Try this if moving OneDrive or SharePoint files changes their sharing links.</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="UseSingleNewItemButton" translate="yes" xml:space="preserve">
           <source>Show a single New Item button instead of 3 buttons for New File/Folder/Note</source>
           <target state="new">نمایش یک دکمه New Item به جای 3 دکمه برای New File/Folder/Note</target>
@@ -5237,6 +5327,10 @@ Adobe Acrobat page-insert با هیچکدام کار نمی کند. به جای 
           <source>Register Win+E hotkey</source>
           <target state="new">کلید میانبر Win+E را ثبت کنید</target>
         </trans-unit>
+        <trans-unit id="WinEUnavailableInfo" translate="yes" xml:space="preserve">
+          <source>⚠ Recent Windows 11 updates prevent OneCommander from replacing the Win+E shortcut.</source>
+          <target state="new">⚠ به روز رسانی های اخیر ویندوز 11 مانع از جایگزینی میانبر Win+E توسط OneCommander می شود.</target>
+        </trans-unit>
         <trans-unit id="WinEUnregister" translate="yes" xml:space="preserve">
           <source>Unregister hotkey</source>
           <target state="new">لغو ثبت کلید میانبر</target>
@@ -5264,6 +5358,10 @@ Adobe Acrobat page-insert با هیچکدام کار نمی کند. به جای 
         <trans-unit id="WindowSettings" translate="yes" xml:space="preserve">
           <source>OneCommander Settings</source>
           <target state="new">تنظیمات OneCommander</target>
+        </trans-unit>
+        <trans-unit id="WindowsAccent" translate="yes" xml:space="preserve">
+          <source>Windows accent</source>
+          <target state="new">رنگ تأکیدی Windows</target>
         </trans-unit>
         <trans-unit id="WindowsDefault" translate="yes" xml:space="preserve">
           <source>Windows default</source>

@@ -902,6 +902,10 @@ Microsoft Store 정책에 따라 같은 Microsoft 계정을 사용하는 컴퓨�
           <source>Acrylic effect may reduce readability depending on what is behind the window. Add a solid background color and increase opacity for better contrast.</source>
           <target state="translated">창 뒤에 보이는 내용에 따라 아크릴 효과로 글이 읽기 어려워질 수 있습니다. 단색 배경을 추가하고 불투명도를 높여 대비를 개선할 수 있습니다.</target>
         </trans-unit>
+        <trans-unit id="AddShortcutSuffix" translate="yes" xml:space="preserve">
+          <source>Add the localized “Shortcut” suffix to new shortcut names</source>
+          <target state="new">새 바로가기 이름에 현지화된 '바로가기' 접미사 추가</target>
+        </trans-unit>
         <trans-unit id="AddToToolbar" translate="yes" xml:space="preserve">
           <source>Add to Toolbar</source>
           <target state="translated">도구 모음에 추가</target>
@@ -988,6 +992,10 @@ Microsoft Store 정책에 따라 같은 Microsoft 계정을 사용하는 컴퓨�
           <source>Check for updates</source>
           <target state="translated">업데이트 확인</target>
         </trans-unit>
+        <trans-unit id="CheckingForUpdates" translate="yes" xml:space="preserve">
+          <source>Checking for updates…</source>
+          <target state="new">업데이트 확인 중…</target>
+        </trans-unit>
         <trans-unit id="ChooseImage" translate="yes" xml:space="preserve">
           <source>Choose image</source>
           <target state="translated">이미지 선택</target>
@@ -1003,6 +1011,14 @@ Microsoft Store 정책에 따라 같은 Microsoft 계정을 사용하는 컴퓨�
         <trans-unit id="CloseOnLastTabClose" translate="yes" xml:space="preserve">
           <source>Close window when last tab is closed</source>
           <target state="translated">마지막 탭을 닫으면 창 닫기</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignment" translate="yes" xml:space="preserve">
+          <source>Collapsed folder label alignment</source>
+          <target state="new">축소된 폴더 라벨 정렬</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignmentInfo" translate="yes" xml:space="preserve">
+          <source>Choose where folder names appear in collapsed navigation columns.</source>
+          <target state="new">축소된 탐색 열에서 폴더 이름이 표시되는 위치를 선택합니다.</target>
         </trans-unit>
         <trans-unit id="ColorFileAge" translate="yes" xml:space="preserve">
           <source>Color</source>
@@ -1061,6 +1077,10 @@ Microsoft Store 정책에 따라 같은 Microsoft 계정을 사용하는 컴퓨�
           <source>Expand Column when cursor enters it (Standard layout)</source>
           <target state="translated">포인터가 들어오면 열 펼치기(표준 레이아웃)</target>
         </trans-unit>
+        <trans-unit id="ColumnAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size this column to content</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="ColumnMinimumWidth" translate="yes" xml:space="preserve">
           <source>Columns minimum width</source>
           <target state="translated">열의 최소 너비</target>
@@ -1088,6 +1108,14 @@ Microsoft Store 정책에 따라 같은 Microsoft 계정을 사용하는 컴퓨�
         <trans-unit id="ColumnWidthOther" translate="yes" xml:space="preserve">
           <source>Maximum non-current column width</source>
           <target state="translated">현재 열을 제외한 열의 최대 너비</target>
+        </trans-unit>
+        <trans-unit id="ColumnsAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size columns to content</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="ColumnsStartAtSidebarFolder" translate="yes" xml:space="preserve">
+          <source>Collapse parent columns when opening a folder from the sidebar</source>
+          <target state="new">사이드바에서 폴더를 열 때 상위 열 접기</target>
         </trans-unit>
         <trans-unit id="CommandShell" translate="yes" xml:space="preserve">
           <source>Command shell</source>
@@ -1363,9 +1391,37 @@ Drag moves if the same drive, otherwise copies. Ctrl+Drag to copy if the same dr
           <source>Folder icons pack</source>
           <target state="translated">폴더 아이콘 팩</target>
         </trans-unit>
+        <trans-unit id="FolderSizeCache" translate="yes" xml:space="preserve">
+          <source>Folder size cache</source>
+          <target state="new">폴더 크기 캐시</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClear" translate="yes" xml:space="preserve">
+          <source>Clear folder size cache</source>
+          <target state="new">폴더 크기 캐시 지우기</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearConfirm" translate="yes" xml:space="preserve">
+          <source>Clear the folder size cache? Running folder size scans will be stopped and the cache will be deleted. It will be created again automatically.</source>
+          <target state="new">폴더 크기 캐시를 지우시겠습니까? 실행 중인 폴더 크기 검사가 중지되고 캐시가 삭제됩니다. 자동으로 다시 생성됩니다.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearFailed" translate="yes" xml:space="preserve">
+          <source>Unable to clear the folder size cache: {0}</source>
+          <target state="new">폴더 크기 캐시를 지울 수 없습니다: {0}</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheCleared" translate="yes" xml:space="preserve">
+          <source>Folder size cache cleared. It will be created again automatically.</source>
+          <target state="new">폴더 크기 캐시가 지워졌습니다. 자동으로 다시 생성됩니다.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearing" translate="yes" xml:space="preserve">
+          <source>Clearing folder size cache…</source>
+          <target state="new">폴더 크기 캐시를 지우는 중…</target>
+        </trans-unit>
         <trans-unit id="Font" translate="yes" xml:space="preserve">
           <source>Font</source>
           <target state="translated">글꼴</target>
+        </trans-unit>
+        <trans-unit id="FontNumbersInfo" translate="yes" xml:space="preserve">
+          <source>Displays numbers in bold, fixed-width characters so they stand out in file names.</source>
+          <target state="new">파일 이름에서 눈에 띄도록 숫자를 굵은 고정 너비 문자로 표시합니다.</target>
         </trans-unit>
         <trans-unit id="FontWeight" translate="yes" xml:space="preserve">
           <source>Font weight</source>
@@ -1488,6 +1544,10 @@ This should be enabled if program is set as a default file manager</source>
           <target state="translated">이 옵션을 켜면 다음에 빠르게 열 수 있도록 프로그램이 시스템 트레이에 남습니다.
 기본 파일 관리자로 설정한 경우 이 옵션을 켜세요.</target>
         </trans-unit>
+        <trans-unit id="KeepTabNameOnFolderChange" translate="yes" xml:space="preserve">
+          <source>Keep tab name when changing folders</source>
+          <target state="new">폴더 변경 시 탭 이름 유지</target>
+        </trans-unit>
         <trans-unit id="Language" translate="yes" xml:space="preserve">
           <source>Language</source>
           <target state="translated">언어</target>
@@ -1501,6 +1561,10 @@ Some translations may include machine-translated text. Community improvements ar
         <trans-unit id="LastUpdateXDays" translate="yes" xml:space="preserve">
           <source>This version was built {0} day(s) ago</source>
           <target state="translated">이 버전은 {0}일 전에 빌드되었습니다.</target>
+        </trans-unit>
+        <trans-unit id="LimitAutomaticThumbnailExclusion" translate="yes" xml:space="preserve">
+          <source>Limit automatic thumbnail exclusion to certain file types</source>
+          <target state="new">특정 파일 형식으로 자동 썸네일 제외 제한</target>
         </trans-unit>
         <trans-unit id="MediaPlaybackEngine" translate="yes" xml:space="preserve">
           <source>Media playback engine</source>
@@ -1552,8 +1616,8 @@ Some translations may include machine-translated text. Community improvements ar
           <target state="translated">새 탭</target>
         </trans-unit>
         <trans-unit id="NoUpdatesFound" translate="yes" xml:space="preserve">
-          <source>No updates found</source>
-          <target state="translated">새 업데이트가 없습니다.</target>
+          <source>You are up to date</source>
+          <target state="needs-review-translation">새 업데이트가 없습니다.</target>
         </trans-unit>
         <trans-unit id="OnStartup" translate="yes" xml:space="preserve">
           <source>On startup</source>
@@ -1935,13 +1999,13 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
           <target state="new">미리보기에서 파일 속성, 동기화 상태, 암호화 여부 및 재분석 정보를 표시합니다.</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
-          <source>Show Metadata on network files</source>
-          <target state="translated">네트워크 파일의 메타데이터 표시</target>
+        <trans-unit id="ShowMetadataOnNetworkInDetails" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the Details pane</source>
+          <target state="new">세부 정보 창에 네트워크 파일 메타데이터 표시</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetworkInfo" translate="yes" xml:space="preserve">
-          <source>Off by default as it makes browsing network folders slower</source>
-          <target state="translated">네트워크 폴더를 탐색하는 속도가 느려질 수 있어 기본적으로 꺼져 있습니다.</target>
+        <trans-unit id="ShowMetadataOnNetworkInFileList" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the file list</source>
+          <target state="new">파일 목록에 네트워크 파일 메타데이터 표시</target>
         </trans-unit>
         <trans-unit id="ShowScriptsButton" translate="yes" xml:space="preserve">
           <source />
@@ -2166,6 +2230,10 @@ No folder/thumbnail database updates</source>
           <source>Help improve translations</source>
           <target state="translated">번역 개선에 참여하기</target>
         </trans-unit>
+        <trans-unit id="UpdateCheckFailed" translate="yes" xml:space="preserve">
+          <source>Couldn’t check for updates.</source>
+          <target state="new">업데이트를 확인할 수 없습니다.</target>
+        </trans-unit>
         <trans-unit id="UpdateCheckFrequency_Daily" translate="yes" xml:space="preserve">
           <source>Daily</source>
           <target state="translated">매일</target>
@@ -2263,10 +2331,26 @@ Adobe Acrobat에서 끌어서 페이지를 삽입하는 기능은 두 방식 모
           <source>Custom .pdf and .ai thumbnail extraction</source>
           <target state="translated">.pdf 및 .ai 썸네일 추출 기능 사용</target>
         </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperations" translate="yes" xml:space="preserve">
+          <source>Use alternative Windows copy and move handler (experimental)</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperationsInfo" translate="yes" xml:space="preserve">
+          <source>Applies to copy and move operations handled by Explorer. Try this if moving OneDrive or SharePoint files changes their sharing links.</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="WinEUnavailableInfo" translate="yes" xml:space="preserve">
+          <source>⚠ Recent Windows 11 updates prevent OneCommander from replacing the Win+E shortcut.</source>
+          <target state="new">⚠ 최근 Windows 11 업데이트로 인해 OneCommander가 Win+E 바로가기를 대체할 수 없습니다.</target>
+        </trans-unit>
         <trans-unit id="WindowBackgroundType" translate="yes" xml:space="preserve">
           <source>Background type</source>
           <target state="translated">배경 유형</target>
           <note from="MultilingualBuild">In Theme, options are None, Solid color, image...</note></trans-unit>
+        <trans-unit id="WindowsAccent" translate="yes" xml:space="preserve">
+          <source>Windows accent</source>
+          <target state="new">Windows 테마 컬러</target>
+        </trans-unit>
         <trans-unit id="WindowsDefault" translate="yes" xml:space="preserve">
           <source>Windows default</source>
           <target state="translated">Windows 기본값</target>
@@ -3606,9 +3690,9 @@ Choose how to extract them:</source>
           <source>Folders are sorted only if total size has been calculated</source>
           <target state="translated">전체 크기를 계산한 폴더만 크기순으로 정렬할 수 있습니다.</target>
         </trans-unit>
-        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve">
-          <source>Full refresh. Force-checks for new items and recalculates all folder sizes</source>
-          <target state="translated">전체 새로 고침. 새 항목이 있는지 다시 확인하고 모든 폴더 크기를 다시 계산합니다.</target>
+        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
+          <target state="needs-review-translation">전체 새로 고침. 새 항목이 있는지 다시 확인하고 모든 폴더 크기를 다시 계산합니다.</target>
           <note from="MultilingualBuild">tooltip on refresh in UI. \ n makes new line</note></trans-unit>
         <trans-unit id="GlobalSettings" translate="yes" xml:space="preserve">
           <source>Global settings</source>
@@ -3795,9 +3879,9 @@ Choose how to extract them:</source>
           <source>Open Location in new tab</source>
           <target state="translated">새 탭에서 위치 열기</target>
         </trans-unit>
-        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve">
-          <source>Refresh everything</source>
-          <target state="translated">모두 새로 고침</target>
+        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh drives and folders</source>
+          <target state="needs-review-translation">모두 새로 고침</target>
         </trans-unit>
         <trans-unit id="Menu_RemovePath" translate="yes" xml:space="preserve">
           <source>Remove from group</source>
@@ -4511,10 +4595,6 @@ OneCommander에서 이 동작을 바꿀 수 없습니다.
           <source>Couldn't load text preview</source>
           <target state="translated">텍스트 미리 보기를 불러오지 못했습니다.</target>
         </trans-unit>
-        <trans-unit id="Preview_Loading" translate="yes" xml:space="preserve">
-          <source>Loading...</source>
-          <target state="translated">불러오는 중...</target>
-        </trans-unit>
         <trans-unit id="Preview_NextPage_TT" translate="yes" xml:space="preserve">
           <source>Next page</source>
           <target state="translated">다음 페이지</target>
@@ -4956,9 +5036,9 @@ Folders are sorted only if total size has been calculated</source>
           <target state="translated">{0} 드라이브의 변경 사항</target>
           <note from="MultilingualBuild" annotates="source" priority="2">Shows as pane title when listing changes in files for certain drive/disk</note>
         </trans-unit>
-        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve">
-          <source>Refresh content (this type of folder cannot be auto-refreshed)</source>
-          <target state="translated">내용 새로 고침(이 폴더 유형은 자동으로 새로 고칠 수 없음)</target>
+        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
+          <target state="needs-review-translation">내용 새로 고침(이 폴더 유형은 자동으로 새로 고칠 수 없음)</target>
           <note from="MultilingualBuild" annotates="source" priority="2">Tooltip for refresh button for recycle bin and changes pane</note>
         </trans-unit>
         <trans-unit id="CursorOpen" translate="yes" xml:space="preserve">
@@ -5831,6 +5911,24 @@ Some programs won't be able to open this file</source>
           <target state="translated">시작</target>
           <note from="MultilingualBuild">Wizard step start the program</note>
         </trans-unit>
+        <trans-unit id="Loading" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Loading...</source>
+  <target state="translated">불러오는 중...</target>
+</trans-unit>
+        <trans-unit id="DetailsExtension" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Extension</source>
+  <target state="translated">확장자</target>
+</trans-unit>
+        <trans-unit id="DetailsTime" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Time</source>
+  <target state="translated">시간</target>
+          <note from="MultilingualBuild">Clock time shown for a file timestamp.</note>
+  <note from="resx">Clock time shown for a file timestamp.</note>
+</trans-unit>
+        <trans-unit id="DetailsOwner" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Owner</source>
+  <target state="translated">소유자</target>
+</trans-unit>
       </group>
     </body>
   </file>

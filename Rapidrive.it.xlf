@@ -35,6 +35,10 @@
           <source>Acrylic effect may reduce readability depending on what is behind the window. Add a solid background color and increase opacity for better contrast.</source>
           <target state="new">L'effetto acrilico può ridurre la leggibilità a seconda di cosa c'è dietro la finestra. Aggiungi un colore di sfondo a tinta unita e aumenta l'opacità per un migliore contrasto.</target>
         </trans-unit>
+        <trans-unit id="AddShortcutSuffix" translate="yes" xml:space="preserve">
+          <source>Add the localized “Shortcut” suffix to new shortcut names</source>
+          <target state="new">Aggiungi il suffisso localizzato "Scorciatoia" ai nuovi nomi di scorciatoie</target>
+        </trans-unit>
         <trans-unit id="AddToEnvironmentPath" translate="yes" xml:space="preserve">
           <source>Add to user PATH variable</source>
           <target state="new">Aggiungi all'utente variabile PATH</target>
@@ -151,6 +155,10 @@
           <source>Check for updates</source>
           <target state="new">Controlla gli aggiornamenti</target>
         </trans-unit>
+        <trans-unit id="CheckingForUpdates" translate="yes" xml:space="preserve">
+          <source>Checking for updates…</source>
+          <target state="new">Ricerca degli aggiornamenti…</target>
+        </trans-unit>
         <trans-unit id="ChooseImage" translate="yes" xml:space="preserve">
           <source>Choose image</source>
           <target state="new">Scegli l'immagine</target>
@@ -182,6 +190,14 @@
         <trans-unit id="CloseOnLastTabClose" translate="yes" xml:space="preserve">
           <source>Close window when last tab is closed</source>
           <target state="new">Chiudi la finestra quando viene chiusa l'ultima scheda</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignment" translate="yes" xml:space="preserve">
+          <source>Collapsed folder label alignment</source>
+          <target state="new">Allineamento delle etichette delle cartelle compresse</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignmentInfo" translate="yes" xml:space="preserve">
+          <source>Choose where folder names appear in collapsed navigation columns.</source>
+          <target state="new">Scegli dove visualizzare i nomi delle cartelle nelle colonne di navigazione compresse.</target>
         </trans-unit>
         <trans-unit id="ColorFileAge" translate="yes" xml:space="preserve">
           <source>Color</source>
@@ -255,6 +271,10 @@
           <source>Expand Column when cursor enters it (Standard layout)</source>
           <target state="new">Espandi colonna quando il cursore vi entra (schema standard)</target>
         </trans-unit>
+        <trans-unit id="ColumnAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size this column to content</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="ColumnMinimumWidth" translate="yes" xml:space="preserve">
           <source>Columns minimum width</source>
           <target state="new">Larghezza minima delle colonne</target>
@@ -299,6 +319,14 @@
           <source>If there isn't enough space, left-most columns will contract up to this width:</source>
           <target state="new">Se non c'è abbastanza spazio, le colonne più a sinistra si contraggono fino a questa larghezza:</target>
           <note from="MultilingualBuild">In Columns - Advanced</note></trans-unit>
+        <trans-unit id="ColumnsAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size columns to content</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="ColumnsStartAtSidebarFolder" translate="yes" xml:space="preserve">
+          <source>Collapse parent columns when opening a folder from the sidebar</source>
+          <target state="new">Comprimi le colonne padre quando si apre una cartella dalla barra laterale</target>
+        </trans-unit>
         <trans-unit id="CommandShell" translate="yes" xml:space="preserve">
           <source>Command shell</source>
           <target state="new">Finestra dei comandi</target>
@@ -741,6 +769,30 @@ Il trascinamento sposta nella stessa unità disco, altrimenti copia. CTRL+Trasci
           <source>Folder icons pack</source>
           <target state="new">Pacchetto di icone di cartelle</target>
         </trans-unit>
+        <trans-unit id="FolderSizeCache" translate="yes" xml:space="preserve">
+          <source>Folder size cache</source>
+          <target state="new">Cache delle dimensioni della cartella</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClear" translate="yes" xml:space="preserve">
+          <source>Clear folder size cache</source>
+          <target state="new">Cancella la cache delle dimensioni della cartella</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearConfirm" translate="yes" xml:space="preserve">
+          <source>Clear the folder size cache? Running folder size scans will be stopped and the cache will be deleted. It will be created again automatically.</source>
+          <target state="new">Svuotare la cache delle dimensioni della cartella? L'esecuzione delle scansioni delle dimensioni della cartella verrà interrotta e la cache verrà eliminata. Verrà creato di nuovo automaticamente.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearFailed" translate="yes" xml:space="preserve">
+          <source>Unable to clear the folder size cache: {0}</source>
+          <target state="new">Impossibile svuotare la cache delle dimensioni della cartella: {0}</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheCleared" translate="yes" xml:space="preserve">
+          <source>Folder size cache cleared. It will be created again automatically.</source>
+          <target state="new">Cache delle dimensioni della cartella cancellata. Verrà creato di nuovo automaticamente.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearing" translate="yes" xml:space="preserve">
+          <source>Clearing folder size cache…</source>
+          <target state="new">Cancellazione della cache delle dimensioni della cartella…</target>
+        </trans-unit>
         <trans-unit id="FolderThumbStyleChangeNotice" translate="yes" xml:space="preserve">
           <source>Changing thumbnail style requires clearing all stored thumbnails (use button above)</source>
           <target state="new">Changing thumbnail style requires clearing all stored thumbnails (use button above)</target>
@@ -752,6 +804,10 @@ Il trascinamento sposta nella stessa unità disco, altrimenti copia. CTRL+Trasci
         <trans-unit id="Font" translate="yes" xml:space="preserve">
           <source>Font</source>
           <target state="new">Carattere</target>
+        </trans-unit>
+        <trans-unit id="FontNumbersInfo" translate="yes" xml:space="preserve">
+          <source>Displays numbers in bold, fixed-width characters so they stand out in file names.</source>
+          <target state="new">Visualizza i numeri in grassetto, caratteri a larghezza fissa in modo che risaltino nei nomi dei file.</target>
         </trans-unit>
         <trans-unit id="FontSize" translate="yes" xml:space="preserve">
           <source>Font size</source>
@@ -996,6 +1052,10 @@ Program restart required</source>
 This should be enabled if program is set as a default file manager</source>
           <target state="new">Se On, il programma rimarrà nell'Area Applicazioni per un riavvio più veloce. Questa opzione dovrebbe essere abilitata se il programma viene impostato come file manager predefinito.</target>
         </trans-unit>
+        <trans-unit id="KeepTabNameOnFolderChange" translate="yes" xml:space="preserve">
+          <source>Keep tab name when changing folders</source>
+          <target state="new">Mantieni il nome della scheda quando cambi cartella</target>
+        </trans-unit>
         <trans-unit id="Language" translate="yes" xml:space="preserve">
           <source>Language</source>
           <target state="new">Lingua</target>
@@ -1008,6 +1068,10 @@ Some translations may include machine-translated text. Community improvements ar
         <trans-unit id="LastUpdateXDays" translate="yes" xml:space="preserve">
           <source>This version was built {0} day(s) ago</source>
           <target state="new">Questa versione è stata creata {0} giorno/i fa</target>
+        </trans-unit>
+        <trans-unit id="LimitAutomaticThumbnailExclusion" translate="yes" xml:space="preserve">
+          <source>Limit automatic thumbnail exclusion to certain file types</source>
+          <target state="new">Limita l'esclusione automatica delle miniature a determinati tipi di file</target>
         </trans-unit>
         <trans-unit id="LimitFileNameLength" translate="yes" xml:space="preserve">
           <source>Limit file name length for maximum compatibility with other software (Windows' 260 character full path limit)</source>
@@ -1142,7 +1206,7 @@ Some translations may include machine-translated text. Community improvements ar
           <target state="new">Il menu di contesto dei file dev'essere stato aperto almeno una volta</target>
           <note from="MultilingualBuild">Message if context menu is empty</note></trans-unit>
         <trans-unit id="NoUpdatesFound" translate="yes" xml:space="preserve">
-          <source>No updates found</source>
+          <source>You are up to date</source>
           <target state="new">Nessun aggiornamento trovato</target>
         </trans-unit>
         <trans-unit id="NotificationLevel" translate="yes" xml:space="preserve">
@@ -1702,13 +1766,13 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
           <target state="new">Nell&amp;#39;anteprima vengono visualizzati gli attributi del file, lo stato di sincronizzazione, le informazioni di crittografia e di rianalisi.</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
-          <source>Show Metadata on network files</source>
-          <target state="new">Mostra metadati sui file di rete</target>
+        <trans-unit id="ShowMetadataOnNetworkInDetails" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the Details pane</source>
+          <target state="new">Mostra i metadati dei file di rete nel riquadro dei dettagli</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetworkInfo" translate="yes" xml:space="preserve">
-          <source>Off by default as it makes browsing network folders slower</source>
-          <target state="new">Disattivato per impostazione predefinita in quanto rende più lenta l'esplorazione delle cartelle di rete</target>
+        <trans-unit id="ShowMetadataOnNetworkInFileList" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the file list</source>
+          <target state="new">Mostra i metadati dei file di rete nell’elenco dei file</target>
         </trans-unit>
         <trans-unit id="ShowNetworksInSidebar" translate="yes" xml:space="preserve">
           <source>Show Networks group in sidebar</source>
@@ -2009,6 +2073,10 @@ Nessun aggiornamento di cartelle/miniature del database</target>
           <source>Files starting with dot</source>
           <target state="new">Files starting with dot</target>
         </trans-unit>
+        <trans-unit id="UpdateCheckFailed" translate="yes" xml:space="preserve">
+          <source>Couldn’t check for updates.</source>
+          <target state="new">Impossibile verificare la disponibilità di aggiornamenti.</target>
+        </trans-unit>
         <trans-unit id="UpdateCheckFrequency_Daily" translate="yes" xml:space="preserve">
           <source>Daily</source>
           <target state="new">Quotidiano</target>
@@ -2141,6 +2209,14 @@ Adobe Acrobat page-insert doesn't work with either. Use Combine Files from conte
           <source>This will show slow items from SendTo submenu, but opening menu will take longer or cause freezing if send-to destinations are slow to respond, so it is off by default</source>
           <target state="new">Questo mostrerá elementi lenti dal sottomenu SendTo, ma l'apertura del menu richiederá piú tempo o causerá il blocco se le destinazioni di invio sono lente a rispondere, pertanto é disattivato all'inizio </target>
         </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperations" translate="yes" xml:space="preserve">
+          <source>Use alternative Windows copy and move handler (experimental)</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperationsInfo" translate="yes" xml:space="preserve">
+          <source>Applies to copy and move operations handled by Explorer. Try this if moving OneDrive or SharePoint files changes their sharing links.</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="UseSingleNewItemButton" translate="yes" xml:space="preserve">
           <source>Show a single New Item button instead of 3 buttons for New File/Folder/Note</source>
           <target state="new">Show a single New Item button instead of 3 buttons for New File/Folder/Note</target>
@@ -2181,6 +2257,10 @@ Adobe Acrobat page-insert doesn't work with either. Use Combine Files from conte
           <source>Register Win+E hotkey</source>
           <target state="new">Registra tasto di scelta rapida Win+E</target>
         </trans-unit>
+        <trans-unit id="WinEUnavailableInfo" translate="yes" xml:space="preserve">
+          <source>⚠ Recent Windows 11 updates prevent OneCommander from replacing the Win+E shortcut.</source>
+          <target state="new">⚠ Gli aggiornamenti recenti di Windows 11 impediscono a OneCommander di sostituire il collegamento Win+E.</target>
+        </trans-unit>
         <trans-unit id="WinEUnregister" translate="yes" xml:space="preserve">
           <source>Unregister hotkey</source>
           <target state="new">Annulla registrazione del Tasto di scelta rapida </target>
@@ -2208,6 +2288,10 @@ Adobe Acrobat page-insert doesn't work with either. Use Combine Files from conte
         <trans-unit id="WindowSettings" translate="yes" xml:space="preserve">
           <source>OneCommander Settings</source>
           <target state="new">Impostazioni di OneCommander</target>
+        </trans-unit>
+        <trans-unit id="WindowsAccent" translate="yes" xml:space="preserve">
+          <source>Windows accent</source>
+          <target state="new">Colore principale di Windows</target>
         </trans-unit>
         <trans-unit id="WindowsDefault" translate="yes" xml:space="preserve">
           <source>Windows default</source>
@@ -2829,8 +2913,8 @@ Scegli come estrarle:</target>
           <source>Folders are sorted only if total size has been calculated</source>
           <target state="new">Le cartelle vengono ordinate solo se è stata calcolata la dimensione totale</target>
         </trans-unit>
-        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve">
-          <source>Full refresh. Force-checks for new items and recalculates all folder sizes</source>
+        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="new">Aggiornamento completo. Verifica forzatamente la presenza di nuovi elementi e ricalcola tutte le dimensioni delle cartelle</target>
           <note from="MultilingualBuild">tooltip on refresh in UI. \ n makes new line</note></trans-unit>
         <trans-unit id="GlobalSettings" translate="yes" xml:space="preserve">
@@ -3600,8 +3684,8 @@ Scegli come estrarle:</target>
           <source>Browse phone</source>
           <target state="new">Browse phone</target>
           <note from="MultilingualBuild">In drives menu</note></trans-unit>
-        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve">
-          <source>Refresh everything</source>
+        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh drives and folders</source>
           <target state="new">Aggiorna tutto</target>
         </trans-unit>
         <trans-unit id="Menu_RegenerateThumbnail" translate="yes" xml:space="preserve">
@@ -4202,10 +4286,6 @@ Choose how to proceed:</source>
           <source>Couldn't load text preview</source>
           <target state="new">Impossibile caricare l'anteprima del testo</target>
         </trans-unit>
-        <trans-unit id="Preview_Loading" translate="yes" xml:space="preserve">
-          <source>Loading...</source>
-          <target state="new">Caricamento...</target>
-        </trans-unit>
         <trans-unit id="Preview_NextPage_TT" translate="yes" xml:space="preserve">
           <source>Next page</source>
           <target state="new">Pagina successiva</target>
@@ -4254,8 +4334,8 @@ Choose how to proceed:</source>
           <source>Recycle Bin</source>
           <target state="new">Cestino</target>
         </trans-unit>
-        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve">
-          <source>Refresh content (this type of folder cannot be auto-refreshed)</source>
+        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="new">Aggiorna contenuto (questo tipo di cartella non può essere aggiornato automaticamente)</target>
           <note from="MultilingualBuild">Tooltip for refresh button for recycle bin and changes pane</note></trans-unit>
         <trans-unit id="RememberChoice" translate="yes" xml:space="preserve">
@@ -4630,6 +4710,24 @@ Folders are sorted only if total size has been calculated</source>
           <target state="new">Inizio</target>
           <note from="MultilingualBuild">Wizard step start the program</note>
         </trans-unit>
+        <trans-unit id="Loading" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Loading...</source>
+  <target state="translated">Caricamento...</target>
+</trans-unit>
+        <trans-unit id="DetailsExtension" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Extension</source>
+  <target state="translated">Estensione</target>
+</trans-unit>
+        <trans-unit id="DetailsTime" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Time</source>
+  <target state="translated">Ora</target>
+          <note from="MultilingualBuild">Clock time shown for a file timestamp.</note>
+  <note from="resx">Clock time shown for a file timestamp.</note>
+</trans-unit>
+        <trans-unit id="DetailsOwner" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Owner</source>
+  <target state="translated">Proprietario</target>
+</trans-unit>
       </group>
     </body>
   </file>
@@ -4752,6 +4850,904 @@ Folders are sorted only if total size has been calculated</source>
           <source>Y offset</source>
           <target state="new">Spostamento Y</target>
         </trans-unit>
+      </group>
+    </body>
+  </file>
+  <file datatype="xml" source-language="en-US" target-language="it" original="RAPIDRIVE/PROPERTIES/RESOURCESABOUT.RESX" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <body>
+      <group id="RAPIDRIVE/PROPERTIES/RESOURCESABOUT.RESX" datatype="resx">
+        <trans-unit id="ChangesLog" translate="yes" xml:space="preserve">
+        <source>Changes log / release notes</source>
+        <target state="translated">Changes log / release notes</target>
+          <note from="MultilingualBuild">We may end up using only one, both shown for now</note>
+        <note from="resx">We may end up using only one, both shown for now</note>
+      </trans-unit>
+        <trans-unit id="CreditsAndContributors" translate="yes" xml:space="preserve">
+        <source>Credits and contributors</source>
+        <target state="translated">Ringraziamenti e collaboratori</target>
+      </trans-unit>
+        <trans-unit id="DeactivateLicense" translate="yes" xml:space="preserve">
+        <source>Deactivate license</source>
+        <target state="translated">Disattivare la licenza</target>
+      </trans-unit>
+        <trans-unit id="DLG_DeactivateLicenseConfirmation" translate="yes" xml:space="preserve">
+        <source>Are you sure you want to deactivate license? You will need to enter Pro License key to activate it again</source>
+        <target state="translated">Sei sicuro di voler disattivare la licenza? Dovrai inserire la chiave di licenza Pro per attivarla di nuovo</target>
+          <note from="MultilingualBuild">NOT USED</note>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
+        <trans-unit id="EduLicense" translate="yes" xml:space="preserve">
+        <source>Educational institution license</source>
+        <target state="translated">Educational institution license</target>
+      </trans-unit>
+        <trans-unit id="Email" translate="yes" xml:space="preserve">
+        <source>Email</source>
+        <target state="translated">Posta elettronica</target>
+      </trans-unit>
+        <trans-unit id="EmailCopiedToClipboard" translate="yes" xml:space="preserve">
+        <source>Email address copied to clipboard</source>
+        <target state="translated">Indirizzo e-mail copiato negli Appunti</target>
+      </trans-unit>
+        <trans-unit id="EnterLicense" translate="yes" xml:space="preserve">
+        <source>Enter license</source>
+        <target state="translated">Inserisci la licenza</target>
+      </trans-unit>
+        <trans-unit id="ExeLocation" translate="yes" xml:space="preserve">
+        <source>Exe location</source>
+        <target state="translated">Posizione dell'exe</target>
+      </trans-unit>
+        <trans-unit id="Forum" translate="yes" xml:space="preserve">
+        <source>Forum</source>
+        <target state="translated">Forum</target>
+      </trans-unit>
+        <trans-unit id="FullVersion" translate="yes" xml:space="preserve">
+        <source>Full version - PRO license</source>
+        <target state="translated">Versione completa - Licenza PRO</target>
+          <note from="MultilingualBuild">In about dialog</note>
+        <note from="resx">In about dialog</note>
+      </trans-unit>
+        <trans-unit id="KickstarterBackers" translate="yes" xml:space="preserve">
+        <source>The first version of this program has been funded thanks to these 406 Kickstarter backers (names shown as in the Kickstarter profile):</source>
+        <target state="translated">La prima versione di questo programma è stata finanziata grazie a questi 406 sostenitori di Kickstarter (nomi mostrati come nel profilo Kickstarter):</target>
+      </trans-unit>
+        <trans-unit id="LicenseAgreement" translate="yes" xml:space="preserve">
+        <source>License Agreement</source>
+        <target state="translated">Contratto di licenza</target>
+      </trans-unit>
+        <trans-unit id="LicensedTo" translate="yes" xml:space="preserve">
+        <source>Licensed to:</source>
+        <target state="translated">Concesso in licenza a:</target>
+          <note from="MultilingualBuild">Future type of named licenses</note>
+        <note from="resx">Future type of named licenses</note>
+      </trans-unit>
+        <trans-unit id="NonCommercialUse" translate="yes" xml:space="preserve">
+        <source>Non-commercial use</source>
+        <target state="translated">Uso non commerciale</target>
+      </trans-unit>
+        <trans-unit id="OpensWebBrowser" translate="yes" xml:space="preserve">
+        <source>Opens web browser</source>
+        <target state="translated">Apre il browser Web</target>
+      </trans-unit>
+        <trans-unit id="ProLicenseRequired" translate="yes" xml:space="preserve">
+        <source>The Pro license is required for commercial use</source>
+        <target state="translated">La licenza Pro è necessaria per uso commerciale</target>
+      </trans-unit>
+        <trans-unit id="RateOnMicrosoftStore" translate="yes" xml:space="preserve">
+        <source>Rate on Microsoft Store</source>
+        <target state="translated">Valuta su Microsoft Store</target>
+      </trans-unit>
+        <trans-unit id="ReadUserManual" translate="yes" xml:space="preserve">
+        <source>Before contacting support, please read the user manual</source>
+        <target state="translated">Prima di contattare l'assistenza, per favore leggere il manuale dell'utente</target>
+      </trans-unit>
+        <trans-unit id="SearchName" translate="yes" xml:space="preserve">
+        <source>Search name</source>
+        <target state="translated">Ricerca per nome</target>
+          <note from="MultilingualBuild">Textbox watermark in about dialog</note>
+        <note from="resx">Textbox watermark in about dialog</note>
+      </trans-unit>
+        <trans-unit id="SettingsLocation" translate="yes" xml:space="preserve">
+        <source>Settings location</source>
+        <target state="translated">Posizione delle impostazioni</target>
+      </trans-unit>
+        <trans-unit id="Shortcuts" translate="yes" xml:space="preserve">
+        <source>Shortcuts</source>
+        <target state="translated">Collegamenti</target>
+      </trans-unit>
+        <trans-unit id="TabAbout" translate="yes" xml:space="preserve">
+        <source>About</source>
+        <target state="translated">Informazioni</target>
+          <note from="MultilingualBuild">AboutWindow Tab</note>
+        <note from="resx">AboutWindow Tab</note>
+      </trans-unit>
+        <trans-unit id="TabBackers" translate="yes" xml:space="preserve">
+        <source>Backers</source>
+        <target state="translated">Sostenitori</target>
+          <note from="MultilingualBuild">AboutWindow Tab</note>
+        <note from="resx">AboutWindow Tab</note>
+      </trans-unit>
+        <trans-unit id="TabHelp" translate="yes" xml:space="preserve">
+        <source>Help</source>
+        <target state="translated">Aiuto</target>
+          <note from="MultilingualBuild">AboutWindow Tab</note>
+        <note from="resx">AboutWindow Tab</note>
+      </trans-unit>
+        <trans-unit id="TabLicenses" translate="yes" xml:space="preserve">
+        <source>Licenses</source>
+        <target state="translated">Licenze</target>
+          <note from="MultilingualBuild">AboutWindow Tab</note>
+        <note from="resx">AboutWindow Tab</note>
+      </trans-unit>
+        <trans-unit id="TipShortcutEditor" translate="yes" xml:space="preserve">
+        <source>See Shortcuts Editor in Settings 🡢 Advanced</source>
+        <target state="translated">See Shortcuts Editor in Settings 🡢 Advanced</target>
+          <note from="MultilingualBuild">Copy this arrow</note>
+        <note from="resx">Copy this arrow</note>
+      </trans-unit>
+        <trans-unit id="TransferLicense" translate="yes" xml:space="preserve">
+        <source>Transfer license from another PC</source>
+        <target state="translated">Transfer license from another PC</target>
+      </trans-unit>
+        <trans-unit id="UpgradeToUserBasedLicense" translate="yes" xml:space="preserve">
+        <source>Upgrade to User-based license</source>
+        <target state="translated">Upgrade to User-based license</target>
+          <note from="MultilingualBuild">Shown in about dialog for users with Machine-Based license</note>
+        <note from="resx">Shown in about dialog for users with Machine-Based license</note>
+      </trans-unit>
+        <trans-unit id="UserManual" translate="yes" xml:space="preserve">
+        <source>User Manual</source>
+        <target state="translated">Manuale utente</target>
+      </trans-unit>
+        <trans-unit id="UsingDlls" translate="yes" xml:space="preserve">
+        <source>OneCommander uses following DLLs (Libraries)</source>
+        <target state="translated">OneCommander utilizza le seguenti DLL (librerie)</target>
+      </trans-unit>
+        <trans-unit id="Website" translate="yes" xml:space="preserve">
+        <source>Website</source>
+        <target state="translated">Sito Web</target>
+      </trans-unit>
+        <trans-unit id="WindowAbout" translate="yes" xml:space="preserve">
+        <source>About / Help</source>
+        <target state="translated">Informazioni / Aiuto</target>
+          <note from="MultilingualBuild">About window title</note>
+        <note from="resx">About window title</note>
+      </trans-unit>
+      </group>
+    </body>
+  </file>
+  <file datatype="xml" source-language="en-US" target-language="it" original="RAPIDRIVE/PROPERTIES/RESOURCESFILEAUTOMATOR.RESX" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <body>
+      <group id="RAPIDRIVE/PROPERTIES/RESOURCESFILEAUTOMATOR.RESX" datatype="resx">
+        <trans-unit id="AddRule" translate="yes" xml:space="preserve">
+        <source>Add rule</source>
+        <target state="translated">Aggiungi regola</target>
+          <note from="MultilingualBuild">FA rule</note>
+        <note from="resx">FA rule</note>
+      </trans-unit>
+        <trans-unit id="AddWatermark" translate="yes" xml:space="preserve">
+        <source>Add watermark</source>
+        <target state="translated">Aggiungi filigrana</target>
+          <note from="MultilingualBuild">FA files list watermark</note>
+        <note from="resx">FA files list watermark</note>
+      </trans-unit>
+        <trans-unit id="Cancel" translate="yes" xml:space="preserve">
+        <source>Cancel</source>
+        <target state="translated">Annulla</target>
+          <note from="MultilingualBuild">FA button</note>
+        <note from="resx">FA button</note>
+      </trans-unit>
+        <trans-unit id="CaseExtension" translate="yes" xml:space="preserve">
+        <source>Extension letter case</source>
+        <target state="translated">Formato delle lettere dell'estensione</target>
+      </trans-unit>
+        <trans-unit id="CaseFileName" translate="yes" xml:space="preserve">
+        <source>File name letter case</source>
+        <target state="translated">Formato lettera del nome di file</target>
+      </trans-unit>
+        <trans-unit id="ChangeColorProfile" translate="yes" xml:space="preserve">
+        <source>Change Color Profile to</source>
+        <target state="translated">Cambia profilo colore in</target>
+      </trans-unit>
+        <trans-unit id="ChangeDPI" translate="yes" xml:space="preserve">
+        <source>Change DPI to</source>
+        <target state="translated">Cambia i DPI a</target>
+      </trans-unit>
+        <trans-unit id="ChangeQuality" translate="yes" xml:space="preserve">
+        <source>Change quality</source>
+        <target state="translated">Cambia la qualità</target>
+      </trans-unit>
+        <trans-unit id="Clear" translate="yes" xml:space="preserve">
+        <source>Clear</source>
+        <target state="translated">Pulisci</target>
+          <note from="MultilingualBuild">FA button</note>
+        <note from="resx">FA button</note>
+      </trans-unit>
+        <trans-unit id="ColumnDestination" translate="yes" xml:space="preserve">
+        <source>Destination</source>
+        <target state="translated">Destinazione</target>
+          <note from="MultilingualBuild">FA Column</note>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ColumnErrors_TT" translate="yes" xml:space="preserve">
+        <source>Number of errors. Click to sort.</source>
+        <target state="translated">Numero di errori. Fare clic per ordinare.</target>
+          <note from="MultilingualBuild">FA Column</note>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ColumnFile" translate="yes" xml:space="preserve">
+        <source>File</source>
+        <target state="translated">File</target>
+          <note from="MultilingualBuild">FA Column</note>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ColumnIsNameValid_TT" translate="yes" xml:space="preserve">
+        <source>Name validity</source>
+        <target state="translated">Validità del nome</target>
+          <note from="MultilingualBuild">FA Column</note>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ColumnNewName" translate="yes" xml:space="preserve">
+        <source>New file name</source>
+        <target state="translated">Nuovo nome del file</target>
+          <note from="MultilingualBuild">FA Column</note>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ColumnOperation" translate="yes" xml:space="preserve">
+        <source>Operation</source>
+        <target state="translated">Operazione</target>
+          <note from="MultilingualBuild">FA Column</note>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ColumnSource" translate="yes" xml:space="preserve">
+        <source>Source</source>
+        <target state="translated">Origine</target>
+          <note from="MultilingualBuild">FA Column</note>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ColumnStatus" translate="yes" xml:space="preserve">
+        <source>Status</source>
+        <target state="translated">Stato</target>
+          <note from="MultilingualBuild">FA Column</note>
+        <note from="resx">FA Column</note>
+      </trans-unit>
+        <trans-unit id="ConvertHashtag" translate="yes" xml:space="preserve">
+        <source>Convert # into sequential number starting at</source>
+        <target state="translated">Converti # in numero sequenziale a partire da</target>
+      </trans-unit>
+        <trans-unit id="ConvertHashtag_TT" translate="yes" xml:space="preserve">
+        <source>Tip: To add 4 trailing zeros write #### in rule</source>
+        <target state="translated">Suggerimento: per aggiungere 4 zero iniziali scrivi #### nella regola</target>
+      </trans-unit>
+        <trans-unit id="DateTimeDay" translate="yes" xml:space="preserve">
+        <source>Day</source>
+        <target state="translated">Giorno</target>
+      </trans-unit>
+        <trans-unit id="DateTimeHour" translate="yes" xml:space="preserve">
+        <source>Hour</source>
+        <target state="translated">Ora</target>
+      </trans-unit>
+        <trans-unit id="DateTimeMinute" translate="yes" xml:space="preserve">
+        <source>Minute</source>
+        <target state="translated">Minuto</target>
+      </trans-unit>
+        <trans-unit id="DateTimeMonth" translate="yes" xml:space="preserve">
+        <source>Month</source>
+        <target state="translated">Mese</target>
+      </trans-unit>
+        <trans-unit id="DateTimeYear" translate="yes" xml:space="preserve">
+        <source>Year</source>
+        <target state="translated">Anno</target>
+      </trans-unit>
+        <trans-unit id="Description" translate="yes" xml:space="preserve">
+        <source>Description</source>
+        <target state="translated">Descrizione</target>
+      </trans-unit>
+        <trans-unit id="DestinationDir" translate="yes" xml:space="preserve">
+        <source>Output folder defined by folder rules</source>
+        <target state="translated">Cartella di output definita dalle regole della cartella</target>
+          <note from="MultilingualBuild">FA Tooltip explanation of argument</note>
+        <note from="resx">FA Tooltip explanation of argument</note>
+      </trans-unit>
+        <trans-unit id="DestinationFile" translate="yes" xml:space="preserve">
+        <source>Output filename as result of folder and file rules</source>
+        <target state="translated">Nome del file di output come risultato delle regole della cartella e dei file</target>
+          <note from="MultilingualBuild">FA Tooltip explanation of argument</note>
+        <note from="resx">FA Tooltip explanation of argument</note>
+      </trans-unit>
+        <trans-unit id="DLG_Busy" translate="yes" xml:space="preserve">
+        <source>Please wait operation to finish before adding new items</source>
+        <target state="translated">Per favore attendi il completamento dell'operazione prima di aggiungere nuovi elementi</target>
+      </trans-unit>
+        <trans-unit id="FileNamingRules" translate="yes" xml:space="preserve">
+        <source>File naming rules</source>
+        <target state="translated">Regole di denominazione dei file</target>
+          <note from="MultilingualBuild">FA</note>
+        <note from="resx">FA</note>
+      </trans-unit>
+        <trans-unit id="FolderRules" translate="yes" xml:space="preserve">
+        <source>Destination folder rules</source>
+        <target state="translated">Regole della cartella di destinazione</target>
+          <note from="MultilingualBuild">FA</note>
+        <note from="resx">FA</note>
+      </trans-unit>
+        <trans-unit id="FolderSameAsSource" translate="yes" xml:space="preserve">
+        <source>Same as source folder</source>
+        <target state="translated">Uguale alla cartella di origine</target>
+      </trans-unit>
+        <trans-unit id="ForcedExtension" translate="yes" xml:space="preserve">
+        <source>Forced new file extension</source>
+        <target state="translated">Estensione forzata del nuovo file</target>
+          <note from="MultilingualBuild">FA</note>
+        <note from="resx">FA</note>
+      </trans-unit>
+        <trans-unit id="ForcedExtension_TT" translate="yes" xml:space="preserve">
+        <source>Leave blank to keep the original extension</source>
+        <target state="translated">Lasciare vuoto per mantenere l'estensione originale</target>
+          <note from="MultilingualBuild">FA</note>
+        <note from="resx">FA</note>
+      </trans-unit>
+        <trans-unit id="HeaderNaming" translate="yes" xml:space="preserve">
+        <source>Naming</source>
+        <target state="translated">Denominazione</target>
+          <note from="MultilingualBuild">FA control group header</note>
+        <note from="resx">FA control group header</note>
+      </trans-unit>
+        <trans-unit id="HeaderOperation" translate="yes" xml:space="preserve">
+        <source>Operation</source>
+        <target state="translated">Operazione</target>
+      </trans-unit>
+        <trans-unit id="IgnoreCase" translate="yes" xml:space="preserve">
+        <source>Ignore case</source>
+        <target state="translated">Ignora il formato</target>
+      </trans-unit>
+        <trans-unit id="InvalidRegExSyntax" translate="yes" xml:space="preserve">
+        <source>Invalid RegEx syntax</source>
+        <target state="translated">Sintassi RegEx non valida</target>
+      </trans-unit>
+        <trans-unit id="Lowercase" translate="yes" xml:space="preserve">
+        <source>lowercase</source>
+        <target state="translated">minuscolo</target>
+      </trans-unit>
+        <trans-unit id="MSG_FileAlreadyExists" translate="yes" xml:space="preserve">
+        <source>File with this name already exists</source>
+        <target state="translated">Il file esiste già</target>
+      </trans-unit>
+        <trans-unit id="MSG_FileNameConflict" translate="yes" xml:space="preserve">
+        <source>File name conflict</source>
+        <target state="translated">Conflitto di nomi di file</target>
+          <note from="MultilingualBuild">Another file name exists with this name (for Automator rename)</note>
+        <note from="resx">Another file name exists with this name (for Automator rename)</note>
+      </trans-unit>
+        <trans-unit id="MSG_FileNameConflict2" translate="yes" xml:space="preserve">
+        <source>Another file will get the same name (check file name rules)</source>
+        <target state="translated">Un altro file avrà lo stesso nome (controlla le regole del nome del file)</target>
+      </trans-unit>
+        <trans-unit id="MSG_FileNameInvalidCharacters" translate="yes" xml:space="preserve">
+        <source>File contains invalid characters</source>
+        <target state="translated">Il file contiene caratteri non validi</target>
+      </trans-unit>
+        <trans-unit id="MSG_FolderNameInvalidCharacters" translate="yes" xml:space="preserve">
+        <source>Folder name contains invalid characters</source>
+        <target state="translated">Il nome della cartella contiene caratteri non validi</target>
+      </trans-unit>
+        <trans-unit id="MSG_NotImage" translate="yes" xml:space="preserve">
+        <source>Not image</source>
+        <target state="translated">Non è un'immagine</target>
+      </trans-unit>
+        <trans-unit id="MSG_Processing" translate="yes" xml:space="preserve">
+        <source>Processing...</source>
+        <target state="translated">Elaborazione...</target>
+      </trans-unit>
+        <trans-unit id="MSG_RunningScript" translate="yes" xml:space="preserve">
+        <source>Running script...</source>
+        <target state="translated">Esecuzione dello script...</target>
+      </trans-unit>
+        <trans-unit id="MSG_RunScript" translate="yes" xml:space="preserve">
+        <source>Run script</source>
+        <target state="translated">Esegui lo script</target>
+      </trans-unit>
+        <trans-unit id="MSG_SameName" translate="yes" xml:space="preserve">
+        <source>Same name</source>
+        <target state="translated">Stesso nome</target>
+      </trans-unit>
+        <trans-unit id="OperationConvert" translate="yes" xml:space="preserve">
+        <source>Convert to</source>
+        <target state="translated">Converti in</target>
+          <note from="MultilingualBuild">FA operation Convert to JPG</note>
+        <note from="resx">FA operation Convert to JPG</note>
+      </trans-unit>
+        <trans-unit id="OperationRename" translate="yes" xml:space="preserve">
+        <source>Rename</source>
+        <target state="translated">Rinomina</target>
+          <note from="MultilingualBuild">FA operation rename</note>
+        <note from="resx">FA operation rename</note>
+      </trans-unit>
+        <trans-unit id="OperationRunScript" translate="yes" xml:space="preserve">
+        <source>Run script</source>
+        <target state="translated">Esegui lo script</target>
+          <note from="MultilingualBuild">FA operation Run script operation</note>
+        <note from="resx">FA operation Run script operation</note>
+      </trans-unit>
+        <trans-unit id="ParentName" translate="yes" xml:space="preserve">
+        <source>Parent folder name</source>
+        <target state="translated">Nome della cartella madre</target>
+          <note from="MultilingualBuild">FA Tooltip explanation of argument</note>
+        <note from="resx">FA Tooltip explanation of argument</note>
+      </trans-unit>
+        <trans-unit id="Presets" translate="yes" xml:space="preserve">
+        <source>Presets</source>
+        <target state="translated">Impostazioni</target>
+      </trans-unit>
+        <trans-unit id="Preview" translate="yes" xml:space="preserve">
+        <source>Preview</source>
+        <target state="translated">Anteprima</target>
+          <note from="MultilingualBuild">FA button</note>
+        <note from="resx">FA button</note>
+      </trans-unit>
+        <trans-unit id="Process" translate="yes" xml:space="preserve">
+        <source>Process</source>
+        <target state="translated">Processo</target>
+          <note from="MultilingualBuild">FA button</note>
+        <note from="resx">FA button</note>
+      </trans-unit>
+        <trans-unit id="RegExEndOfString" translate="yes" xml:space="preserve">
+        <source>End of string</source>
+        <target state="translated">Fine della stringa</target>
+          <note from="MultilingualBuild">FA - in Regex tooltip</note>
+        <note from="resx">FA - in Regex tooltip</note>
+      </trans-unit>
+        <trans-unit id="RegExMatchNumbers" translate="yes" xml:space="preserve">
+        <source>Match numbers</source>
+        <target state="translated">Corrispondenza dei numeri</target>
+          <note from="MultilingualBuild">FA - in Regex tooltip</note>
+        <note from="resx">FA - in Regex tooltip</note>
+      </trans-unit>
+        <trans-unit id="RegExMatchWord" translate="yes" xml:space="preserve">
+        <source>Match word</source>
+        <target state="translated">Corrispondenza delle parole</target>
+          <note from="MultilingualBuild">FA - in Regex tooltip</note>
+        <note from="resx">FA - in Regex tooltip</note>
+      </trans-unit>
+        <trans-unit id="RegExReplacePattern" translate="yes" xml:space="preserve">
+        <source>Replace pattern</source>
+        <target state="translated">Criterio di sostituzione</target>
+          <note from="MultilingualBuild">FA - in Regex tooltip (NOT USED)</note>
+        <note from="resx">FA - in Regex tooltip (NOT USED)</note>
+      </trans-unit>
+        <trans-unit id="RegExStartOfString" translate="yes" xml:space="preserve">
+        <source>Start of string</source>
+        <target state="translated">Inizio della stringa</target>
+          <note from="MultilingualBuild">FA - in Regex tooltip</note>
+        <note from="resx">FA - in Regex tooltip</note>
+      </trans-unit>
+        <trans-unit id="RegExWordToReplace" translate="yes" xml:space="preserve">
+        <source>Word to replace or RegEx pattern</source>
+        <target state="translated">Parola da sostituire o espressione RegEx</target>
+          <note from="MultilingualBuild">FA - in Regex tooltip</note>
+        <note from="resx">FA - in Regex tooltip</note>
+      </trans-unit>
+        <trans-unit id="ReplaceInvalidChars" translate="yes" xml:space="preserve">
+        <source>Replace invalid characters with</source>
+        <target state="translated">Sostituire i caratteri non validi con</target>
+          <note from="MultilingualBuild">FA - follows with textbox</note>
+        <note from="resx">FA - follows with textbox</note>
+      </trans-unit>
+        <trans-unit id="Resize" translate="yes" xml:space="preserve">
+        <source>Resize</source>
+        <target state="translated">Ridimensiona</target>
+      </trans-unit>
+        <trans-unit id="ResizeFilter" translate="yes" xml:space="preserve">
+        <source>Resize filter</source>
+        <target state="translated">Filtro di ridimensionamento</target>
+          <note from="MultilingualBuild">FA; as in image interpolation filter</note>
+        <note from="resx">FA; as in image interpolation filter</note>
+      </trans-unit>
+        <trans-unit id="ResizeInterpolation" translate="yes" xml:space="preserve">
+        <source>Resize interpolation</source>
+        <target state="translated">Interpolazione di ridimensionamento</target>
+      </trans-unit>
+        <trans-unit id="ResizeModeFitWithin" translate="yes" xml:space="preserve">
+        <source>Fit within</source>
+        <target state="translated">Adatta all'interno</target>
+          <note from="MultilingualBuild">Resizing mode</note>
+        <note from="resx">Resizing mode</note>
+      </trans-unit>
+        <trans-unit id="ResizeModeFixedHeight" translate="yes" xml:space="preserve">
+        <source>Fixed height</source>
+        <target state="translated">Altezza fissa</target>
+          <note from="MultilingualBuild">Resizing mode</note>
+        <note from="resx">Resizing mode</note>
+      </trans-unit>
+        <trans-unit id="ResizeModeFixedWidth" translate="yes" xml:space="preserve">
+        <source>Fixed width</source>
+        <target state="translated">Larghezza fissa</target>
+          <note from="MultilingualBuild">Resizing mode</note>
+        <note from="resx">Resizing mode</note>
+      </trans-unit>
+        <trans-unit id="ResizeModeMinimumSize" translate="yes" xml:space="preserve">
+        <source>Minimum size</source>
+        <target state="translated">Dimensione minima</target>
+          <note from="MultilingualBuild">Resizing mode</note>
+        <note from="resx">Resizing mode</note>
+      </trans-unit>
+        <trans-unit id="ResizeMoreOptions" translate="yes" xml:space="preserve">
+        <source>More options</source>
+        <target state="translated">Altre opzioni</target>
+          <note from="MultilingualBuild">Button to revel more resizing options</note>
+        <note from="resx">Button to revel more resizing options</note>
+      </trans-unit>
+        <trans-unit id="ResizeShrinkOnly" translate="yes" xml:space="preserve">
+        <source>Shrink only</source>
+        <target state="translated">Riduci solo</target>
+          <note from="MultilingualBuild">Checkbox to only make images smaller</note>
+        <note from="resx">Checkbox to only make images smaller</note>
+      </trans-unit>
+        <trans-unit id="Result_Done" translate="yes" xml:space="preserve">
+        <source>Done</source>
+        <target state="translated">Fatto</target>
+          <note from="MultilingualBuild">Status or operation that is finished</note>
+        <note from="resx">Status or operation that is finished</note>
+      </trans-unit>
+        <trans-unit id="Result_OperationError" translate="yes" xml:space="preserve">
+        <source>Error performing operation</source>
+        <target state="translated">Errore durante l'esecuzione dell'operazione</target>
+          <note from="MultilingualBuild">Status or operation</note>
+        <note from="resx">Status or operation</note>
+      </trans-unit>
+        <trans-unit id="Result_TaskCancelled" translate="yes" xml:space="preserve">
+        <source>Task cancelled</source>
+        <target state="translated">Attività annullata</target>
+          <note from="MultilingualBuild">Status or operation</note>
+        <note from="resx">Status or operation</note>
+      </trans-unit>
+        <trans-unit id="Rotate" translate="yes" xml:space="preserve">
+        <source>Rotate</source>
+        <target state="translated">Ruota</target>
+      </trans-unit>
+        <trans-unit id="RuleReplace" translate="yes" xml:space="preserve">
+        <source>Replace</source>
+        <target state="translated">Sostituisci</target>
+          <note from="MultilingualBuild">FA rule type</note>
+        <note from="resx">FA rule type</note>
+      </trans-unit>
+        <trans-unit id="RuleTypeDocument" translate="yes" xml:space="preserve">
+        <source>Document</source>
+        <target state="translated">Documento</target>
+          <note from="MultilingualBuild">FA rule type</note>
+        <note from="resx">FA rule type</note>
+      </trans-unit>
+        <trans-unit id="RuleTypeImage" translate="yes" xml:space="preserve">
+        <source>Image</source>
+        <target state="translated">Immagine</target>
+          <note from="MultilingualBuild">FA rule type</note>
+        <note from="resx">FA rule type</note>
+      </trans-unit>
+        <trans-unit id="RuleTypeSimple" translate="yes" xml:space="preserve">
+        <source>Simple</source>
+        <target state="translated">Semplice</target>
+          <note from="MultilingualBuild">FA rule type</note>
+        <note from="resx">FA rule type</note>
+      </trans-unit>
+        <trans-unit id="RuleTypeVideo" translate="yes" xml:space="preserve">
+        <source>Video</source>
+        <target state="translated">Video</target>
+          <note from="MultilingualBuild">FA rule type</note>
+        <note from="resx">FA rule type</note>
+      </trans-unit>
+        <trans-unit id="ScriptOptions" translate="yes" xml:space="preserve">
+        <source>Script Options</source>
+        <target state="translated">Opzioni script</target>
+      </trans-unit>
+        <trans-unit id="ScriptShowInStatus" translate="yes" xml:space="preserve">
+        <source>Show shell output in Status area (otherwise CMD window will open)</source>
+        <target state="translated">Mostra l'output della shell nell'area di Stato (altrimenti si aprirà la finestra CMD)</target>
+          <note from="MultilingualBuild">Checkbox text</note>
+        <note from="resx">Checkbox text</note>
+      </trans-unit>
+        <trans-unit id="ScriptShowInStatus_TT" translate="yes" xml:space="preserve">
+        <source>Uncheck if you want it to be cancelable. Press Ctrl+C in CMD window to cancel operation</source>
+        <target state="translated">Deseleziona se vuoi che sia annullabile. Premere CTRL+C nella finestra CMD per annullare l'operazione</target>
+          <note from="MultilingualBuild">Checkbox text tooltip</note>
+        <note from="resx">Checkbox text tooltip</note>
+      </trans-unit>
+        <trans-unit id="ShowSourceAndDestColumns" translate="yes" xml:space="preserve">
+        <source>Show Source and Destination columns in the files list</source>
+        <target state="translated">Visualizzare le colonne Origine e Destinazione nell'elenco dei file</target>
+          <note from="MultilingualBuild">Checkbox text</note>
+        <note from="resx">Checkbox text</note>
+      </trans-unit>
+        <trans-unit id="SourceDir" translate="yes" xml:space="preserve">
+        <source>Source folder of the file</source>
+        <target state="translated">Cartella di origine del file</target>
+          <note from="MultilingualBuild">FA Tooltip explanation of argument</note>
+        <note from="resx">FA Tooltip explanation of argument</note>
+      </trans-unit>
+        <trans-unit id="SourceFile" translate="yes" xml:space="preserve">
+        <source>Full path to file</source>
+        <target state="translated">Percorso completo del file</target>
+          <note from="MultilingualBuild">FA Tooltip explanation of argument</note>
+        <note from="resx">FA Tooltip explanation of argument</note>
+      </trans-unit>
+        <trans-unit id="TT_Example" translate="yes" xml:space="preserve">
+        <source>Example</source>
+        <target state="translated">Esempio</target>
+          <note from="MultilingualBuild">Tooltip as in Example: File Name</note>
+        <note from="resx">Tooltip as in Example: File Name</note>
+      </trans-unit>
+        <trans-unit id="TT_ExampleOutput" translate="yes" xml:space="preserve">
+        <source>Out</source>
+        <target state="translated">Uscita</target>
+          <note from="MultilingualBuild">Tooltip as in Out: File Name</note>
+        <note from="resx">Tooltip as in Out: File Name</note>
+      </trans-unit>
+        <trans-unit id="TT_OriginalFilename" translate="yes" xml:space="preserve">
+        <source>Original filename</source>
+        <target state="translated">Nome del file originale</target>
+      </trans-unit>
+        <trans-unit id="TT_PreviousRuleOutput" translate="yes" xml:space="preserve">
+        <source>Output from previous rule</source>
+        <target state="translated">Output dalla regola precedente</target>
+      </trans-unit>
+        <trans-unit id="TT_SequentialNumber" translate="yes" xml:space="preserve">
+        <source>Seqential number</source>
+        <target state="translated">Numero sequenziale</target>
+      </trans-unit>
+        <trans-unit id="Unchanged" translate="yes" xml:space="preserve">
+        <source>Unchanged</source>
+        <target state="translated">Non modificato</target>
+          <note from="MultilingualBuild">Option in dropdown</note>
+        <note from="resx">Option in dropdown</note>
+      </trans-unit>
+        <trans-unit id="Uppercase" translate="yes" xml:space="preserve">
+        <source>UPPERCASE</source>
+        <target state="translated">MAIUSCOLO</target>
+      </trans-unit>
+        <trans-unit id="Watermark_DragFilesHereOrPaste" translate="yes" xml:space="preserve">
+        <source>Drag files here or paste with Ctrl+V</source>
+        <target state="translated">Trascina i file qui o incolla con Ctrl+V</target>
+      </trans-unit>
+      </group>
+    </body>
+  </file>
+  <file datatype="xml" source-language="en-US" target-language="it" original="RAPIDRIVE/PROPERTIES/RESOURCESLICENSING.RESX" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <body>
+      <group id="RAPIDRIVE/PROPERTIES/RESOURCESLICENSING.RESX" datatype="resx">
+        <trans-unit id="AlreadyPurchased" translate="yes" xml:space="preserve">
+        <source>Already purchased?</source>
+        <target state="translated">Hai già acquistato?</target>
+      </trans-unit>
+        <trans-unit id="AnonymizedHardwareID" translate="yes" xml:space="preserve">
+        <source>Machine ID:</source>
+        <target state="translated">ID hardware anonimizzato:</target>
+      </trans-unit>
+        <trans-unit id="AnonymizedHardwareIDCopy" translate="yes" xml:space="preserve">
+        <source>Click to copy Hardware ID to clipboard and open OneCommander.com</source>
+        <target state="translated">Fare clic per copiare l'ID hardware negli Appunti e aprire OneCommander.com</target>
+          <note from="MultilingualBuild">NOT USED</note>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
+        <trans-unit id="AnonymizedHardwareIDGenerating" translate="yes" xml:space="preserve">
+        <source>Generating Anonymized Machine ID... </source>
+        <target state="translated">Generazione dell'ID hardware anonimizzato... </target>
+      </trans-unit>
+        <trans-unit id="DLG_LicenseCodeWrong" translate="yes" xml:space="preserve">
+        <source>The entered license key doesn't match this Machine ID. If you have purchased Pro license for another machine and would like to move it to this one, reply to the original purchase confirmation email and include the Machine ID from above.</source>
+        <target state="translated">La chiave di licenza immessa non corrisponde a questo ID macchina. Se hai acquistato la licenza Pro per un'altra macchina e desideri spostarla in questa, rispondi all'e-mail di conferma dell'acquisto originale e includi l'ID macchina dall'alto.</target>
+      </trans-unit>
+        <trans-unit id="DLG_ThankYou" translate="yes" xml:space="preserve">
+        <source>Thank you for the purchase and supporting program development. Please restart the program to enable all features</source>
+        <target state="translated">Thank you for the purchase and supporting program development. Please restart the program to enable all features</target>
+      </trans-unit>
+        <trans-unit id="GetMSI" translate="yes" xml:space="preserve">
+        <source>Get Pro license without Microsoft account</source>
+        <target state="translated">Get Pro license without Microsoft account</target>
+      </trans-unit>
+        <trans-unit id="GetOnMicrosoftStore" translate="yes" xml:space="preserve">
+        <source>Get it on Microsoft Store</source>
+        <target state="translated">Ottieni su Microsoft Store</target>
+      </trans-unit>
+        <trans-unit id="LicenseCode" translate="yes" xml:space="preserve">
+        <source>License key:</source>
+        <target state="translated">Codice di licenza:</target>
+      </trans-unit>
+        <trans-unit id="LicenseCodeWrong" translate="yes" xml:space="preserve">
+        <source>Wrong license length</source>
+        <target state="translated">Lunghezza della licenza errata</target>
+      </trans-unit>
+        <trans-unit id="LicenseSiteOpenError" translate="yes" xml:space="preserve">
+        <source>Couldn't open website. Open manually in web browser</source>
+        <target state="translated">Impossibile aprire il sito Web. Apri manualmente nel browser web</target>
+      </trans-unit>
+        <trans-unit id="LicenseSiteOpenError2" translate="yes" xml:space="preserve">
+        <source>Windows refused to open default web browser to https://onecommander.com/license.html. Please open web browser manually and paste the Machine ID (it is already copied on the clipboard and ready to paste)</source>
+        <target state="translated">Windows ha rifiutato di aprire il browser Web predefinito per https://onecommander.com/license.html. Si prega di aprire manualmente il browser Web e incollare l'ID macchina (è già copiato negli appunti e pronto per essere incollato)</target>
+      </trans-unit>
+        <trans-unit id="MoreOptions" translate="yes" xml:space="preserve">
+        <source>More options</source>
+        <target state="translated">Altre opzioni</target>
+      </trans-unit>
+        <trans-unit id="NetworkError" translate="yes" xml:space="preserve">
+        <source>Network error</source>
+        <target state="translated">Errore di rete</target>
+      </trans-unit>
+        <trans-unit id="PortableLicenseInfo" translate="yes" xml:space="preserve">
+        <source>The license is valid for this computer only</source>
+        <target state="translated">La licenza è valida solo per questo computer</target>
+          <note from="MultilingualBuild">NOT USED</note>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
+        <trans-unit id="ProLicenseInfo" translate="yes" xml:space="preserve">
+        <source>OneCommander is free for HOME use with a limited features set.
+
+For commercial use, the PRO license is required, regardless if the user needs these additional features (labeled with PRO in Settings).</source>
+        <target state="needs-review-translation">OneCommander è gratuito per l'uso HOME con un set di funzionalità limitato.
+
+Per uso commerciale, è necessaria la licenza PRO, indipendentemente dal fatto che l'utente abbia bisogno di queste funzionalità aggiuntive (etichettate come PRO in Impostazioni).</target>
+      </trans-unit>
+        <trans-unit id="PurchaseOnWebsite" translate="yes" xml:space="preserve">
+        <source>Purchase on OneCommander.com</source>
+        <target state="translated">Acquista su OneCommander.com</target>
+      </trans-unit>
+        <trans-unit id="PurchaseStepsPart1" translate="yes" xml:space="preserve">
+        <source>1. Using the above button open the purchase page and paste the Hardware ID (it should already be on clipboard) and enter your email
+2. After completing the purchase, you should receive an automatic email with activation code (check spam also)
+3. Paste the license from the email into the field below</source>
+        <target state="needs-review-translation">1. Utilizzando il pulsante sopra apri la pagina di acquisto e incolla l'ID hardware (dovrebbe essere già negli appunti) e inserisci la tua email
+2. Dopo aver completato l'acquisto, dovresti ricevere un'e-mail automatica con il codice di attivazione (controlla anche la cartella spam)
+3. Incolla la licenza dall'email nel campo sottostante</target>
+          <note from="MultilingualBuild">NOT USED</note>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
+        <trans-unit id="PurchaseStepsPart2" translate="yes" xml:space="preserve">
+        <source>4. Restart program to activate all features</source>
+        <target state="translated">4. Riavvia il programma per attivare tutte le funzionalità</target>
+          <note from="MultilingualBuild">NOT USED</note>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
+        <trans-unit id="StoreErrorChecking" translate="yes" xml:space="preserve">
+        <source>Error checking Microsoft Store</source>
+        <target state="translated">Errore durante il controllo di Microsoft Store</target>
+      </trans-unit>
+        <trans-unit id="StoreLicenseInfo" translate="yes" xml:space="preserve">
+        <source>Before making a purchase, please make sure you are signed into Microsoft Store with an account that you'd like to associate with this purchase, so you can reinstall it in the future and on additional computers with the same account.
+
+The license will be valid for up to 10 computers used with the same Microsoft Account (as defined in Microsoft Store policy)</source>
+        <target state="needs-review-translation">Prima di effettuare un acquisto, assicurati di aver effettuato l'accesso a Microsoft Store con un account che desideri associare a questo acquisto, in modo da poterlo reinstallare in futuro e su altri computer con lo stesso account.
+
+La licenza sarà valida per un massimo di 10 computer utilizzati con lo stesso account Microsoft (come definito nei criteri di Microsoft Store)</target>
+      </trans-unit>
+        <trans-unit id="StoreLicenseRequired" translate="yes" xml:space="preserve">
+        <source>Pro license is required to use in a commercial setting.[NEWLINE]Please test it for a couple of days but if you find the program useful please purchase the license from the Microsoft Store (through About dialog)</source>
+        <target state="translated">La licenza Pro è necessaria per l'utilizzo in un ambiente commerciale.&lt;br/&gt;Per favore provala per un paio di giorni, ma se trovi utile il programma acquista la licenza dal Microsoft Store (tramite la finestra di dialogo Informazioni)</target>
+      </trans-unit>
+        <trans-unit id="StoreNoValidLicenseFound" translate="yes" xml:space="preserve">
+        <source>Couldn't find a valid license with the current Microsoft account. Please check your email for the original purchase receipt and then click the button below to log into the same account that was used to purchase the license.</source>
+        <target state="translated">Impossibile trovare una licenza valida con l'account Microsoft corrente. Controlla la tua e-mail per la ricevuta dell'acquisto originale e quindi clicca sul pulsante qui sotto per accedere allo stesso account utilizzato per acquistare la licenza.</target>
+      </trans-unit>
+        <trans-unit id="StoreOpen" translate="yes" xml:space="preserve">
+        <source>Connect to Microsoft Store</source>
+        <target state="translated">Collegati al Microsoft Store</target>
+      </trans-unit>
+        <trans-unit id="StorePleaseWait" translate="yes" xml:space="preserve">
+        <source>Please wait for the Microsoft Store...</source>
+        <target state="translated">Per favore attendi il Microsoft Store...</target>
+      </trans-unit>
+        <trans-unit id="StorePurchaseVerified" translate="yes" xml:space="preserve">
+        <source>Existing purchase verified. Please restart program to unlock all features.</source>
+        <target state="translated">Acquisto esistente verificato. Si prega di riavviare il programma per sbloccare tutte le funzionalità.</target>
+      </trans-unit>
+        <trans-unit id="StoreStatusPurchaseNotComplete" translate="yes" xml:space="preserve">
+        <source>The purchase did not complete. You can complete the purchase anytime Microsoft Store is available.</source>
+        <target state="translated">L'acquisto non è stato completato. Puoi completare l'acquisto in ogni momento in cui Microsoft Store è disponibile.</target>
+      </trans-unit>
+        <trans-unit id="TransferLicenseNotice" translate="yes" xml:space="preserve">
+        <source>Machine-based licenses are being discontinued. If your license was purchased less than [BOLD]1 year ago[/BOLD], you can transfer it by replying to the licensing email with Machine ID shown below. [NEWLINE]For a permanent option, upgrade to a lifetime user-based license by covering the price difference. Contact support or use the link "{0}" in the "About" dialog of the licensed machine to upgrade.</source>
+        <target state="translated">Machine-based licenses are being discontinued. If your license was purchased less than [BOLD]1 year ago[/BOLD], you can transfer it by replying to the licensing email with Machine ID shown below. [NEWLINE]For a permanent option, upgrade to a lifetime user-based license by covering the price difference. Contact support or use the link "{0}" in the "About" dialog of the licensed machine to upgrade.</target>
+      </trans-unit>
+        <trans-unit id="VolumeLicenseInfo" translate="yes" xml:space="preserve">
+        <source>Volume licenses (10+) available if purchased for domain:</source>
+        <target state="translated">Contratti multilicenza disponibili se acquistati per dominio:</target>
+          <note from="MultilingualBuild">NOT USED</note>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
+      </group>
+    </body>
+  </file>
+  <file datatype="xml" source-language="en-US" target-language="it" original="RAPIDRIVE/PROPERTIES/RESOURCESSHORTCUTS.RESX" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <body>
+      <group id="RAPIDRIVE/PROPERTIES/RESOURCESSHORTCUTS.RESX" datatype="resx">
+        <trans-unit id="CloseTab" translate="yes" xml:space="preserve">
+        <source>Close current tab</source>
+        <target state="translated">Close current tab</target>
+      </trans-unit>
+        <trans-unit id="CopyFolderPath" translate="yes" xml:space="preserve">
+        <source>Copy full path of the currently opened folder to Windows Clipboard</source>
+        <target state="translated">Copy full path of the currently opened folder to Windows Clipboard</target>
+      </trans-unit>
+        <trans-unit id="DLG_ShortcutsSaved" translate="yes" xml:space="preserve">
+        <source>Shortcuts saved in {0}.</source>
+        <target state="translated">Shortcuts saved in {0}.</target>
+      </trans-unit>
+        <trans-unit id="DLG_ShortcutsSavingFailed" translate="yes" xml:space="preserve">
+        <source>Not saved. [NEWLINE]Conflicting shortcuts detected. [NEWLINE]Fix all conflicts (see 'Conflict with' column) and then try saving again.</source>
+        <target state="translated">Not saved. [NEWLINE]Conflicting shortcuts detected. [NEWLINE]Fix all conflicts (see 'Conflict with' column) and then try saving again.</target>
+      </trans-unit>
+        <trans-unit id="DLG_YN_SaveShortcuts" translate="yes" xml:space="preserve">
+        <source>Save and enable custom shortcuts?</source>
+        <target state="translated">Save and enable custom shortcuts?</target>
+      </trans-unit>
+        <trans-unit id="Duplicate" translate="yes" xml:space="preserve">
+        <source>Duplicate file</source>
+        <target state="translated">Duplicate file</target>
+      </trans-unit>
+        <trans-unit id="FileProperties" translate="yes" xml:space="preserve">
+        <source>Open Windows file info/properties dialog</source>
+        <target state="translated">Open Windows file info/properties dialog</target>
+      </trans-unit>
+        <trans-unit id="FocusOtherBrowser" translate="yes" xml:space="preserve">
+        <source>Switch focus between browsers</source>
+        <target state="translated">Switch focus between browsers</target>
+      </trans-unit>
+        <trans-unit id="MoveWindowToCenter" translate="yes" xml:space="preserve">
+        <source>Move window to center of screen</source>
+        <target state="translated">Move window to center of screen</target>
+      </trans-unit>
+        <trans-unit id="NewTabFromClipboard" translate="yes" xml:space="preserve">
+        <source>Create New Tab from a Clipboard path</source>
+        <target state="translated">Create New Tab from a Clipboard path</target>
+      </trans-unit>
+        <trans-unit id="OpenCMD" translate="yes" xml:space="preserve">
+        <source>Open default command line shell</source>
+        <target state="translated">Open default command line shell</target>
+      </trans-unit>
+        <trans-unit id="OpenCMDElevated" translate="yes" xml:space="preserve">
+        <source>Open default command line shell elevated</source>
+        <target state="translated">Open default command line shell elevated</target>
+      </trans-unit>
+        <trans-unit id="OpenContextMenu" translate="yes" xml:space="preserve">
+        <source>Open shell context menu</source>
+        <target state="translated">Open shell context menu</target>
+      </trans-unit>
+        <trans-unit id="PreviewCommand" translate="yes" xml:space="preserve">
+        <source>Preview file in a separate window</source>
+        <target state="translated">Preview file in a separate window</target>
+      </trans-unit>
+        <trans-unit id="QuickTag" translate="yes" xml:space="preserve">
+        <source>Quick tag/untag selection</source>
+        <target state="translated">Quick tag/untag selection</target>
+      </trans-unit>
+        <trans-unit id="Search" translate="yes" xml:space="preserve">
+        <source>Open search window</source>
+        <target state="translated">Open search window</target>
+      </trans-unit>
+        <trans-unit id="ShortcutsEditorTips" translate="yes" xml:space="preserve">
+        <source>Keys labeled with OEM are keyboard/language specific</source>
+        <target state="translated">Keys labeled with OEM are keyboard/language specific</target>
+      </trans-unit>
+        <trans-unit id="Tag" translate="yes" xml:space="preserve">
+        <source>Tag selected items</source>
+        <target state="translated">Tag selected items</target>
+      </trans-unit>
+        <trans-unit id="ToggleHidden" translate="yes" xml:space="preserve">
+        <source>Toggle hidden files</source>
+        <target state="translated">Toggle hidden files</target>
+      </trans-unit>
+        <trans-unit id="ToggleNotifications" translate="yes" xml:space="preserve">
+        <source>Open/Close notifications panel. Usually Shift + key under Esc</source>
+        <target state="translated">Open/Close notifications panel. Usually Shift + key under Esc</target>
+      </trans-unit>
+        <trans-unit id="TogglePreviewPane" translate="yes" xml:space="preserve">
+        <source>Toggle visibility of preview pane (not preview window)</source>
+        <target state="translated">Toggle visibility of preview pane (not preview window)</target>
+      </trans-unit>
+        <trans-unit id="ToggleSecondBrowser" translate="yes" xml:space="preserve">
+        <source>Toggle visibility of second browser pane</source>
+        <target state="translated">Toggle visibility of second browser pane</target>
+      </trans-unit>
+        <trans-unit id="ToggleSidebarPane" translate="yes" xml:space="preserve">
+        <source>Toggle visibility of sidebar pane</source>
+        <target state="translated">Toggle visibility of sidebar pane</target>
+      </trans-unit>
       </group>
     </body>
   </file>

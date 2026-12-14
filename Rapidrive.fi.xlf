@@ -894,6 +894,10 @@ Käyttöoikeus on voimassa enintään 10 tietokoneessa, joita käytetään samal
           <source>Acrylic effect may reduce readability depending on what is behind the window. Add a solid background color and increase opacity for better contrast.</source>
           <target state="new">Akryylivaikutelma voi heikentää luettavuutta riippuen siitä, mitä ikkunan takana on. Lisää tasainen taustaväri ja lisää läpinäkyvyyttä parantaaksesi kontrastia.</target>
         </trans-unit>
+        <trans-unit id="AddShortcutSuffix" translate="yes" xml:space="preserve">
+          <source>Add the localized “Shortcut” suffix to new shortcut names</source>
+          <target state="new">Lisää uusiin pikakuvakkeiden nimiin lokalisoitu pikakuvake-liite</target>
+        </trans-unit>
         <trans-unit id="AddToEnvironmentPath" translate="yes" xml:space="preserve">
           <source>Add to user PATH variable</source>
           <target state="new">Lisää käyttäjän PATH-muuttujaan</target>
@@ -1012,6 +1016,10 @@ Käyttöoikeus on voimassa enintään 10 tietokoneessa, joita käytetään samal
           <source>Check for updates</source>
           <target state="new">Tarkista päivitykset</target>
         </trans-unit>
+        <trans-unit id="CheckingForUpdates" translate="yes" xml:space="preserve">
+          <source>Checking for updates…</source>
+          <target state="new">Tarkistetaan päivityksiä…</target>
+        </trans-unit>
         <trans-unit id="ChooseImage" translate="yes" xml:space="preserve">
           <source>Choose image</source>
           <target state="new">Valitse kuva</target>
@@ -1043,6 +1051,14 @@ Käyttöoikeus on voimassa enintään 10 tietokoneessa, joita käytetään samal
         <trans-unit id="CloseOnLastTabClose" translate="yes" xml:space="preserve">
           <source>Close window when last tab is closed</source>
           <target state="new">Sulje ikkuna, kun viimeinen välilehti suljetaan</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignment" translate="yes" xml:space="preserve">
+          <source>Collapsed folder label alignment</source>
+          <target state="new">Tiivistetyn kansion otsikon tasaus</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignmentInfo" translate="yes" xml:space="preserve">
+          <source>Choose where folder names appear in collapsed navigation columns.</source>
+          <target state="new">Valitse, missä kansioiden nimet näkyvät tiivistetyissä navigointisarakkeissa.</target>
         </trans-unit>
         <trans-unit id="ColorFileAge" translate="yes" xml:space="preserve">
           <source>Color</source>
@@ -1117,6 +1133,10 @@ Käyttöoikeus on voimassa enintään 10 tietokoneessa, joita käytetään samal
           <source>Expand Column when cursor enters it (Standard layout)</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Laajenna sarake, kun kohdistin syöttää sen (Vakioasettelu)</target>
         </trans-unit>
+        <trans-unit id="ColumnAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size this column to content</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="ColumnMinimumWidth" translate="yes" xml:space="preserve">
           <source>Columns minimum width</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Sarakkeiden vähimmäisleveys</target>
@@ -1161,6 +1181,14 @@ Käyttöoikeus on voimassa enintään 10 tietokoneessa, joita käytetään samal
           <source>If there isn't enough space, left-most columns will contract up to this width:</source>
           <target state="new">Jos tilaa ei ole tarpeeksi, vasemmanpuoleiset sarakkeet supistuvat tähän leveyteen:</target>
           <note from="MultilingualBuild">In Columns - Advanced</note></trans-unit>
+        <trans-unit id="ColumnsAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size columns to content</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="ColumnsStartAtSidebarFolder" translate="yes" xml:space="preserve">
+          <source>Collapse parent columns when opening a folder from the sidebar</source>
+          <target state="new">Tiivistä emosarakkeet, kun avaat kansion sivupalkista</target>
+        </trans-unit>
         <trans-unit id="CommandShell" translate="yes" xml:space="preserve">
           <source>Command shell</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Komentojen käyttöliittymä</target>
@@ -1611,6 +1639,30 @@ Vedä liikkuu, jos sama asema, muuten kopioi. Ctrl+Vedä, jos haluat kopioida, j
           <source>Folder icons pack</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Kansiokuvakkeiden paketti</target>
         </trans-unit>
+        <trans-unit id="FolderSizeCache" translate="yes" xml:space="preserve">
+          <source>Folder size cache</source>
+          <target state="new">Kansion kokoinen välimuisti</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClear" translate="yes" xml:space="preserve">
+          <source>Clear folder size cache</source>
+          <target state="new">Tyhjennä kansiokoon välimuisti</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearConfirm" translate="yes" xml:space="preserve">
+          <source>Clear the folder size cache? Running folder size scans will be stopped and the cache will be deleted. It will be created again automatically.</source>
+          <target state="new">Tyhjennä kansiokoon välimuisti? Käynnissä olevat kansiokoon tarkistukset keskeytetään ja välimuisti poistetaan. Se luodaan uudelleen automaattisesti.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearFailed" translate="yes" xml:space="preserve">
+          <source>Unable to clear the folder size cache: {0}</source>
+          <target state="new">Kansion koon välimuistin tyhjennys epäonnistui: {0}</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheCleared" translate="yes" xml:space="preserve">
+          <source>Folder size cache cleared. It will be created again automatically.</source>
+          <target state="new">Kansion koon välimuisti tyhjennetty. Se luodaan uudelleen automaattisesti.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearing" translate="yes" xml:space="preserve">
+          <source>Clearing folder size cache…</source>
+          <target state="new">Tyhjennetään kansion koon välimuistia…</target>
+        </trans-unit>
         <trans-unit id="FolderThumbStyleChangeNotice" translate="yes" xml:space="preserve">
           <source>Changing thumbnail style requires clearing all stored thumbnails (use button above)</source>
           <target state="new">Pikkukuvatyylin muuttaminen edellyttää kaikkien tallennettujen pikkukuvien tyhjentämistä (käytä yllä olevaa painiketta)</target>
@@ -1622,6 +1674,10 @@ Vedä liikkuu, jos sama asema, muuten kopioi. Ctrl+Vedä, jos haluat kopioida, j
         <trans-unit id="Font" translate="yes" xml:space="preserve">
           <source>Font</source>
           <target state="needs-review-translation" state-qualifier="tm-suggestion">Fontti</target>
+        </trans-unit>
+        <trans-unit id="FontNumbersInfo" translate="yes" xml:space="preserve">
+          <source>Displays numbers in bold, fixed-width characters so they stand out in file names.</source>
+          <target state="new">Näyttää numerot lihavoituina, kiinteän levyisinä merkein, jotta ne erottuvat tiedostonimistä.</target>
         </trans-unit>
         <trans-unit id="FontSize" translate="yes" xml:space="preserve">
           <source>Font size</source>
@@ -1868,6 +1924,10 @@ This should be enabled if program is set as a default file manager</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Jos käytössä, ohjelma pysyy ilmaisinalueella nopeampaa seuraavaa käynnistystä varten.
 Tämän pitäisi olla käytössä, jos ohjelma on määritetty oletustiedostojen hallintaan</target>
         </trans-unit>
+        <trans-unit id="KeepTabNameOnFolderChange" translate="yes" xml:space="preserve">
+          <source>Keep tab name when changing folders</source>
+          <target state="new">Säilytä välilehden nimi, kun vaihdat kansioita</target>
+        </trans-unit>
         <trans-unit id="Language" translate="yes" xml:space="preserve">
           <source>Language</source>
           <target state="needs-review-translation" state-qualifier="tm-suggestion">Kieli</target>
@@ -1880,6 +1940,10 @@ Some translations may include machine-translated text. Community improvements ar
         <trans-unit id="LastUpdateXDays" translate="yes" xml:space="preserve">
           <source>This version was built {0} day(s) ago</source>
           <target state="new">Tämä versio luotiin {0} päivää sitten</target>
+        </trans-unit>
+        <trans-unit id="LimitAutomaticThumbnailExclusion" translate="yes" xml:space="preserve">
+          <source>Limit automatic thumbnail exclusion to certain file types</source>
+          <target state="new">Rajoita automaattinen pikkukuvien poissulkeminen tiettyihin tiedostotyyppeihin</target>
         </trans-unit>
         <trans-unit id="LimitFileNameLength" translate="yes" xml:space="preserve">
           <source>Limit file name length for maximum compatibility with other software (Windows' 260 character full path limit)</source>
@@ -2015,7 +2079,7 @@ Some translations may include machine-translated text. Community improvements ar
           <target state="new">Tiedoston kontekstivalikko on avattava vähintään kerran</target>
           <note from="MultilingualBuild">Message if context menu is empty</note></trans-unit>
         <trans-unit id="NoUpdatesFound" translate="yes" xml:space="preserve">
-          <source>No updates found</source>
+          <source>You are up to date</source>
           <target state="new">Päivityksiä ei löytynyt</target>
         </trans-unit>
         <trans-unit id="NotificationLevel" translate="yes" xml:space="preserve">
@@ -2581,13 +2645,13 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
           <target state="new">Näyttää esikatselussa tiedostomääritteet, synkronointitilan, salatut tiedostot ja uudelleenjäsennystiedot.</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
-          <source>Show Metadata on network files</source>
-          <target state="needs-review-translation" state-qualifier="mt-suggestion">Näytä metatiedot verkkotiedostoissa</target>
+        <trans-unit id="ShowMetadataOnNetworkInDetails" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the Details pane</source>
+          <target state="new">Näytä verkkotiedostojen metatiedot tietoruudussa</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetworkInfo" translate="yes" xml:space="preserve">
-          <source>Off by default as it makes browsing network folders slower</source>
-          <target state="needs-review-translation" state-qualifier="mt-suggestion">Oletusarvoisesti poissa käytöstä, koska se hidastaa verkkokansioiden selaamista</target>
+        <trans-unit id="ShowMetadataOnNetworkInFileList" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the file list</source>
+          <target state="new">Näytä verkkotiedostojen metatiedot tiedostoluettelossa</target>
         </trans-unit>
         <trans-unit id="ShowNetworksInSidebar" translate="yes" xml:space="preserve">
           <source>Show Networks group in sidebar</source>
@@ -2896,6 +2960,10 @@ Ei kansio- tai pikkukuvatietokantapäivityksiä</target>
           <source>Files starting with dot</source>
           <target state="new">Tiedostot, jotka alkavat pisteellä</target>
         </trans-unit>
+        <trans-unit id="UpdateCheckFailed" translate="yes" xml:space="preserve">
+          <source>Couldn’t check for updates.</source>
+          <target state="new">Päivitysten tarkistaminen epäonnistui.</target>
+        </trans-unit>
         <trans-unit id="UpdateCheckFrequency_Daily" translate="yes" xml:space="preserve">
           <source>Daily</source>
           <target state="new">Päivittäin</target>
@@ -3029,6 +3097,14 @@ Adobe Acrobat page-insert doesn't work with either. Use Combine Files from conte
           <source>This will show slow items from SendTo submenu, but opening menu will take longer or cause freezing if send-to destinations are slow to respond, so it is off by default</source>
           <target state="new">Tämä näyttää hitaita kohteita SendTo-alivalikosta, mutta valikon avaaminen kestää kauemmin tai aiheuttaa jäätymisen, jos lähetyskohteet vastaavat hitaasti, joten se on oletuksena pois päältä</target>
         </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperations" translate="yes" xml:space="preserve">
+          <source>Use alternative Windows copy and move handler (experimental)</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperationsInfo" translate="yes" xml:space="preserve">
+          <source>Applies to copy and move operations handled by Explorer. Try this if moving OneDrive or SharePoint files changes their sharing links.</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="UseSingleNewItemButton" translate="yes" xml:space="preserve">
           <source>Show a single New Item button instead of 3 buttons for New File/Folder/Note</source>
           <target state="new">Näytä yksi Uusi kohde -painike kolmen uuden tiedoston/kansion/huomautuksen painikkeen sijaan</target>
@@ -3065,10 +3141,18 @@ Adobe Acrobat page-insert doesn't work with either. Use Combine Files from conte
           <source>Vote on UserVoice for Acrobat team to fix this</source>
           <target state="new">Äänestä UserVoice for Acrobat -tiimille korjataksesi tämän</target>
           <note from="MultilingualBuild">NOT USED</note></trans-unit>
+        <trans-unit id="WinEUnavailableInfo" translate="yes" xml:space="preserve">
+          <source>⚠ Recent Windows 11 updates prevent OneCommander from replacing the Win+E shortcut.</source>
+          <target state="new">⚠ Viimeisimmät Windows 11 -päivitykset estävät OneCommanderia korvaamasta Win+E-pikakuvaketta.</target>
+        </trans-unit>
         <trans-unit id="WindowBackgroundType" translate="yes" xml:space="preserve">
           <source>Background type</source>
           <target state="new">Taustatyyppi</target>
           <note from="MultilingualBuild">In Theme, options are None, Solid color, image...</note></trans-unit>
+        <trans-unit id="WindowsAccent" translate="yes" xml:space="preserve">
+          <source>Windows accent</source>
+          <target state="new">Windowsin korostusväri</target>
+        </trans-unit>
         <trans-unit id="WindowsDefault" translate="yes" xml:space="preserve">
           <source>Windows default</source>
           <target state="needs-review-translation" state-qualifier="tm-suggestion">Windowsin oletus</target>
@@ -3741,8 +3825,8 @@ Valitse, miten ne poistetaan:</target>
           <source>Folders are sorted only if total size has been calculated</source>
           <target state="new">Kansiot lajitellaan vain, jos kokonaiskoko on laskettu</target>
         </trans-unit>
-        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve">
-          <source>Full refresh. Force-checks for new items and recalculates all folder sizes</source>
+        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="new">Täysi päivitys. Pakottaa uudet kohteet ja laskee uudelleen kaikki kansiokoot</target>
           <note from="MultilingualBuild">tooltip on refresh in UI. \ n makes new line</note></trans-unit>
         <trans-unit id="GlobalSettings" translate="yes" xml:space="preserve">
@@ -4153,8 +4237,8 @@ Valitse, miten ne poistetaan:</target>
           <source>Browse phone</source>
           <target state="new">Selaa puhelinta</target>
           <note from="MultilingualBuild">In drives menu</note></trans-unit>
-        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve">
-          <source>Refresh everything</source>
+        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh drives and folders</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Päivitä kaikki</target>
         </trans-unit>
         <trans-unit id="Menu_RegenerateThumbnail" translate="yes" xml:space="preserve">
@@ -5138,10 +5222,6 @@ Choose how to proceed:</source>
           <source>Couldn't load text preview</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Tekstin esikatselua ei voitu ladata</target>
         </trans-unit>
-        <trans-unit id="Preview_Loading" translate="yes" xml:space="preserve">
-          <source>Loading...</source>
-          <target state="needs-review-translation" state-qualifier="tm-suggestion">Ladataan...</target>
-        </trans-unit>
         <trans-unit id="Preview_NextPage_TT" translate="yes" xml:space="preserve">
           <source>Next page</source>
           <target state="needs-review-translation" state-qualifier="tm-suggestion">Seuraava sivu</target>
@@ -5191,8 +5271,8 @@ Choose how to proceed:</source>
           <source>Recycle Bin</source>
           <target state="needs-review-translation" state-qualifier="tm-suggestion">roskakori</target>
         </trans-unit>
-        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve">
-          <source>Refresh content (this type of folder cannot be auto-refreshed)</source>
+        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="new">Päivitä sisältö (tämän tyyppistä kansiota ei voi päivittää automaattisesti)</target>
           <note from="MultilingualBuild">Tooltip for refresh button for recycle bin and changes pane</note></trans-unit>
         <trans-unit id="RememberChoice" translate="yes" xml:space="preserve">
@@ -5574,6 +5654,24 @@ Folders are sorted only if total size has been calculated</source>
           <target state="new">Aloita</target>
           <note from="MultilingualBuild">Wizard step start the program</note>
         </trans-unit>
+        <trans-unit id="Loading" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Loading...</source>
+  <target state="translated">Ladataan...</target>
+</trans-unit>
+        <trans-unit id="DetailsExtension" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Extension</source>
+  <target state="translated">Tiedostopääte</target>
+</trans-unit>
+        <trans-unit id="DetailsTime" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Time</source>
+  <target state="translated">Kellonaika</target>
+          <note from="MultilingualBuild">Clock time shown for a file timestamp.</note>
+  <note from="resx">Clock time shown for a file timestamp.</note>
+</trans-unit>
+        <trans-unit id="DetailsOwner" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Owner</source>
+  <target state="translated">Omistaja</target>
+</trans-unit>
       </group>
     </body>
   </file>

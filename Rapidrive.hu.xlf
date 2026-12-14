@@ -902,6 +902,10 @@ A licenc legfeljebb 10 számítógépre érvényes, amelyeket ugyanazzal a Micro
           <source>Acrylic effect may reduce readability depending on what is behind the window. Add a solid background color and increase opacity for better contrast.</source>
           <target state="new">Az akril hatás csökkentheti az olvashatóságot attól függően, hogy mi van az ablak mögött. Adjon hozzá egyszínű háttérszínt, és növelje az átlátszatlanságot a jobb kontraszt érdekében.</target>
         </trans-unit>
+        <trans-unit id="AddShortcutSuffix" translate="yes" xml:space="preserve">
+          <source>Add the localized “Shortcut” suffix to new shortcut names</source>
+          <target state="new">Adja hozzá a lokalizált „Parancsikon” utótagot az új parancsikonnevekhez</target>
+        </trans-unit>
         <trans-unit id="AddToToolbar" translate="yes" xml:space="preserve">
           <source>Add to Toolbar</source>
           <target state="new">Hozzáadás az Eszköztárhoz</target>
@@ -993,6 +997,10 @@ A licenc legfeljebb 10 számítógépre érvényes, amelyeket ugyanazzal a Micro
           <source>Check for updates</source>
           <target state="new">Ellenőrizze a frissítéseket</target>
         </trans-unit>
+        <trans-unit id="CheckingForUpdates" translate="yes" xml:space="preserve">
+          <source>Checking for updates…</source>
+          <target state="new">Frissítések keresése…</target>
+        </trans-unit>
         <trans-unit id="ChooseImage" translate="yes" xml:space="preserve">
           <source>Choose image</source>
           <target state="new">Válasszon képet</target>
@@ -1021,6 +1029,14 @@ A licenc legfeljebb 10 számítógépre érvényes, amelyeket ugyanazzal a Micro
         <trans-unit id="CloseOnLastTabClose" translate="yes" xml:space="preserve">
           <source>Close window when last tab is closed</source>
           <target state="new">Az ablak bezárása az utolsó lap bezárásakor</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignment" translate="yes" xml:space="preserve">
+          <source>Collapsed folder label alignment</source>
+          <target state="new">Összecsukott mappacímke igazítása</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignmentInfo" translate="yes" xml:space="preserve">
+          <source>Choose where folder names appear in collapsed navigation columns.</source>
+          <target state="new">Válassza ki, hol jelenjenek meg a mappanevek az összecsukott navigációs oszlopokban.</target>
         </trans-unit>
         <trans-unit id="ColorFileAge" translate="yes" xml:space="preserve">
           <source>Color</source>
@@ -1097,6 +1113,10 @@ A licenc legfeljebb 10 számítógépre érvényes, amelyeket ugyanazzal a Micro
           <source>Expand Column when cursor enters it (Standard layout)</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Oszlop kibontása, amikor a kurzor belép (Normál elrendezés)</target>
         </trans-unit>
+        <trans-unit id="ColumnAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size this column to content</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="ColumnMinimumWidth" translate="yes" xml:space="preserve">
           <source>Columns minimum width</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Oszlopok minimális szélessége</target>
@@ -1143,6 +1163,14 @@ A licenc legfeljebb 10 számítógépre érvényes, amelyeket ugyanazzal a Micro
           <source>If there isn't enough space, left-most columns will contract up to this width:</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Ha nincs elég hely, a bal szélső oszlopok összehúzódnak a következő szélességig:</target>
           <note from="MultilingualBuild" annotates="source" priority="2">In Columns - Advanced</note>
+        </trans-unit>
+        <trans-unit id="ColumnsAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size columns to content</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="ColumnsStartAtSidebarFolder" translate="yes" xml:space="preserve">
+          <source>Collapse parent columns when opening a folder from the sidebar</source>
+          <target state="new">Szülőoszlopok összecsukása mappa megnyitásakor az oldalsávból</target>
         </trans-unit>
         <trans-unit id="CommandShell" translate="yes" xml:space="preserve">
           <source>Command shell</source>
@@ -1517,9 +1545,37 @@ A húzza a mozgatáshoz, ha ugyanaz a meghajtó, különben másol. Ctrl+Húzás
           <source>Folder icons pack</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Mappa ikonok csomag</target>
         </trans-unit>
+        <trans-unit id="FolderSizeCache" translate="yes" xml:space="preserve">
+          <source>Folder size cache</source>
+          <target state="new">Mappa méretű gyorsítótár</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClear" translate="yes" xml:space="preserve">
+          <source>Clear folder size cache</source>
+          <target state="new">Mappaméret gyorsítótár törlése</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearConfirm" translate="yes" xml:space="preserve">
+          <source>Clear the folder size cache? Running folder size scans will be stopped and the cache will be deleted. It will be created again automatically.</source>
+          <target state="new">Törli a mappaméret gyorsítótárát? A futó mappaméret-ellenőrzés leáll, és a gyorsítótár törlődik. A rendszer automatikusan újra létrehozza.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearFailed" translate="yes" xml:space="preserve">
+          <source>Unable to clear the folder size cache: {0}</source>
+          <target state="new">Nem sikerült törölni a mappaméret gyorsítótárát: {0}</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheCleared" translate="yes" xml:space="preserve">
+          <source>Folder size cache cleared. It will be created again automatically.</source>
+          <target state="new">Mappaméret gyorsítótár törölve. A rendszer automatikusan újra létrehozza.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearing" translate="yes" xml:space="preserve">
+          <source>Clearing folder size cache…</source>
+          <target state="new">Mappaméret gyorsítótár törlése…</target>
+        </trans-unit>
         <trans-unit id="Font" translate="yes" xml:space="preserve">
           <source>Font</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Betűkészlet</target>
+        </trans-unit>
+        <trans-unit id="FontNumbersInfo" translate="yes" xml:space="preserve">
+          <source>Displays numbers in bold, fixed-width characters so they stand out in file names.</source>
+          <target state="new">A számokat félkövér, rögzített szélességű karakterekkel jeleníti meg, így azok kiemelkednek a fájlnevekben.</target>
         </trans-unit>
         <trans-unit id="FontStretch" translate="yes" xml:space="preserve">
           <source>Font stretch</source>
@@ -1731,6 +1787,10 @@ This should be enabled if program is set as a default file manager</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Ha be van kapcsolva, a program a tálcán marad a gyorsabb következő indítás érdekében.
 Ezt engedélyezni kell, ha a program alapértelmezett fájlkezelőként van beállítva</target>
         </trans-unit>
+        <trans-unit id="KeepTabNameOnFolderChange" translate="yes" xml:space="preserve">
+          <source>Keep tab name when changing folders</source>
+          <target state="new">Mappaváltáskor tartsa meg a lap nevét</target>
+        </trans-unit>
         <trans-unit id="Language" translate="yes" xml:space="preserve">
           <source>Language</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Nyelv</target>
@@ -1743,6 +1803,10 @@ Some translations may include machine-translated text. Community improvements ar
         <trans-unit id="LastUpdateXDays" translate="yes" xml:space="preserve">
           <source>This version was built {0} day(s) ago</source>
           <target state="new">Ez a verzió {0} napja készült</target>
+        </trans-unit>
+        <trans-unit id="LimitAutomaticThumbnailExclusion" translate="yes" xml:space="preserve">
+          <source>Limit automatic thumbnail exclusion to certain file types</source>
+          <target state="new">Korlátozza az automatikus miniatűr kizárást bizonyos fájltípusokra</target>
         </trans-unit>
         <trans-unit id="LogDetailedMessages" translate="yes" xml:space="preserve">
           <source>Log detailed messages</source>
@@ -1816,7 +1880,7 @@ Some translations may include machine-translated text. Community improvements ar
           <note from="MultilingualBuild" annotates="source" priority="2">Message if context menu is empty</note>
         </trans-unit>
         <trans-unit id="NoUpdatesFound" translate="yes" xml:space="preserve">
-          <source>No updates found</source>
+          <source>You are up to date</source>
           <target state="new">Nem találhatók frissítések</target>
         </trans-unit>
         <trans-unit id="OnStartup" translate="yes" xml:space="preserve">
@@ -2343,13 +2407,13 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
           <target state="new">Az előnézetben megjeleníti a fájlattribútumokat, a szinkronizálási állapotot, a titkosított és az újraelemzési információkat.</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
-          <source>Show Metadata on network files</source>
-          <target state="needs-review-translation" state-qualifier="mt-suggestion">Metaadatok megjelenítése hálózati fájlokon</target>
+        <trans-unit id="ShowMetadataOnNetworkInDetails" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the Details pane</source>
+          <target state="new">Hálózati fájlok metaadatainak megjelenítése a részletek ablaktáblán</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetworkInfo" translate="yes" xml:space="preserve">
-          <source>Off by default as it makes browsing network folders slower</source>
-          <target state="needs-review-translation" state-qualifier="mt-suggestion">Alapértelmezés szerint ki van kapcsolva, mivel lassabbá teszi a hálózati mappák böngészését</target>
+        <trans-unit id="ShowMetadataOnNetworkInFileList" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the file list</source>
+          <target state="new">Hálózati fájlok metaadatainak megjelenítése a fájllistában</target>
         </trans-unit>
         <trans-unit id="ShowOverlayOnShellContextMenu" translate="yes" xml:space="preserve">
           <source>Block window when Shell Context Menu is open</source>
@@ -2627,6 +2691,10 @@ Nincs mappa- vagy thumbnail adatbázis frissítés</target>
           <source>Help improve translations</source>
           <target state="new">Tanuld meg, hogy ne járulj hozzá a fordításhoz</target>
         </trans-unit>
+        <trans-unit id="UpdateCheckFailed" translate="yes" xml:space="preserve">
+          <source>Couldn’t check for updates.</source>
+          <target state="new">Nem sikerült ellenőrizni a frissítéseket.</target>
+        </trans-unit>
         <trans-unit id="UpdateCheckFrequency_Daily" translate="yes" xml:space="preserve">
           <source>Daily</source>
           <target state="new">Napi</target>
@@ -2743,6 +2811,14 @@ Adobe Acrobat page-insert doesn't work with either. Use Combine Files from conte
           <source>This will show slow items from SendTo submenu, but opening menu will take longer or cause freezing if send-to destinations are slow to respond, so it is off by default</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Ez megjeleníti a SendTo almenü lassú elemeit, de a menü megnyitása hosszabb időt vesz igénybe, vagy lefagyást okoz, ha a küldési célok lassan válaszolnak, ezért alapértelmezés szerint ki van kapcsolva</target>
         </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperations" translate="yes" xml:space="preserve">
+          <source>Use alternative Windows copy and move handler (experimental)</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperationsInfo" translate="yes" xml:space="preserve">
+          <source>Applies to copy and move operations handled by Explorer. Try this if moving OneDrive or SharePoint files changes their sharing links.</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="UseSystemTheme" translate="yes" xml:space="preserve">
           <source>Use system theme</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Rendszertéma használata</target>
@@ -2751,10 +2827,18 @@ Adobe Acrobat page-insert doesn't work with either. Use Combine Files from conte
           <source>Monitor for Windows theme changes to switch to a different theme</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">A Windows-téma változásainak figyelése másik témára váltáshoz</target>
         </trans-unit>
+        <trans-unit id="WinEUnavailableInfo" translate="yes" xml:space="preserve">
+          <source>⚠ Recent Windows 11 updates prevent OneCommander from replacing the Win+E shortcut.</source>
+          <target state="new">⚠ A Windows 11 legutóbbi frissítései megakadályozzák, hogy a OneCommander lecserélje a Win+E parancsikont.</target>
+        </trans-unit>
         <trans-unit id="WindowBackgroundType" translate="yes" xml:space="preserve">
           <source>Background type</source>
           <target state="new">Háttér típusa</target>
           <note from="MultilingualBuild">In Theme, options are None, Solid color, image...</note></trans-unit>
+        <trans-unit id="WindowsAccent" translate="yes" xml:space="preserve">
+          <source>Windows accent</source>
+          <target state="new">Windows kiemelőszíne</target>
+        </trans-unit>
         <trans-unit id="WindowsDefault" translate="yes" xml:space="preserve">
           <source>Windows default</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Windows alapértelmezett</target>
@@ -3688,8 +3772,8 @@ Válaszd ki, hogyan nyered ki őket:</target>
           <source>Folders are sorted only if total size has been calculated</source>
           <target state="new">A mappák csak akkor vannak rendezve, ha a teljes méret kiszámításra került</target>
         </trans-unit>
-        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve">
-          <source>Full refresh. Force-checks for new items and recalculates all folder sizes</source>
+        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="new">Teljes frissítés. Kényszer ellenőrzi az új elemeket, és újraszámolja az összes mappaméretet</target>
           <note from="MultilingualBuild">tooltip on refresh in UI. \ n makes new line</note></trans-unit>
         <trans-unit id="GlobalSettings" translate="yes" xml:space="preserve">
@@ -3946,8 +4030,8 @@ Válaszd ki, hogyan nyered ki őket:</target>
           <source>Open Location in new tab</source>
           <target state="new">Helyszín megnyitása új lapon</target>
         </trans-unit>
-        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve">
-          <source>Refresh everything</source>
+        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh drives and folders</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Frissítsen mindent</target>
         </trans-unit>
         <trans-unit id="Menu_RemoveHistory" translate="yes" xml:space="preserve">
@@ -4791,10 +4875,6 @@ Choose how to proceed:</source>
           <source>Couldn't load text preview</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Nem sikerült betölteni a szöveg előnézetét</target>
         </trans-unit>
-        <trans-unit id="Preview_Loading" translate="yes" xml:space="preserve">
-          <source>Loading...</source>
-          <target state="needs-review-translation" state-qualifier="mt-suggestion">Berakás...</target>
-        </trans-unit>
         <trans-unit id="Preview_NextPage_TT" translate="yes" xml:space="preserve">
           <source>Next page</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Következő oldal</target>
@@ -4842,8 +4922,8 @@ Choose how to proceed:</source>
           <source>Recycle Bin</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Lomtár</target>
         </trans-unit>
-        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve">
-          <source>Refresh content (this type of folder cannot be auto-refreshed)</source>
+        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Tartalom frissítése (az ilyen típusú mappák nem frissíthetők automatikusan)</target>
           <note from="MultilingualBuild" annotates="source" priority="2">Tooltip for refresh button for recycle bin and changes pane</note>
         </trans-unit>
@@ -5815,6 +5895,24 @@ Some programs won't be able to open this file</target>
           <target state="new">Indul</target>
           <note from="MultilingualBuild">Wizard step start the program</note>
         </trans-unit>
+        <trans-unit id="Loading" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Loading...</source>
+  <target state="translated">Berakás...</target>
+</trans-unit>
+        <trans-unit id="DetailsExtension" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Extension</source>
+  <target state="translated">Kiterjesztés</target>
+</trans-unit>
+        <trans-unit id="DetailsTime" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Time</source>
+  <target state="translated">Idő</target>
+          <note from="MultilingualBuild">Clock time shown for a file timestamp.</note>
+  <note from="resx">Clock time shown for a file timestamp.</note>
+</trans-unit>
+        <trans-unit id="DetailsOwner" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Owner</source>
+  <target state="translated">Tulajdonos</target>
+</trans-unit>
       </group>
     </body>
   </file>

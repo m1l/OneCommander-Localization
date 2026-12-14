@@ -205,18 +205,126 @@
           <source>Conflict</source>
           <target state="new">Sukob</target>
         </trans-unit>
-        <trans-unit id="TXT_Destination" translate="yes" xml:space="preserve">
-          <source>To</source>
-          <target state="new">Da</target>
-        </trans-unit>
-        <trans-unit id="TXT_Source" translate="yes" xml:space="preserve">
-          <source>From</source>
-          <target state="new">Iz</target>
-        </trans-unit>
         <trans-unit id="TaskMessage" translate="yes" xml:space="preserve">
           <source>Message</source>
           <target state="new">Poruka</target>
         </trans-unit>
+        <trans-unit id="Destination" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>To</source>
+  <target state="translated">Da</target>
+</trans-unit>
+        <trans-unit id="Source" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>From</source>
+  <target state="translated">Iz</target>
+</trans-unit>
+        <trans-unit id="Tasks" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Tasks</source>
+  <target state="translated">Задаци</target>
+</trans-unit>
+        <trans-unit id="OperationCreateDir" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Create folder</source>
+  <target state="translated">Креирајте фасциклу</target>
+</trans-unit>
+        <trans-unit id="OperationRename" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Rename</source>
+  <target state="translated">Preimenujete</target>
+</trans-unit>
+        <trans-unit id="CloseOnComplete" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Close on complete</source>
+  <target state="translated">Затворите након завршетка</target>
+</trans-unit>
+        <trans-unit id="ClearCompleted" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Clear completed</source>
+  <target state="translated">Брисање је завршено</target>
+</trans-unit>
+        <trans-unit id="KeepFileDates" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Keep file dates</source>
+  <target state="translated">Задржите датуме датотеке</target>
+</trans-unit>
+        <trans-unit id="AutoScrollJobs" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Auto-scroll jobs</source>
+  <target state="translated">Аутоматско померање</target>
+</trans-unit>
+        <trans-unit id="ResetToDefault" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Reset to default</source>
+  <target state="translated">Ресетујте на подразумеване вредности</target>
+</trans-unit>
+        <trans-unit id="ConcurrentJobs" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Concurrent jobs</source>
+  <target state="translated">Истовремени послови</target>
+</trans-unit>
+        <trans-unit id="EstimatedTimeRemainingHours" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>~{0} hours</source>
+  <target state="translated">~ {0} sati</target>
+          <note from="MultilingualBuild">Estimated time remaining when six or more hours remain</note>
+  <note from="resx">Estimated time remaining when six or more hours remain</note>
+</trans-unit>
+        <trans-unit id="EstimatedTimeRemainingHoursMinutes" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>~{0} h {1} min</source>
+  <target state="translated">~{0} h {1} min</target>
+          <note from="MultilingualBuild">Estimated time remaining when at least one hour but less than six hours remain</note>
+  <note from="resx">Estimated time remaining when at least one hour but less than six hours remain</note>
+</trans-unit>
+        <trans-unit id="EstimatedTimeRemainingMinutesSeconds" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>~{0} min {1} s</source>
+  <target state="translated">~{0} min {1} s</target>
+          <note from="MultilingualBuild">Estimated time remaining when at least one minute but less than one hour remains</note>
+  <note from="resx">Estimated time remaining when at least one minute but less than one hour remains</note>
+</trans-unit>
+        <trans-unit id="EstimatedTimeRemainingSeconds" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>~{0} s</source>
+  <target state="translated">~{0} s</target>
+          <note from="MultilingualBuild">Estimated time remaining when less than one minute remains</note>
+  <note from="resx">Estimated time remaining when less than one minute remains</note>
+</trans-unit>
+        <trans-unit id="AutoScrollTasks" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Automatically scroll job tasks</source>
+  <target state="translated">Zadaci automatskog pomeranja posla</target>
+</trans-unit>
+        <trans-unit id="AutoScrollPaused" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Cursor inside. Auto-scroll paused</source>
+  <target state="translated">Kursor unutra. Automatsko skrolovanje pauzirano</target>
+</trans-unit>
+        <trans-unit id="JobName" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Job</source>
+  <target state="translated">Posao</target>
+</trans-unit>
+        <trans-unit id="NoRecentFileOperationJobs" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>No recent file operations</source>
+  <target state="translated">Нема скорашњих задатака операција са датотекама</target>
+</trans-unit>
+        <trans-unit id="PercentDone" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Overall progress</source>
+  <target state="translated">Napredak</target>
+</trans-unit>
+        <trans-unit id="FilesProgress" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Files completed</source>
+  <target state="translated">Napredak fajlova</target>
+</trans-unit>
+        <trans-unit id="TimeRemaining" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Time remaining</source>
+  <target state="translated">Preostalo vreme</target>
+</trans-unit>
+        <trans-unit id="Status" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Status</source>
+  <target state="translated">Статус</target>
+</trans-unit>
+        <trans-unit id="DataProgress" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Data transferred</source>
+  <target state="translated">Napredak podataka</target>
+</trans-unit>
+        <trans-unit id="TransferRate" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Transfer speed</source>
+  <target state="translated">Brzina prenosa</target>
+</trans-unit>
+        <trans-unit id="TotalTime" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Total time</source>
+  <target state="translated">Ukupno vreme</target>
+</trans-unit>
+        <trans-unit id="JobDetails" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Job details</source>
+  <target state="translated">Detalji zadatka</target>
+</trans-unit>
       </group>
     </body>
   </file>
@@ -527,6 +635,10 @@
           <source>Transfer rate</source>
           <target state="new">Brzina prenosa</target>
         </trans-unit>
+        <trans-unit id="JobDetails" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Job details</source>
+  <target state="translated">Detalji zadatka</target>
+</trans-unit>
       </group>
     </body>
   </file>

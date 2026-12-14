@@ -39,6 +39,10 @@
           <source>Acrylic effect may reduce readability depending on what is behind the window. Add a solid background color and increase opacity for better contrast.</source>
           <target state="new">Ефект акрилу може погіршити читабельність залежно від того, що знаходиться за вікном. Додайте суцільний фоновий колір і збільште непрозорість для кращого контрасту.</target>
         </trans-unit>
+        <trans-unit id="AddShortcutSuffix" translate="yes" xml:space="preserve">
+          <source>Add the localized “Shortcut” suffix to new shortcut names</source>
+          <target state="new">Додайте локалізований суфікс «Ярлик» до назв нових ярликів</target>
+        </trans-unit>
         <trans-unit id="AddToToolbar" translate="yes" xml:space="preserve">
           <source>Add to Toolbar</source>
           <target state="new">Додати на панель інструментів</target>
@@ -112,6 +116,10 @@
           <source>Check for updates</source>
           <target state="new">Перевірте наявність оновлень</target>
         </trans-unit>
+        <trans-unit id="CheckingForUpdates" translate="yes" xml:space="preserve">
+          <source>Checking for updates…</source>
+          <target state="new">Перевірка оновлень…</target>
+        </trans-unit>
         <trans-unit id="ChooseImage" translate="yes" xml:space="preserve">
           <source>Choose image</source>
           <target state="new">Виберіть зображення</target>
@@ -127,6 +135,14 @@
         <trans-unit id="CloseOnLastTabClose" translate="yes" xml:space="preserve">
           <source>Close window when last tab is closed</source>
           <target state="new">Закрити вікно, коли закрито останню вкладку</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignment" translate="yes" xml:space="preserve">
+          <source>Collapsed folder label alignment</source>
+          <target state="new">Вирівнювання мітки згорнутої папки</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignmentInfo" translate="yes" xml:space="preserve">
+          <source>Choose where folder names appear in collapsed navigation columns.</source>
+          <target state="new">Виберіть, де відображатимуться назви папок у згорнутих стовпцях навігації.</target>
         </trans-unit>
         <trans-unit id="ColorFileAge" translate="yes" xml:space="preserve">
           <source>Color</source>
@@ -185,6 +201,10 @@
           <source>Expand Column when cursor enters it (Standard layout)</source>
           <target state="translated" state-qualifier="mt-suggestion">Розгорнути стовпець, коли курсор входить у нього (стандартний макет)</target>
         </trans-unit>
+        <trans-unit id="ColumnAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size this column to content</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="ColumnMinimumWidth" translate="yes" xml:space="preserve">
           <source>Columns minimum width</source>
           <target state="translated" state-qualifier="mt-suggestion">Мінімальна ширина стовпців</target>
@@ -212,6 +232,14 @@
         <trans-unit id="ColumnWidthOther" translate="yes" xml:space="preserve">
           <source>Maximum non-current column width</source>
           <target state="translated">Максимальна не поточна ширина стовпця</target>
+        </trans-unit>
+        <trans-unit id="ColumnsAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size columns to content</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="ColumnsStartAtSidebarFolder" translate="yes" xml:space="preserve">
+          <source>Collapse parent columns when opening a folder from the sidebar</source>
+          <target state="new">Згортати батьківські стовпці під час відкриття папки з бічної панелі</target>
         </trans-unit>
         <trans-unit id="CommandShell" translate="yes" xml:space="preserve">
           <source>Command shell</source>
@@ -470,9 +498,37 @@ Drag moves if the same drive, otherwise copies. Ctrl+Drag to copy if the same dr
           <source>Folder icons pack</source>
           <target state="translated" state-qualifier="mt-suggestion">Пакет піктограм папок</target>
         </trans-unit>
+        <trans-unit id="FolderSizeCache" translate="yes" xml:space="preserve">
+          <source>Folder size cache</source>
+          <target state="new">Розмір кеша папки</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClear" translate="yes" xml:space="preserve">
+          <source>Clear folder size cache</source>
+          <target state="new">Очистити кеш розміру папки</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearConfirm" translate="yes" xml:space="preserve">
+          <source>Clear the folder size cache? Running folder size scans will be stopped and the cache will be deleted. It will be created again automatically.</source>
+          <target state="new">Очистити кеш розміру папки? Запущене сканування розміру папки буде зупинено, а кеш видалено. Його буде створено знову автоматично.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearFailed" translate="yes" xml:space="preserve">
+          <source>Unable to clear the folder size cache: {0}</source>
+          <target state="new">Не вдалося очистити кеш розміру папки: {0}</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheCleared" translate="yes" xml:space="preserve">
+          <source>Folder size cache cleared. It will be created again automatically.</source>
+          <target state="new">Кеш розміру папки очищено. Його буде створено знову автоматично.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearing" translate="yes" xml:space="preserve">
+          <source>Clearing folder size cache…</source>
+          <target state="new">Очищення кешу розміру папки…</target>
+        </trans-unit>
         <trans-unit id="Font" translate="yes" xml:space="preserve">
           <source>Font</source>
           <target state="translated" state-qualifier="tm-suggestion">Шрифт</target>
+        </trans-unit>
+        <trans-unit id="FontNumbersInfo" translate="yes" xml:space="preserve">
+          <source>Displays numbers in bold, fixed-width characters so they stand out in file names.</source>
+          <target state="new">Відображає числа жирним шрифтом із фіксованою шириною, щоб вони виділялися в іменах файлів.</target>
         </trans-unit>
         <trans-unit id="FontWeight" translate="yes" xml:space="preserve">
           <source>Font weight</source>
@@ -595,6 +651,10 @@ This should be enabled if program is set as a default file manager</source>
           <target state="translated">Якщо Ввімкнено, програма залишається в Системному треї, щоб запускатися швидше.
 Це має бути ввімкнуто, якщо програма встановлена як файловий менеджер за замовчуванням</target>
         </trans-unit>
+        <trans-unit id="KeepTabNameOnFolderChange" translate="yes" xml:space="preserve">
+          <source>Keep tab name when changing folders</source>
+          <target state="new">Зберігати назву вкладки під час зміни папок</target>
+        </trans-unit>
         <trans-unit id="Language" translate="yes" xml:space="preserve">
           <source>Language</source>
           <target state="translated">Мова</target>
@@ -607,6 +667,10 @@ Some translations may include machine-translated text. Community improvements ar
         <trans-unit id="LastUpdateXDays" translate="yes" xml:space="preserve">
           <source>This version was built {0} day(s) ago</source>
           <target state="new">Цю версію створено {0} днів тому</target>
+        </trans-unit>
+        <trans-unit id="LimitAutomaticThumbnailExclusion" translate="yes" xml:space="preserve">
+          <source>Limit automatic thumbnail exclusion to certain file types</source>
+          <target state="new">Обмежити автоматичне виключення мініатюр певними типами файлів</target>
         </trans-unit>
         <trans-unit id="MediaPlaybackEngine" translate="yes" xml:space="preserve">
           <source>Media playback engine</source>
@@ -661,7 +725,7 @@ Some translations may include machine-translated text. Community improvements ar
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Створення нової вкладки має:</target>
         </trans-unit>
         <trans-unit id="NoUpdatesFound" translate="yes" xml:space="preserve">
-          <source>No updates found</source>
+          <source>You are up to date</source>
           <target state="new">Оновлень не знайдено</target>
         </trans-unit>
         <trans-unit id="OnStartup" translate="yes" xml:space="preserve">
@@ -1043,13 +1107,13 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
           <target state="new">Відображає атрибути файлів, стан синхронізації, зашифровану інформацію та інформацію про повторну обробку в попередньому перегляді.</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
-          <source>Show Metadata on network files</source>
-          <target state="translated">Показати метадані в мережевих файлах</target>
+        <trans-unit id="ShowMetadataOnNetworkInDetails" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the Details pane</source>
+          <target state="new">Показувати метадані мережевих файлів в області відомостей</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetworkInfo" translate="yes" xml:space="preserve">
-          <source>Off by default as it makes browsing network folders slower</source>
-          <target state="translated">Вимкнено за замовчуванням, оскільки це робить перегляд мережевих папок повільнішим</target>
+        <trans-unit id="ShowMetadataOnNetworkInFileList" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the file list</source>
+          <target state="new">Показувати метадані мережевих файлів у списку файлів</target>
         </trans-unit>
         <trans-unit id="ShowScriptsButton" translate="yes" xml:space="preserve">
           <source></source>
@@ -1237,6 +1301,10 @@ No folder/thumbnail database updates</source>
           <source>Help improve translations</source>
           <target state="new">Навчіться не сприяти перекладу</target>
         </trans-unit>
+        <trans-unit id="UpdateCheckFailed" translate="yes" xml:space="preserve">
+          <source>Couldn’t check for updates.</source>
+          <target state="new">Не вдалося перевірити наявність оновлень.</target>
+        </trans-unit>
         <trans-unit id="UpdateCheckFrequency_Daily" translate="yes" xml:space="preserve">
           <source>Daily</source>
           <target state="new">Щодня</target>
@@ -1330,6 +1398,18 @@ Adobe Acrobat page-insert doesn't work with either. Use Combine Files from conte
           <source>Use Windows-style legacy labels (Show Mebibytes as MB)</source>
           <target state="new">Використовуйте застарілі мітки у стилі Windows (Показувати мебібайти як МБ)</target>
           <note from="MultilingualBuild">Mebibytes is not a typo</note></trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperations" translate="yes" xml:space="preserve">
+          <source>Use alternative Windows copy and move handler (experimental)</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperationsInfo" translate="yes" xml:space="preserve">
+          <source>Applies to copy and move operations handled by Explorer. Try this if moving OneDrive or SharePoint files changes their sharing links.</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="WinEUnavailableInfo" translate="yes" xml:space="preserve">
+          <source>⚠ Recent Windows 11 updates prevent OneCommander from replacing the Win+E shortcut.</source>
+          <target state="new">⚠ Останні оновлення Windows 11 не дозволяють OneCommander замінити комбінацію клавіш Win+E.</target>
+        </trans-unit>
         <trans-unit id="WindowBackgroundType" translate="yes" xml:space="preserve">
           <source>Background type</source>
           <target state="new">Тип фону</target>
@@ -1475,6 +1555,10 @@ Adobe Acrobat page-insert doesn't work with either. Use Combine Files from conte
         <trans-unit id="UsePDFThumbs" translate="yes" xml:space="preserve">
           <source>Custom .pdf and .ai thumbnail extraction</source>
           <target state="translated" state-qualifier="mt-suggestion">Настроюване видобування .pdf та .ai мініатюр</target>
+        </trans-unit>
+        <trans-unit id="WindowsAccent" translate="yes" xml:space="preserve">
+          <source>Windows accent</source>
+          <target state="new">Акцентний колір Windows</target>
         </trans-unit>
         <trans-unit id="WindowsDefault" translate="yes" xml:space="preserve">
           <source>Windows default</source>
@@ -2720,8 +2804,8 @@ Choose how to extract them:</source>
           <source>Folders are sorted only if total size has been calculated</source>
           <target state="new">Папки сортуються, лише якщо було обчислено загальний розмір</target>
         </trans-unit>
-        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve">
-          <source>Full refresh. Force-checks for new items and recalculates all folder sizes</source>
+        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="new">Повне оновлення. Примусово перевіряє наявність нових елементів і перераховує розміри всіх папок</target>
           <note from="MultilingualBuild">tooltip on refresh in UI. \ n makes new line</note></trans-unit>
         <trans-unit id="GlobalSettings" translate="yes" xml:space="preserve">
@@ -2910,9 +2994,9 @@ Choose how to extract them:</source>
           <source>Open Location in new tab</source>
           <target state="new">Відкрити місцезнаходження в новій вкладці</target>
         </trans-unit>
-        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve">
-          <source>Refresh everything</source>
-          <target state="translated" state-qualifier="mt-suggestion">Оновити все</target>
+        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh drives and folders</source>
+          <target state="needs-review-translation" state-qualifier="mt-suggestion">Оновити все</target>
         </trans-unit>
         <trans-unit id="Menu_RemovePath" translate="yes" xml:space="preserve">
           <source>Remove from group</source>
@@ -3611,10 +3695,6 @@ Choose how to proceed:</source>
           <source>Couldn't load text preview</source>
           <target state="translated" state-qualifier="mt-suggestion">Не вдалося завантажити попередній перегляд тексту</target>
         </trans-unit>
-        <trans-unit id="Preview_Loading" translate="yes" xml:space="preserve">
-          <source>Loading...</source>
-          <target state="translated">Завантаження...</target>
-        </trans-unit>
         <trans-unit id="Preview_NextPage_TT" translate="yes" xml:space="preserve">
           <source>Next page</source>
           <target state="translated" state-qualifier="tm-suggestion">Наступна сторінка</target>
@@ -4108,8 +4188,8 @@ Folders are sorted only if total size has been calculated</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Зміни в {0} диску</target>
           <note from="MultilingualBuild" annotates="source" priority="2">Shows as pane title when listing changes in files for certain drive/disk</note>
         </trans-unit>
-        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve">
-          <source>Refresh content (this type of folder cannot be auto-refreshed)</source>
+        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Оновити вміст (цей тип папки не можна автоматично оновити)</target>
           <note from="MultilingualBuild" annotates="source" priority="2">Tooltip for refresh button for recycle bin and changes pane</note>
         </trans-unit>
@@ -4982,6 +5062,24 @@ Some programs won't be able to open this file</source>
           <target state="new">Початок</target>
           <note from="MultilingualBuild">Wizard step start the program</note>
         </trans-unit>
+        <trans-unit id="Loading" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Loading...</source>
+  <target state="translated">Завантаження...</target>
+</trans-unit>
+        <trans-unit id="DetailsExtension" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Extension</source>
+  <target state="translated">Розширення</target>
+</trans-unit>
+        <trans-unit id="DetailsTime" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Time</source>
+  <target state="translated">Час</target>
+          <note from="MultilingualBuild">Clock time shown for a file timestamp.</note>
+  <note from="resx">Clock time shown for a file timestamp.</note>
+</trans-unit>
+        <trans-unit id="DetailsOwner" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Owner</source>
+  <target state="translated">Власник</target>
+</trans-unit>
       </group>
     </body>
   </file>

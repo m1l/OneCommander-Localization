@@ -36,6 +36,10 @@
           <source>Acrylic effect may reduce readability depending on what is behind the window. Add a solid background color and increase opacity for better contrast.</source>
           <target state="new"></target>
         </trans-unit>
+        <trans-unit id="AddShortcutSuffix" translate="yes" xml:space="preserve">
+          <source>Add the localized “Shortcut” suffix to new shortcut names</source>
+          <target state="new">Add the localized “Shortcut” suffix to new shortcut names</target>
+        </trans-unit>
         <trans-unit id="AddToEnvironmentPath" translate="yes" xml:space="preserve">
           <source>Add to user PATH variable</source>
           <target state="new"></target>
@@ -152,6 +156,10 @@
           <source>Check for updates</source>
           <target state="new"></target>
         </trans-unit>
+        <trans-unit id="CheckingForUpdates" translate="yes" xml:space="preserve">
+          <source>Checking for updates…</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="ChooseImage" translate="yes" xml:space="preserve">
           <source>Choose image</source>
           <target state="new"></target>
@@ -183,6 +191,14 @@
         <trans-unit id="CloseOnLastTabClose" translate="yes" xml:space="preserve">
           <source>Close window when last tab is closed</source>
           <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignment" translate="yes" xml:space="preserve">
+          <source>Collapsed folder label alignment</source>
+          <target state="new">Collapsed folder label alignment</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignmentInfo" translate="yes" xml:space="preserve">
+          <source>Choose where folder names appear in collapsed navigation columns.</source>
+          <target state="new">Choose where folder names appear in collapsed navigation columns.</target>
         </trans-unit>
         <trans-unit id="ColorFileAge" translate="yes" xml:space="preserve">
           <source>Color</source>
@@ -256,6 +272,10 @@
           <source>Expand Column when cursor enters it (Standard layout)</source>
           <target state="new"></target>
         </trans-unit>
+        <trans-unit id="ColumnAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size this column to content</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="ColumnMinimumWidth" translate="yes" xml:space="preserve">
           <source>Columns minimum width</source>
           <target state="new"></target>
@@ -300,6 +320,14 @@
           <source>If there isn't enough space, left-most columns will contract up to this width:</source>
           <target state="new"></target>
           <note from="MultilingualBuild">In Columns - Advanced</note></trans-unit>
+        <trans-unit id="ColumnsAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size columns to content</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="ColumnsStartAtSidebarFolder" translate="yes" xml:space="preserve">
+          <source>Collapse parent columns when opening a folder from the sidebar</source>
+          <target state="new">Collapse parent columns when opening a folder from the sidebar</target>
+        </trans-unit>
         <trans-unit id="CommandShell" translate="yes" xml:space="preserve">
           <source>Command shell</source>
           <target state="new"></target>
@@ -741,6 +769,30 @@ Drag moves if the same drive, otherwise copies. Ctrl+Drag to copy if the same dr
           <source>Folder icons pack</source>
           <target state="new"></target>
         </trans-unit>
+        <trans-unit id="FolderSizeCache" translate="yes" xml:space="preserve">
+          <source>Folder size cache</source>
+          <target state="new">Folder size cache</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClear" translate="yes" xml:space="preserve">
+          <source>Clear folder size cache</source>
+          <target state="new">Clear folder size cache</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearConfirm" translate="yes" xml:space="preserve">
+          <source>Clear the folder size cache? Running folder size scans will be stopped and the cache will be deleted. It will be created again automatically.</source>
+          <target state="new">Clear the folder size cache? Running folder size scans will be stopped and the cache will be deleted. It will be created again automatically.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearFailed" translate="yes" xml:space="preserve">
+          <source>Unable to clear the folder size cache: {0}</source>
+          <target state="new">Unable to clear the folder size cache: {0}</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheCleared" translate="yes" xml:space="preserve">
+          <source>Folder size cache cleared. It will be created again automatically.</source>
+          <target state="new">Folder size cache cleared. It will be created again automatically.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearing" translate="yes" xml:space="preserve">
+          <source>Clearing folder size cache…</source>
+          <target state="new">Clearing folder size cache…</target>
+        </trans-unit>
         <trans-unit id="FolderThumbStyleChangeNotice" translate="yes" xml:space="preserve">
           <source>Changing thumbnail style requires clearing all stored thumbnails (use button above)</source>
           <target state="new"></target>
@@ -752,6 +804,10 @@ Drag moves if the same drive, otherwise copies. Ctrl+Drag to copy if the same dr
         <trans-unit id="Font" translate="yes" xml:space="preserve">
           <source>Font</source>
           <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="FontNumbersInfo" translate="yes" xml:space="preserve">
+          <source>Displays numbers in bold, fixed-width characters so they stand out in file names.</source>
+          <target state="new">Displays numbers in bold, fixed-width characters so they stand out in file names.</target>
         </trans-unit>
         <trans-unit id="FontSize" translate="yes" xml:space="preserve">
           <source>Font size</source>
@@ -995,6 +1051,10 @@ Program restart required</source>
 This should be enabled if program is set as a default file manager</source>
           <target state="new"></target>
         </trans-unit>
+        <trans-unit id="KeepTabNameOnFolderChange" translate="yes" xml:space="preserve">
+          <source>Keep tab name when changing folders</source>
+          <target state="new">Keep tab name when changing folders</target>
+        </trans-unit>
         <trans-unit id="Language" translate="yes" xml:space="preserve">
           <source>Language</source>
           <target state="new"></target>
@@ -1007,6 +1067,10 @@ Some translations may include machine-translated text. Community improvements ar
         <trans-unit id="LastUpdateXDays" translate="yes" xml:space="preserve">
           <source>This version was built {0} day(s) ago</source>
           <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="LimitAutomaticThumbnailExclusion" translate="yes" xml:space="preserve">
+          <source>Limit automatic thumbnail exclusion to certain file types</source>
+          <target state="new">Limit automatic thumbnail exclusion to certain file types</target>
         </trans-unit>
         <trans-unit id="LimitFileNameLength" translate="yes" xml:space="preserve">
           <source>Limit file name length for maximum compatibility with other software (Windows' 260 character full path limit)</source>
@@ -1142,7 +1206,7 @@ Some translations may include machine-translated text. Community improvements ar
           <target state="new"></target>
           <note from="MultilingualBuild">Message if context menu is empty</note></trans-unit>
         <trans-unit id="NoUpdatesFound" translate="yes" xml:space="preserve">
-          <source>No updates found</source>
+          <source>You are up to date</source>
           <target state="new"></target>
         </trans-unit>
         <trans-unit id="NotificationLevel" translate="yes" xml:space="preserve">
@@ -1703,12 +1767,12 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
           <target state="new"></target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
-          <source>Show Metadata on network files</source>
+        <trans-unit id="ShowMetadataOnNetworkInDetails" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the Details pane</source>
           <target state="new"></target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetworkInfo" translate="yes" xml:space="preserve">
-          <source>Off by default as it makes browsing network folders slower</source>
+        <trans-unit id="ShowMetadataOnNetworkInFileList" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the file list</source>
           <target state="new"></target>
         </trans-unit>
         <trans-unit id="ShowNetworksInSidebar" translate="yes" xml:space="preserve">
@@ -2010,6 +2074,10 @@ No folder/thumbnail database updates</target>
           <source>Files starting with dot</source>
           <target state="new"></target>
         </trans-unit>
+        <trans-unit id="UpdateCheckFailed" translate="yes" xml:space="preserve">
+          <source>Couldn’t check for updates.</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="UpdateCheckFrequency_Daily" translate="yes" xml:space="preserve">
           <source>Daily</source>
           <target state="new"></target>
@@ -2141,6 +2209,14 @@ Adobe Acrobat page-insert doesn't work with either. Use Combine Files from conte
           <source>This will show slow items from SendTo submenu, but opening menu will take longer or cause freezing if send-to destinations are slow to respond, so it is off by default</source>
           <target state="new"></target>
         </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperations" translate="yes" xml:space="preserve">
+          <source>Use alternative Windows copy and move handler (experimental)</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperationsInfo" translate="yes" xml:space="preserve">
+          <source>Applies to copy and move operations handled by Explorer. Try this if moving OneDrive or SharePoint files changes their sharing links.</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="UseSingleNewItemButton" translate="yes" xml:space="preserve">
           <source>Show a single New Item button instead of 3 buttons for New File/Folder/Note</source>
           <target state="new"></target>
@@ -2181,6 +2257,10 @@ Adobe Acrobat page-insert doesn't work with either. Use Combine Files from conte
           <source>Register Win+E hotkey</source>
           <target state="new"></target>
         </trans-unit>
+        <trans-unit id="WinEUnavailableInfo" translate="yes" xml:space="preserve">
+          <source>⚠ Recent Windows 11 updates prevent OneCommander from replacing the Win+E shortcut.</source>
+          <target state="new">⚠ Recent Windows 11 updates prevent OneCommander from replacing the Win+E shortcut.</target>
+        </trans-unit>
         <trans-unit id="WinEUnregister" translate="yes" xml:space="preserve">
           <source>Unregister hotkey</source>
           <target state="new"></target>
@@ -2208,6 +2288,10 @@ Adobe Acrobat page-insert doesn't work with either. Use Combine Files from conte
         <trans-unit id="WindowSettings" translate="yes" xml:space="preserve">
           <source>OneCommander Settings</source>
           <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="WindowsAccent" translate="yes" xml:space="preserve">
+          <source>Windows accent</source>
+          <target state="new">Windows accent</target>
         </trans-unit>
         <trans-unit id="WindowsDefault" translate="yes" xml:space="preserve">
           <source>Windows default</source>
@@ -2612,6 +2696,10 @@ Choose how to extract them:</source>
           <source>Created</source>
           <target state="new">Created</target>
         </trans-unit>
+        <trans-unit id="DetailsExtension" translate="yes" xml:space="preserve">
+          <source>Extension</source>
+          <target state="new">Extension</target>
+        </trans-unit>
         <trans-unit id="DetailsFileSystem" translate="yes" xml:space="preserve">
           <source>File system</source>
           <target state="new">File system</target>
@@ -2632,6 +2720,10 @@ Choose how to extract them:</source>
           <source>Name</source>
           <target state="new">Name</target>
         </trans-unit>
+        <trans-unit id="DetailsOwner" translate="yes" xml:space="preserve">
+          <source>Owner</source>
+          <target state="new">Owner</target>
+        </trans-unit>
         <trans-unit id="DetailsPath" translate="yes" xml:space="preserve">
           <source>Path</source>
           <target state="new">Path</target>
@@ -2648,6 +2740,11 @@ Choose how to extract them:</source>
           <source>Size in MiB</source>
           <target state="new">Size in MiB</target>
         </trans-unit>
+        <trans-unit id="DetailsTime" translate="yes" xml:space="preserve">
+          <source>Time</source>
+          <target state="new">Time</target>
+          <note from="resx">Clock time shown for a file timestamp.</note>
+          <note from="MultilingualBuild">Clock time shown for a file timestamp.</note></trans-unit>
         <trans-unit id="DetailsType" translate="yes" xml:space="preserve">
           <source>Type</source>
           <target state="new">Type</target>
@@ -2829,7 +2926,7 @@ Choose how to extract them:</source>
           <target state="new"></target>
         </trans-unit>
         <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve">
-          <source>Full refresh. Force-checks for new items and recalculates all folder sizes</source>
+          <source>Refresh current folder</source>
           <target state="new"></target>
           <note from="MultilingualBuild">tooltip on refresh in UI. \ n makes new line</note></trans-unit>
         <trans-unit id="GlobalSettings" translate="yes" xml:space="preserve">
@@ -2843,6 +2940,7 @@ Choose how to extract them:</source>
         <trans-unit id="InitializingVideoEngine" translate="yes" xml:space="preserve">
           <source>Initializing video engine (FFmpeg)...</source>
           <target state="new"></target>
+          <note from="resx">First time preview loads a video</note>
           <note from="MultilingualBuild">First time preview loads a video</note>
         </trans-unit>
         <trans-unit id="InstantSearch" translate="yes" xml:space="preserve">
@@ -2900,6 +2998,10 @@ Choose how to extract them:</source>
         <trans-unit id="LayoutSwitch_TT" translate="yes" xml:space="preserve">
           <source>Switch between window layouts</source>
           <target state="new">Switch between Standard and Columns layouts</target>
+        </trans-unit>
+        <trans-unit id="Loading" translate="yes" xml:space="preserve">
+          <source>Loading...</source>
+          <target state="new">Loading...</target>
         </trans-unit>
         <trans-unit id="LocateItem_TT" translate="yes" xml:space="preserve">
           <source>Locate item</source>
@@ -3416,11 +3518,13 @@ Choose how to extract them:</source>
         <trans-unit id="Mebibyte" translate="yes" xml:space="preserve">
           <source>Mebibyte</source>
           <target state="new"></target>
+          <note from="resx">Size format; in onboarding dialog only for now</note>
           <note from="MultilingualBuild">Size format; in onboarding dialog only for now</note>
         </trans-unit>
         <trans-unit id="Megabyte" translate="yes" xml:space="preserve">
           <source>Megabyte</source>
           <target state="new"></target>
+          <note from="resx">Size format; in onboarding dialog only for now</note>
           <note from="MultilingualBuild">Size format; in onboarding dialog only for now</note>
         </trans-unit>
         <trans-unit id="Menu_ArchiveCompress" translate="yes" xml:space="preserve">
@@ -3600,7 +3704,7 @@ Choose how to extract them:</source>
           <target state="new">Browse phone</target>
           <note from="MultilingualBuild">In drives menu</note></trans-unit>
         <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve">
-          <source>Refresh everything</source>
+          <source>Refresh drives and folders</source>
           <target state="new">Refresh everything</target>
         </trans-unit>
         <trans-unit id="Menu_RegenerateThumbnail" translate="yes" xml:space="preserve">
@@ -4201,10 +4305,6 @@ Choose how to proceed:</source>
           <source>Couldn't load text preview</source>
           <target state="new">Couldn't load text preview</target>
         </trans-unit>
-        <trans-unit id="Preview_Loading" translate="yes" xml:space="preserve">
-          <source>Loading...</source>
-          <target state="new">Loading...</target>
-        </trans-unit>
         <trans-unit id="Preview_NextPage_TT" translate="yes" xml:space="preserve">
           <source>Next page</source>
           <target state="new">Next page</target>
@@ -4254,7 +4354,7 @@ Choose how to proceed:</source>
           <target state="new">Recycle Bin</target>
         </trans-unit>
         <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve">
-          <source>Refresh content (this type of folder cannot be auto-refreshed)</source>
+          <source>Refresh current folder</source>
           <target state="new">Refresh content (this type of folder cannot be auto-refreshed)</target>
           <note from="MultilingualBuild">Tooltip for refresh button for recycle bin and changes pane</note></trans-unit>
         <trans-unit id="RememberChoice" translate="yes" xml:space="preserve">
@@ -4348,6 +4448,7 @@ Choose how to proceed:</source>
         <trans-unit id="ShutdownTaskmasterMessage" translate="yes" xml:space="preserve">
           <source>File operations running. Closing risks data loss.</source>
           <target state="new">File operations running. Closing risks data loss.</target>
+          <note from="resx">Message on shutdown screen while Taskmaster has queued or active file operations</note>
           <note from="MultilingualBuild">Message on shutdown screen while Taskmaster has queued or active file operations</note></trans-unit>
         <trans-unit id="Signature" translate="yes" xml:space="preserve">
           <source>Signature</source>
@@ -4624,11 +4725,13 @@ Folders can't be sorted</target>
         <trans-unit id="WizardStepNext" translate="yes" xml:space="preserve">
           <source>Next</source>
           <target state="new"></target>
+          <note from="resx">Wizard next step</note>
           <note from="MultilingualBuild">Wizard next step</note>
         </trans-unit>
         <trans-unit id="WizardStepStart" translate="yes" xml:space="preserve">
           <source>Start</source>
           <target state="new"></target>
+          <note from="resx">Wizard step start the program</note>
           <note from="MultilingualBuild">Wizard step start the program</note>
         </trans-unit>
       </group>
@@ -4649,6 +4752,11 @@ Folders can't be sorted</target>
           <source>If you are using Thumbnail, make it the same height</source>
           <target state="new"></target>
         </trans-unit>
+        <trans-unit id="CustomViewAssignmentLicenseNotice" translate="yes" xml:space="preserve">
+          <source>Assigning custom views to folders requires a Pro license.</source>
+          <target state="new"></target>
+          <note from="resx">License notice in the file view designer, shown only to users without a Pro license.</note>
+          <note from="MultilingualBuild">License notice in the file view designer, shown only to users without a Pro license.</note></trans-unit>
         <trans-unit id="EditedView" translate="yes" xml:space="preserve">
           <source>Edited view:</source>
           <target state="new"></target>
@@ -6111,8 +6219,8 @@ Choose how to extract them:</source>
           <source>Folders are sorted only if total size has been calculated</source>
           <target state="new">Οι φάκελοι ταξινομούνται μόνο εάν έχει υπολογιστεί το συνολικό μέγεθος</target>
         </trans-unit>
-        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve">
-          <source>Full refresh. Force-checks for new items and recalculates all folder sizes</source>
+        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="new">Πλήρης ανανέωση. Αναγκαστικός έλεγχος για νέα στοιχεία και υπολογίζει εκ νέου όλα τα μεγέθη φακέλων</target>
           <note from="MultilingualBuild">tooltip on refresh in UI. \ n makes new line</note></trans-unit>
         <trans-unit id="GlobalSettings" translate="yes" xml:space="preserve">
@@ -6882,8 +6990,8 @@ Choose how to extract them:</source>
           <source>Browse phone</source>
           <target state="new">Περιήγηση στο τηλέφωνο</target>
           <note from="MultilingualBuild">In drives menu</note></trans-unit>
-        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve">
-          <source>Refresh everything</source>
+        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh drives and folders</source>
           <target state="new">Ανανεώστε τα πάντα</target>
         </trans-unit>
         <trans-unit id="Menu_RegenerateThumbnail" translate="yes" xml:space="preserve">
@@ -7486,10 +7594,6 @@ Choose how to proceed:</source>
           <source>Couldn't load text preview</source>
           <target state="new">Δεν ήταν δυνατή η φόρτωση της προεπισκόπησης κειμένου</target>
         </trans-unit>
-        <trans-unit id="Preview_Loading" translate="yes" xml:space="preserve">
-          <source>Loading...</source>
-          <target state="new">Φόρτωση...</target>
-        </trans-unit>
         <trans-unit id="Preview_NextPage_TT" translate="yes" xml:space="preserve">
           <source>Next page</source>
           <target state="new">Επόμενη σελίδα</target>
@@ -7538,8 +7642,8 @@ Choose how to proceed:</source>
           <source>Recycle Bin</source>
           <target state="new">Κάδος Ανακύκλωσης</target>
         </trans-unit>
-        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve">
-          <source>Refresh content (this type of folder cannot be auto-refreshed)</source>
+        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="new">Ανανέωση περιεχομένου (αυτός ο τύπος φακέλου δεν μπορεί να ανανεωθεί αυτόματα)</target>
           <note from="MultilingualBuild">Tooltip for refresh button for recycle bin and changes pane</note></trans-unit>
         <trans-unit id="RememberChoice" translate="yes" xml:space="preserve">
@@ -7916,6 +8020,24 @@ Folders are sorted only if total size has been calculated</source>
           <target state="new">Αρχή</target>
           <note from="MultilingualBuild">Wizard step start the program</note>
         </trans-unit>
+        <trans-unit id="Loading" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Loading...</source>
+  <target state="translated">Φόρτωση...</target>
+</trans-unit>
+        <trans-unit id="DetailsExtension" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Extension</source>
+  <target state="translated">Επέκταση</target>
+</trans-unit>
+        <trans-unit id="DetailsTime" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Time</source>
+  <target state="translated">Ώρα</target>
+          <note from="MultilingualBuild">Clock time shown for a file timestamp.</note>
+  <note from="resx">Clock time shown for a file timestamp.</note>
+</trans-unit>
+        <trans-unit id="DetailsOwner" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Owner</source>
+  <target state="translated">Κάτοχος</target>
+</trans-unit>
       </group>
     </body>
   </file>
@@ -8730,6 +8852,10 @@ The license will be valid for up to 10 computers used with the same Microsoft Ac
           <source>Acrylic effect may reduce readability depending on what is behind the window. Add a solid background color and increase opacity for better contrast.</source>
           <target state="new">Το ακρυλικό εφέ μπορεί να μειώσει την αναγνωσιμότητα ανάλογα με το τι υπάρχει πίσω από το παράθυρο. Προσθέστε ένα συμπαγές χρώμα φόντου και αυξήστε την αδιαφάνεια για καλύτερη αντίθεση.</target>
         </trans-unit>
+        <trans-unit id="AddShortcutSuffix" translate="yes" xml:space="preserve">
+          <source>Add the localized “Shortcut” suffix to new shortcut names</source>
+          <target state="new">Προσθέστε το τοπικό επίθημα "Συντόμευση" στα νέα ονόματα συντομεύσεων</target>
+        </trans-unit>
         <trans-unit id="AddToEnvironmentPath" translate="yes" xml:space="preserve">
           <source>Add to user PATH variable</source>
           <target state="new">Προσθήκη στη μεταβλητή PATH χρήστη</target>
@@ -8846,6 +8972,10 @@ The license will be valid for up to 10 computers used with the same Microsoft Ac
           <source>Check for updates</source>
           <target state="new">Έλεγχος για ενημερώσεις</target>
         </trans-unit>
+        <trans-unit id="CheckingForUpdates" translate="yes" xml:space="preserve">
+          <source>Checking for updates…</source>
+          <target state="new">Γίνεται έλεγχος για ενημερώσεις…</target>
+        </trans-unit>
         <trans-unit id="ChooseImage" translate="yes" xml:space="preserve">
           <source>Choose image</source>
           <target state="new">Επιλέξτε εικόνα</target>
@@ -8877,6 +9007,14 @@ The license will be valid for up to 10 computers used with the same Microsoft Ac
         <trans-unit id="CloseOnLastTabClose" translate="yes" xml:space="preserve">
           <source>Close window when last tab is closed</source>
           <target state="new">Κλείσιμο παραθύρου όταν κλείσει η τελευταία καρτέλα</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignment" translate="yes" xml:space="preserve">
+          <source>Collapsed folder label alignment</source>
+          <target state="new">Συμπτυγμένη στοίχιση ετικέτας φακέλου</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignmentInfo" translate="yes" xml:space="preserve">
+          <source>Choose where folder names appear in collapsed navigation columns.</source>
+          <target state="new">Επιλέξτε πού θα εμφανίζονται τα ονόματα των φακέλων στις συμπτυγμένες στήλες πλοήγησης.</target>
         </trans-unit>
         <trans-unit id="ColorFileAge" translate="yes" xml:space="preserve">
           <source>Color</source>
@@ -8950,6 +9088,10 @@ The license will be valid for up to 10 computers used with the same Microsoft Ac
           <source>Expand Column when cursor enters it (Standard layout)</source>
           <target state="new">Ανάπτυξη στήλης κατά την είσοδο δρομέα σε αυτήν (Τυπική διάταξη)</target>
         </trans-unit>
+        <trans-unit id="ColumnAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size this column to content</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="ColumnMinimumWidth" translate="yes" xml:space="preserve">
           <source>Columns minimum width</source>
           <target state="new">Ελάχιστο πλάτος στηλών</target>
@@ -8994,6 +9136,14 @@ The license will be valid for up to 10 computers used with the same Microsoft Ac
           <source>If there isn't enough space, left-most columns will contract up to this width:</source>
           <target state="new">Εάν δεν υπάρχει αρκετός χώρος, οι πιο αριστερές στήλες θα συστέλλονται μέχρι αυτό το πλάτος:</target>
           <note from="MultilingualBuild">In Columns - Advanced</note></trans-unit>
+        <trans-unit id="ColumnsAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size columns to content</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="ColumnsStartAtSidebarFolder" translate="yes" xml:space="preserve">
+          <source>Collapse parent columns when opening a folder from the sidebar</source>
+          <target state="new">Σύμπτυξη των γονικών στηλών κατά το άνοιγμα ενός φακέλου από την πλαϊνή στήλη</target>
+        </trans-unit>
         <trans-unit id="CommandShell" translate="yes" xml:space="preserve">
           <source>Command shell</source>
           <target state="new">Κέλυφος εντολών</target>
@@ -9436,6 +9586,30 @@ Drag moves if the same drive, otherwise copies. Ctrl+Drag to copy if the same dr
           <source>Folder icons pack</source>
           <target state="new">Πακέτο εικονιδίων φακέλων</target>
         </trans-unit>
+        <trans-unit id="FolderSizeCache" translate="yes" xml:space="preserve">
+          <source>Folder size cache</source>
+          <target state="new">Προσωρινή μνήμη μεγέθους φακέλου</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClear" translate="yes" xml:space="preserve">
+          <source>Clear folder size cache</source>
+          <target state="new">Εκκαθάριση προσωρινής μνήμης μεγέθους φακέλου</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearConfirm" translate="yes" xml:space="preserve">
+          <source>Clear the folder size cache? Running folder size scans will be stopped and the cache will be deleted. It will be created again automatically.</source>
+          <target state="new">Διαγραφή της προσωρινής μνήμης μεγέθους φακέλου; Η εκτέλεση σαρώσεων μεγέθους φακέλου θα διακοπεί και η προσωρινή μνήμη θα διαγραφεί. Θα δημιουργηθεί ξανά αυτόματα.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearFailed" translate="yes" xml:space="preserve">
+          <source>Unable to clear the folder size cache: {0}</source>
+          <target state="new">Δεν είναι δυνατή η εκκαθάριση της προσωρινής μνήμης μεγέθους φακέλου: {0}</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheCleared" translate="yes" xml:space="preserve">
+          <source>Folder size cache cleared. It will be created again automatically.</source>
+          <target state="new">Η προσωρινή μνήμη μεγέθους φακέλου διαγράφηκε. Θα δημιουργηθεί ξανά αυτόματα.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearing" translate="yes" xml:space="preserve">
+          <source>Clearing folder size cache…</source>
+          <target state="new">Εκκαθάριση προσωρινής μνήμης μεγέθους φακέλου…</target>
+        </trans-unit>
         <trans-unit id="FolderThumbStyleChangeNotice" translate="yes" xml:space="preserve">
           <source>Changing thumbnail style requires clearing all stored thumbnails (use button above)</source>
           <target state="new">Η αλλαγή του στυλ μικρογραφιών απαιτεί διαγραφή όλων των αποθηκευμένων μικρογραφιών (χρησιμοποιήστε το κουμπί παραπάνω)</target>
@@ -9447,6 +9621,10 @@ Drag moves if the same drive, otherwise copies. Ctrl+Drag to copy if the same dr
         <trans-unit id="Font" translate="yes" xml:space="preserve">
           <source>Font</source>
           <target state="new">Γραμματοσειρά</target>
+        </trans-unit>
+        <trans-unit id="FontNumbersInfo" translate="yes" xml:space="preserve">
+          <source>Displays numbers in bold, fixed-width characters so they stand out in file names.</source>
+          <target state="new">Εμφανίζει τους αριθμούς με έντονους χαρακτήρες σταθερού πλάτους, ώστε να ξεχωρίζουν στα ονόματα αρχείων.</target>
         </trans-unit>
         <trans-unit id="FontSize" translate="yes" xml:space="preserve">
           <source>Font size</source>
@@ -9692,6 +9870,10 @@ This should be enabled if program is set as a default file manager</source>
           <target state="new">Εάν είναι ενεργοποιημένο, το πρόγραμμα θα παραμείνει στο δίσκο συστήματος για ταχύτερη επόμενη εκκίνηση.
 Αυτό θα πρέπει να ενεργοποιηθεί εάν το πρόγραμμα έχει οριστεί ως προεπιλεγμένος διαχειριστής αρχείων</target>
         </trans-unit>
+        <trans-unit id="KeepTabNameOnFolderChange" translate="yes" xml:space="preserve">
+          <source>Keep tab name when changing folders</source>
+          <target state="new">Διατηρήστε το όνομα της καρτέλας όταν αλλάζετε φακέλους</target>
+        </trans-unit>
         <trans-unit id="Language" translate="yes" xml:space="preserve">
           <source>Language</source>
           <target state="new">Γλώσσα</target>
@@ -9705,6 +9887,10 @@ Some translations may include machine-translated text. Community improvements ar
         <trans-unit id="LastUpdateXDays" translate="yes" xml:space="preserve">
           <source>This version was built {0} day(s) ago</source>
           <target state="new">Αυτή η έκδοση δημιουργήθηκε πριν από {0} ημέρα(ες)</target>
+        </trans-unit>
+        <trans-unit id="LimitAutomaticThumbnailExclusion" translate="yes" xml:space="preserve">
+          <source>Limit automatic thumbnail exclusion to certain file types</source>
+          <target state="new">Περιορίστε την αυτόματη εξαίρεση μικρογραφιών σε ορισμένους τύπους αρχείων</target>
         </trans-unit>
         <trans-unit id="LimitFileNameLength" translate="yes" xml:space="preserve">
           <source>Limit file name length for maximum compatibility with other software (Windows' 260 character full path limit)</source>
@@ -9839,7 +10025,7 @@ Some translations may include machine-translated text. Community improvements ar
           <target state="new">Το μενού περιβάλλοντος αρχείου πρέπει να ανοίξει τουλάχιστον μία φορά</target>
           <note from="MultilingualBuild">Message if context menu is empty</note></trans-unit>
         <trans-unit id="NoUpdatesFound" translate="yes" xml:space="preserve">
-          <source>No updates found</source>
+          <source>You are up to date</source>
           <target state="new">Δεν βρέθηκαν ενημερώσεις</target>
         </trans-unit>
         <trans-unit id="NotificationLevel" translate="yes" xml:space="preserve">
@@ -10399,13 +10585,13 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
           <target state="new">Εμφανίζει χαρακτηριστικά αρχείου, κατάσταση συγχρονισμού, κρυπτογράφηση και πληροφορίες επανάληψης ανάλυσης στην προεπισκόπηση.</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
-          <source>Show Metadata on network files</source>
-          <target state="new">Εμφάνιση μεταδεδομένων σε αρχεία δικτύου</target>
+        <trans-unit id="ShowMetadataOnNetworkInDetails" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the Details pane</source>
+          <target state="new">Εμφάνιση μεταδεδομένων αρχείων δικτύου στο παράθυρο λεπτομερειών</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetworkInfo" translate="yes" xml:space="preserve">
-          <source>Off by default as it makes browsing network folders slower</source>
-          <target state="new">Απενεργοποιημένο από προεπιλογή, καθώς κάνει την περιήγηση στους φακέλους δικτύου πιο αργή</target>
+        <trans-unit id="ShowMetadataOnNetworkInFileList" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the file list</source>
+          <target state="new">Εμφάνιση μεταδεδομένων αρχείων δικτύου στη λίστα αρχείων</target>
         </trans-unit>
         <trans-unit id="ShowNetworksInSidebar" translate="yes" xml:space="preserve">
           <source>Show Networks group in sidebar</source>
@@ -10706,6 +10892,10 @@ No folder/thumbnail database updates</source>
           <source>Files starting with dot</source>
           <target state="new">Αρχεία που ξεκινούν με τελεία</target>
         </trans-unit>
+        <trans-unit id="UpdateCheckFailed" translate="yes" xml:space="preserve">
+          <source>Couldn’t check for updates.</source>
+          <target state="new">Δεν ήταν δυνατός ο έλεγχος για ενημερώσεις.</target>
+        </trans-unit>
         <trans-unit id="UpdateCheckFrequency_Daily" translate="yes" xml:space="preserve">
           <source>Daily</source>
           <target state="new">Καθημερινά</target>
@@ -10836,6 +11026,14 @@ Adobe Acrobat page-insert doesn't work with either. Use Combine Files from conte
           <source>This will show slow items from SendTo submenu, but opening menu will take longer or cause freezing if send-to destinations are slow to respond, so it is off by default</source>
           <target state="new">Αυτό θα εμφανίσει αργά στοιχεία από το υπομενού Αποστολή σε, αλλά το άνοιγμα του μενού θα διαρκέσει περισσότερο ή θα προκαλέσει πάγωμα εάν οι προορισμοί αποστολής αργούν να ανταποκριθούν, επομένως είναι απενεργοποιημένο από προεπιλογή</target>
         </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperations" translate="yes" xml:space="preserve">
+          <source>Use alternative Windows copy and move handler (experimental)</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperationsInfo" translate="yes" xml:space="preserve">
+          <source>Applies to copy and move operations handled by Explorer. Try this if moving OneDrive or SharePoint files changes their sharing links.</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="UseSingleNewItemButton" translate="yes" xml:space="preserve">
           <source>Show a single New Item button instead of 3 buttons for New File/Folder/Note</source>
           <target state="new">Εμφάνιση ενός μεμονωμένου κουμπιού Νέο στοιχείο αντί για 3 κουμπιά για Νέο αρχείο/φάκελο/σημείωση</target>
@@ -10876,6 +11074,10 @@ Adobe Acrobat page-insert doesn't work with either. Use Combine Files from conte
           <source>Register Win+E hotkey</source>
           <target state="new">Εγγραφή του πλήκτρου πρόσβασης Win+E</target>
         </trans-unit>
+        <trans-unit id="WinEUnavailableInfo" translate="yes" xml:space="preserve">
+          <source>⚠ Recent Windows 11 updates prevent OneCommander from replacing the Win+E shortcut.</source>
+          <target state="new">⚠ Οι πρόσφατες ενημερώσεις των Windows 11 εμποδίζουν το OneCommander να αντικαταστήσει τη συντόμευση Win+E.</target>
+        </trans-unit>
         <trans-unit id="WinEUnregister" translate="yes" xml:space="preserve">
           <source>Unregister hotkey</source>
           <target state="new">Κατάργηση εγγραφής πλήκτρου πρόσβασης</target>
@@ -10903,6 +11105,10 @@ Adobe Acrobat page-insert doesn't work with either. Use Combine Files from conte
         <trans-unit id="WindowSettings" translate="yes" xml:space="preserve">
           <source>OneCommander Settings</source>
           <target state="new">Ρυθμίσεις OneCommander</target>
+        </trans-unit>
+        <trans-unit id="WindowsAccent" translate="yes" xml:space="preserve">
+          <source>Windows accent</source>
+          <target state="new">Χρώμα έμφασης των Windows</target>
         </trans-unit>
         <trans-unit id="WindowsDefault" translate="yes" xml:space="preserve">
           <source>Windows default</source>

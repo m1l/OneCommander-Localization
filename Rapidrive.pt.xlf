@@ -907,6 +907,10 @@ A licença será válida para até 10 computadores usados com a mesma Conta Micr
           <source>Acrylic effect may reduce readability depending on what is behind the window. Add a solid background color and increase opacity for better contrast.</source>
           <target state="new">O efeito acrílico pode reduzir a legibilidade dependendo do que está atrás da janela. Adicione uma cor de fundo sólida e aumente a opacidade para obter melhor contraste.</target>
         </trans-unit>
+        <trans-unit id="AddShortcutSuffix" translate="yes" xml:space="preserve">
+          <source>Add the localized “Shortcut” suffix to new shortcut names</source>
+          <target state="new">Adicione o sufixo “Atalho” localizado aos novos nomes de atalho</target>
+        </trans-unit>
         <trans-unit id="AddToToolbar" translate="yes" xml:space="preserve">
           <source>Add to Toolbar</source>
           <target state="new">Adicionar à barra de ferramentas</target>
@@ -994,6 +998,10 @@ A licença será válida para até 10 computadores usados com a mesma Conta Micr
           <source>Check for updates</source>
           <target state="new">Verifique se há atualizações</target>
         </trans-unit>
+        <trans-unit id="CheckingForUpdates" translate="yes" xml:space="preserve">
+          <source>Checking for updates…</source>
+          <target state="new">A verificar atualizações…</target>
+        </trans-unit>
         <trans-unit id="ChooseImage" translate="yes" xml:space="preserve">
           <source>Choose image</source>
           <target state="new">Escolha a imagem</target>
@@ -1009,6 +1017,14 @@ A licença será válida para até 10 computadores usados com a mesma Conta Micr
         <trans-unit id="CloseOnLastTabClose" translate="yes" xml:space="preserve">
           <source>Close window when last tab is closed</source>
           <target state="new">Fechar janela quando a última aba for fechada</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignment" translate="yes" xml:space="preserve">
+          <source>Collapsed folder label alignment</source>
+          <target state="new">Alinhamento do rótulo da pasta recolhida</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignmentInfo" translate="yes" xml:space="preserve">
+          <source>Choose where folder names appear in collapsed navigation columns.</source>
+          <target state="new">Escolha onde os nomes das pastas aparecem nas colunas de navegação recolhidas.</target>
         </trans-unit>
         <trans-unit id="ColorFileAge" translate="yes" xml:space="preserve">
           <source>Color</source>
@@ -1067,6 +1083,10 @@ A licença será válida para até 10 computadores usados com a mesma Conta Micr
           <source>Expand Column when cursor enters it (Standard layout)</source>
           <target state="needs-review-translation">Expandir coluna quando o cursor entrar nele (Layout padrão)</target>
         </trans-unit>
+        <trans-unit id="ColumnAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size this column to content</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="ColumnMinimumWidth" translate="yes" xml:space="preserve">
           <source>Columns minimum width</source>
           <target state="needs-review-translation">Largura mínima da coluna</target>
@@ -1094,6 +1114,14 @@ A licença será válida para até 10 computadores usados com a mesma Conta Micr
         <trans-unit id="ColumnWidthOther" translate="yes" xml:space="preserve">
           <source>Maximum non-current column width</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Largura máxima da coluna não-atual</target>
+        </trans-unit>
+        <trans-unit id="ColumnsAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size columns to content</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="ColumnsStartAtSidebarFolder" translate="yes" xml:space="preserve">
+          <source>Collapse parent columns when opening a folder from the sidebar</source>
+          <target state="new">Recolher colunas pai ao abrir uma pasta da barra lateral</target>
         </trans-unit>
         <trans-unit id="CommandShell" translate="yes" xml:space="preserve">
           <source>Command shell</source>
@@ -1382,9 +1410,37 @@ Arrasto move se for da mesma unidade, caso contrário, copia. Ctrl+Arraste para 
           <source>Folder icons pack</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Pacote de ícones de pasta</target>
         </trans-unit>
+        <trans-unit id="FolderSizeCache" translate="yes" xml:space="preserve">
+          <source>Folder size cache</source>
+          <target state="new">Cache de tamanho de pasta</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClear" translate="yes" xml:space="preserve">
+          <source>Clear folder size cache</source>
+          <target state="new">Limpar cache de tamanho de pasta</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearConfirm" translate="yes" xml:space="preserve">
+          <source>Clear the folder size cache? Running folder size scans will be stopped and the cache will be deleted. It will be created again automatically.</source>
+          <target state="new">Limpar o cache de tamanho da pasta? A execução de verificações de tamanho de pasta será interrompida e o cache será excluído. Ele será criado novamente automaticamente.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearFailed" translate="yes" xml:space="preserve">
+          <source>Unable to clear the folder size cache: {0}</source>
+          <target state="new">Não foi possível limpar o cache de tamanho da pasta: {0}</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheCleared" translate="yes" xml:space="preserve">
+          <source>Folder size cache cleared. It will be created again automatically.</source>
+          <target state="new">Cache de tamanho de pasta limpo. Ele será criado novamente automaticamente.</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearing" translate="yes" xml:space="preserve">
+          <source>Clearing folder size cache…</source>
+          <target state="new">Limpando cache de tamanho de pasta…</target>
+        </trans-unit>
         <trans-unit id="Font" translate="yes" xml:space="preserve">
           <source>Font</source>
           <target state="needs-review-translation" state-qualifier="tm-suggestion">Fonte</target>
+        </trans-unit>
+        <trans-unit id="FontNumbersInfo" translate="yes" xml:space="preserve">
+          <source>Displays numbers in bold, fixed-width characters so they stand out in file names.</source>
+          <target state="new">Exibe números em negrito e caracteres de largura fixa para que se destaquem nos nomes dos arquivos.</target>
         </trans-unit>
         <trans-unit id="FontWeight" translate="yes" xml:space="preserve">
           <source>Font weight</source>
@@ -1507,6 +1563,10 @@ This should be enabled if program is set as a default file manager</source>
           <target state="needs-review-translation">Se ligado, o programa permanecerá na barra de tarefas para uma inicialização mais rápida.
 Isso deve ser ativado se o programa for definido como um gerenciador de arquivos padrão</target>
         </trans-unit>
+        <trans-unit id="KeepTabNameOnFolderChange" translate="yes" xml:space="preserve">
+          <source>Keep tab name when changing folders</source>
+          <target state="new">Manter o nome da guia ao alterar as pastas</target>
+        </trans-unit>
         <trans-unit id="Language" translate="yes" xml:space="preserve">
           <source>Language</source>
           <target state="needs-review-translation" state-qualifier="tm-suggestion">Idioma</target>
@@ -1519,6 +1579,10 @@ Some translations may include machine-translated text. Community improvements ar
         <trans-unit id="LastUpdateXDays" translate="yes" xml:space="preserve">
           <source>This version was built {0} day(s) ago</source>
           <target state="new">Esta versão foi criada há {0} dia(s)</target>
+        </trans-unit>
+        <trans-unit id="LimitAutomaticThumbnailExclusion" translate="yes" xml:space="preserve">
+          <source>Limit automatic thumbnail exclusion to certain file types</source>
+          <target state="new">Limitar a exclusão automática de miniaturas a determinados tipos de arquivo</target>
         </trans-unit>
         <trans-unit id="MediaPlaybackEngine" translate="yes" xml:space="preserve">
           <source>Media playback engine</source>
@@ -1573,7 +1637,7 @@ Some translations may include machine-translated text. Community improvements ar
           <target state="needs-review-translation">Criar uma nova guia deve:</target>
         </trans-unit>
         <trans-unit id="NoUpdatesFound" translate="yes" xml:space="preserve">
-          <source>No updates found</source>
+          <source>You are up to date</source>
           <target state="new">Nenhuma atualização encontrada</target>
         </trans-unit>
         <trans-unit id="OnStartup" translate="yes" xml:space="preserve">
@@ -1959,13 +2023,13 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
           <target state="new">Exibe os atributos do arquivo, o estado de sincronização, informações criptografadas e de nova análise na pré-visualização.</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
-          <source>Show Metadata on network files</source>
-          <target state="needs-review-translation" state-qualifier="mt-suggestion">Mostrar metadados em arquivos de rede</target>
+        <trans-unit id="ShowMetadataOnNetworkInDetails" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the Details pane</source>
+          <target state="new">Mostrar metadados de ficheiros de rede no painel de detalhes</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetworkInfo" translate="yes" xml:space="preserve">
-          <source>Off by default as it makes browsing network folders slower</source>
-          <target state="needs-review-translation" state-qualifier="mt-suggestion">Desligado por padrão, pois torna as pastas de rede de navegação mais lentas</target>
+        <trans-unit id="ShowMetadataOnNetworkInFileList" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the file list</source>
+          <target state="new">Mostrar metadados de ficheiros de rede na lista de ficheiros</target>
         </trans-unit>
         <trans-unit id="ShowScriptsButton" translate="yes" xml:space="preserve">
           <source></source>
@@ -2191,6 +2255,10 @@ Sem atualizações de banco de informações em miniaturas ou pastas</target>
           <source>Help improve translations</source>
           <target state="new">Aprenda a não contribuir na tradução</target>
         </trans-unit>
+        <trans-unit id="UpdateCheckFailed" translate="yes" xml:space="preserve">
+          <source>Couldn’t check for updates.</source>
+          <target state="new">Não foi possível verificar se há atualizações.</target>
+        </trans-unit>
         <trans-unit id="UpdateCheckFrequency_Daily" translate="yes" xml:space="preserve">
           <source>Daily</source>
           <target state="new">Diário</target>
@@ -2288,10 +2356,26 @@ Adobe Acrobat page-insert doesn't work with either. Use Combine Files from conte
           <source>Custom .pdf and .ai thumbnail extraction</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Extração de miniaturas personalizadas .pdf e .ai</target>
         </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperations" translate="yes" xml:space="preserve">
+          <source>Use alternative Windows copy and move handler (experimental)</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperationsInfo" translate="yes" xml:space="preserve">
+          <source>Applies to copy and move operations handled by Explorer. Try this if moving OneDrive or SharePoint files changes their sharing links.</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="WinEUnavailableInfo" translate="yes" xml:space="preserve">
+          <source>⚠ Recent Windows 11 updates prevent OneCommander from replacing the Win+E shortcut.</source>
+          <target state="new">⚠ As atualizações recentes do Windows 11 impedem que o OneCommander substitua o atalho Win+E.</target>
+        </trans-unit>
         <trans-unit id="WindowBackgroundType" translate="yes" xml:space="preserve">
           <source>Background type</source>
           <target state="new">Tipo de plano de fundo</target>
           <note from="MultilingualBuild">In Theme, options are None, Solid color, image...</note></trans-unit>
+        <trans-unit id="WindowsAccent" translate="yes" xml:space="preserve">
+          <source>Windows accent</source>
+          <target state="new">Cor de destaque do Windows</target>
+        </trans-unit>
         <trans-unit id="WindowsDefault" translate="yes" xml:space="preserve">
           <source>Windows default</source>
           <target state="needs-review-translation" state-qualifier="tm-suggestion">Padrão do Windows</target>
@@ -3630,8 +3714,8 @@ Escolha como extraí-los:</target>
           <source>Folders are sorted only if total size has been calculated</source>
           <target state="new">As pastas são classificadas somente se o tamanho total tiver sido calculado</target>
         </trans-unit>
-        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve">
-          <source>Full refresh. Force-checks for new items and recalculates all folder sizes</source>
+        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="new">Atualização completa. Força a verificação de novos itens e recalcula todos os tamanhos de pasta</target>
           <note from="MultilingualBuild">tooltip on refresh in UI. \ n makes new line</note></trans-unit>
         <trans-unit id="GlobalSettings" translate="yes" xml:space="preserve">
@@ -3840,8 +3924,8 @@ Escolha como extraí-los:</target>
           <source>Open Location in new tab</source>
           <target state="new">Abrir localização em nova aba</target>
         </trans-unit>
-        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve">
-          <source>Refresh everything</source>
+        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh drives and folders</source>
           <target state="needs-review-translation">Atualizar tudo</target>
         </trans-unit>
         <trans-unit id="Menu_RemovePath" translate="yes" xml:space="preserve">
@@ -4576,10 +4660,6 @@ Choose how to proceed:</source>
           <source>Couldn't load text preview</source>
           <target state="needs-review-translation">Não foi possível carregar a visualização de texto</target>
         </trans-unit>
-        <trans-unit id="Preview_Loading" translate="yes" xml:space="preserve">
-          <source>Loading...</source>
-          <target state="needs-review-translation" state-qualifier="tm-suggestion">Carregando...</target>
-        </trans-unit>
         <trans-unit id="Preview_NextPage_TT" translate="yes" xml:space="preserve">
           <source>Next page</source>
           <target state="needs-review-translation" state-qualifier="tm-suggestion">Próxima página</target>
@@ -4979,8 +5059,8 @@ Folders are sorted only if total size has been calculated</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Mudanças na unidade de {0}</target>
           <note from="MultilingualBuild" annotates="source" priority="2">Shows as pane title when listing changes in files for certain drive/disk</note>
         </trans-unit>
-        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve">
-          <source>Refresh content (this type of folder cannot be auto-refreshed)</source>
+        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Atualizar o conteúdo (este tipo de pasta não pode ser atualizado automaticamente)</target>
           <note from="MultilingualBuild" annotates="source" priority="2">Tooltip for refresh button for recycle bin and changes pane</note>
         </trans-unit>
@@ -5853,6 +5933,24 @@ Alguns programas não poderão abrir este arquivo</target>
           <target state="new">Começar</target>
           <note from="MultilingualBuild">Wizard step start the program</note>
         </trans-unit>
+        <trans-unit id="Loading" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Loading...</source>
+  <target state="translated">Carregando...</target>
+</trans-unit>
+        <trans-unit id="DetailsExtension" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Extension</source>
+  <target state="translated">Extensão</target>
+</trans-unit>
+        <trans-unit id="DetailsTime" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Time</source>
+  <target state="translated">Hora</target>
+          <note from="MultilingualBuild">Clock time shown for a file timestamp.</note>
+  <note from="resx">Clock time shown for a file timestamp.</note>
+</trans-unit>
+        <trans-unit id="DetailsOwner" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Owner</source>
+  <target state="translated">Proprietário</target>
+</trans-unit>
       </group>
     </body>
   </file>

@@ -614,8 +614,8 @@ Choose how to extract them:</source>
           <source>Folders are sorted only if total size has been calculated</source>
           <target state="new">মোট আকার গণনা করা হলেই ফোল্ডারগুলো সাজানো হয়।</target>
         </trans-unit>
-        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve">
-          <source>Full refresh. Force-checks for new items and recalculates all folder sizes</source>
+        <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="new">সম্পূর্ণ রিফ্রেশ। নতুন আইটেমের জন্য জোরপূর্বক চেক করে এবং সমস্ত ফোল্ডারের আকার পুনরায় গণনা করে।</target>
           <note from="MultilingualBuild">tooltip on refresh in UI. \ n makes new line</note></trans-unit>
         <trans-unit id="GlobalSettings" translate="yes" xml:space="preserve">
@@ -1382,8 +1382,8 @@ Choose how to extract them:</source>
           <source>Browse phone</source>
           <target state="new">ফোন ব্রাউজ করুন</target>
           <note from="MultilingualBuild">In drives menu</note></trans-unit>
-        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve">
-          <source>Refresh everything</source>
+        <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh drives and folders</source>
           <target state="new">সবকিছু রিফ্রেশ করুন</target>
         </trans-unit>
         <trans-unit id="Menu_RegenerateThumbnail" translate="yes" xml:space="preserve">
@@ -1986,10 +1986,6 @@ Choose how to proceed:</source>
           <source>Couldn't load text preview</source>
           <target state="new">টেক্সট প্রিভিউ লোড করা যায়নি</target>
         </trans-unit>
-        <trans-unit id="Preview_Loading" translate="yes" xml:space="preserve">
-          <source>Loading...</source>
-          <target state="new">লোড হচ্ছে...</target>
-        </trans-unit>
         <trans-unit id="Preview_NextPage_TT" translate="yes" xml:space="preserve">
           <source>Next page</source>
           <target state="new">পরবর্তী পৃষ্ঠা</target>
@@ -2038,8 +2034,8 @@ Choose how to proceed:</source>
           <source>Recycle Bin</source>
           <target state="new">পুনর্ব্যবহারযোগ্য বিন</target>
         </trans-unit>
-        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve">
-          <source>Refresh content (this type of folder cannot be auto-refreshed)</source>
+        <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+          <source>Refresh current folder</source>
           <target state="new">বিষয়বস্তু রিফ্রেশ করুন (এই ধরনের ফোল্ডার স্বয়ংক্রিয়ভাবে রিফ্রেশ করা যায় না)</target>
           <note from="MultilingualBuild">Tooltip for refresh button for recycle bin and changes pane</note></trans-unit>
         <trans-unit id="RememberChoice" translate="yes" xml:space="preserve">
@@ -2412,6 +2408,24 @@ Folders are sorted only if total size has been calculated</source>
           <source>Start</source>
           <target state="new">শুরু করুন</target>
           <note from="MultilingualBuild">Wizard step start the program</note></trans-unit>
+        <trans-unit id="Loading" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Loading...</source>
+  <target state="translated">লোড হচ্ছে...</target>
+</trans-unit>
+        <trans-unit id="DetailsExtension" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Extension</source>
+  <target state="translated">এক্সটেনশন</target>
+</trans-unit>
+        <trans-unit id="DetailsTime" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Time</source>
+  <target state="translated">সময়</target>
+          <note from="MultilingualBuild">Clock time shown for a file timestamp.</note>
+  <note from="resx">Clock time shown for a file timestamp.</note>
+</trans-unit>
+        <trans-unit id="DetailsOwner" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <source>Owner</source>
+  <target state="translated">মালিক</target>
+</trans-unit>
       </group>
     </body>
   </file>
@@ -2548,6 +2562,10 @@ Folders are sorted only if total size has been calculated</source>
           <source>Acrylic effect may reduce readability depending on what is behind the window. Add a solid background color and increase opacity for better contrast.</source>
           <target state="new">জানালার পিছনে কী আছে তার উপর নির্ভর করে অ্যাক্রিলিক এফেক্টের কারণে পাঠযোগ্যতা কমে যেতে পারে। আরও ভালো কনট্রাস্টের জন্য একটি সলিড ব্যাকগ্রাউন্ড কালার যোগ করুন এবং অপাসিটি বাড়িয়ে দিন।</target>
         </trans-unit>
+        <trans-unit id="AddShortcutSuffix" translate="yes" xml:space="preserve">
+          <source>Add the localized “Shortcut” suffix to new shortcut names</source>
+          <target state="new">নতুন শর্টকাট নামের স্থানীয়কৃত "শর্টকাট" প্রত্যয় যোগ করুন</target>
+        </trans-unit>
         <trans-unit id="AddToEnvironmentPath" translate="yes" xml:space="preserve">
           <source>Add to user PATH variable</source>
           <target state="new">ব্যবহারকারীর PATH ভেরিয়েবলে যোগ করুন</target>
@@ -2664,6 +2682,10 @@ Folders are sorted only if total size has been calculated</source>
           <source>Check for updates</source>
           <target state="new">আপডেটগুলির জন্য দেখুন</target>
         </trans-unit>
+        <trans-unit id="CheckingForUpdates" translate="yes" xml:space="preserve">
+          <source>Checking for updates…</source>
+          <target state="new">আপডেট খোঁজা হচ্ছে…</target>
+        </trans-unit>
         <trans-unit id="ChooseImage" translate="yes" xml:space="preserve">
           <source>Choose image</source>
           <target state="new">ছবি বাছাই করুন</target>
@@ -2695,6 +2717,14 @@ Folders are sorted only if total size has been calculated</source>
         <trans-unit id="CloseOnLastTabClose" translate="yes" xml:space="preserve">
           <source>Close window when last tab is closed</source>
           <target state="new">শেষ ট্যাবটি বন্ধ হলে উইন্ডোটি বন্ধ করুন।</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignment" translate="yes" xml:space="preserve">
+          <source>Collapsed folder label alignment</source>
+          <target state="new">সঙ্কুচিত ফোল্ডার লেবেল প্রান্তিককরণ</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignmentInfo" translate="yes" xml:space="preserve">
+          <source>Choose where folder names appear in collapsed navigation columns.</source>
+          <target state="new">সঙ্কুচিত নেভিগেশন কলামগুলিতে ফোল্ডারের নামগুলি কোথায় প্রদর্শিত হবে তা চয়ন করুন৷</target>
         </trans-unit>
         <trans-unit id="ColorFileAge" translate="yes" xml:space="preserve">
           <source>Color</source>
@@ -2768,6 +2798,10 @@ Folders are sorted only if total size has been calculated</source>
           <source>Expand Column when cursor enters it (Standard layout)</source>
           <target state="new">কার্সার কলামে প্রবেশ করলে তা প্রসারিত হবে (স্ট্যান্ডার্ড লেআউট)</target>
         </trans-unit>
+        <trans-unit id="ColumnAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size this column to content</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="ColumnMinimumWidth" translate="yes" xml:space="preserve">
           <source>Columns minimum width</source>
           <target state="new">কলামের সর্বনিম্ন প্রস্থ</target>
@@ -2812,6 +2846,14 @@ Folders are sorted only if total size has been calculated</source>
           <source>If there isn't enough space, left-most columns will contract up to this width:</source>
           <target state="new">পর্যাপ্ত জায়গা না থাকলে, বাম দিকের কলামগুলো এই প্রস্থ পর্যন্ত সংকুচিত হবে:</target>
           <note from="MultilingualBuild">In Columns - Advanced</note></trans-unit>
+        <trans-unit id="ColumnsAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size columns to content</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="ColumnsStartAtSidebarFolder" translate="yes" xml:space="preserve">
+          <source>Collapse parent columns when opening a folder from the sidebar</source>
+          <target state="new">সাইডবার থেকে একটি ফোল্ডার খোলার সময় প্যারেন্ট কলামগুলো ভেঙে ফেলুন</target>
+        </trans-unit>
         <trans-unit id="CommandShell" translate="yes" xml:space="preserve">
           <source>Command shell</source>
           <target state="new">কমান্ড শেল</target>
@@ -3254,6 +3296,30 @@ Drag moves if the same drive, otherwise copies. Ctrl+Drag to copy if the same dr
           <source>Folder icons pack</source>
           <target state="new">ফোল্ডার আইকন প্যাক</target>
         </trans-unit>
+        <trans-unit id="FolderSizeCache" translate="yes" xml:space="preserve">
+          <source>Folder size cache</source>
+          <target state="new">ফোল্ডার আকার ক্যাশে</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClear" translate="yes" xml:space="preserve">
+          <source>Clear folder size cache</source>
+          <target state="new">ফোল্ডার সাইজ ক্যাশে সাফ করুন</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearConfirm" translate="yes" xml:space="preserve">
+          <source>Clear the folder size cache? Running folder size scans will be stopped and the cache will be deleted. It will be created again automatically.</source>
+          <target state="new">ফোল্ডার সাইজ ক্যাশে সাফ করবেন? চলমান ফোল্ডার আকার স্ক্যান বন্ধ করা হবে এবং ক্যাশে মুছে ফেলা হবে। এটি আবার স্বয়ংক্রিয়ভাবে তৈরি হবে।</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearFailed" translate="yes" xml:space="preserve">
+          <source>Unable to clear the folder size cache: {0}</source>
+          <target state="new">ফোল্ডার আকার ক্যাশে সাফ করতে অক্ষম: {0}</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheCleared" translate="yes" xml:space="preserve">
+          <source>Folder size cache cleared. It will be created again automatically.</source>
+          <target state="new">ফোল্ডার আকার ক্যাশে সাফ করা হয়েছে. এটি আবার স্বয়ংক্রিয়ভাবে তৈরি হবে।</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearing" translate="yes" xml:space="preserve">
+          <source>Clearing folder size cache…</source>
+          <target state="new">ফোল্ডার সাইজ ক্যাশে সাফ করা হচ্ছে...</target>
+        </trans-unit>
         <trans-unit id="FolderThumbStyleChangeNotice" translate="yes" xml:space="preserve">
           <source>Changing thumbnail style requires clearing all stored thumbnails (use button above)</source>
           <target state="new">থাম্বনেইলের স্টাইল পরিবর্তন করতে হলে সংরক্ষিত সমস্ত থাম্বনেইল মুছে ফেলতে হবে (উপরের বাটনটি ব্যবহার করুন)।</target>
@@ -3265,6 +3331,10 @@ Drag moves if the same drive, otherwise copies. Ctrl+Drag to copy if the same dr
         <trans-unit id="Font" translate="yes" xml:space="preserve">
           <source>Font</source>
           <target state="new">ফন্ট</target>
+        </trans-unit>
+        <trans-unit id="FontNumbersInfo" translate="yes" xml:space="preserve">
+          <source>Displays numbers in bold, fixed-width characters so they stand out in file names.</source>
+          <target state="new">মোটা, স্থির-প্রস্থ অক্ষরে সংখ্যাগুলি প্রদর্শন করে যাতে সেগুলি ফাইলের নামে আলাদা হয়।</target>
         </trans-unit>
         <trans-unit id="FontSize" translate="yes" xml:space="preserve">
           <source>Font size</source>
@@ -3509,6 +3579,10 @@ This should be enabled if program is set as a default file manager</source>
           <target state="new">চালু থাকলে, পরবর্তী দ্রুত স্টার্টের জন্য প্রোগ্রামটি সিস্টেম ট্রে-তে থাকবে।
 প্রোগ্রামটিকে ডিফল্ট ফাইল ম্যানেজার হিসেবে সেট করা থাকলে এটি সক্রিয় করা উচিত।</target>
         </trans-unit>
+        <trans-unit id="KeepTabNameOnFolderChange" translate="yes" xml:space="preserve">
+          <source>Keep tab name when changing folders</source>
+          <target state="new">ফোল্ডার পরিবর্তন করার সময় ট্যাবের নাম রাখুন</target>
+        </trans-unit>
         <trans-unit id="Language" translate="yes" xml:space="preserve">
           <source>Language</source>
           <target state="new">ভাষা</target>
@@ -3523,6 +3597,10 @@ Some translations may include machine-translated text. Community improvements ar
         <trans-unit id="LastUpdateXDays" translate="yes" xml:space="preserve">
           <source>This version was built {0} day(s) ago</source>
           <target state="new">এই সংস্করণটি {0} দিন আগে তৈরি করা হয়েছিল।</target>
+        </trans-unit>
+        <trans-unit id="LimitAutomaticThumbnailExclusion" translate="yes" xml:space="preserve">
+          <source>Limit automatic thumbnail exclusion to certain file types</source>
+          <target state="new">নির্দিষ্ট ফাইল প্রকারের জন্য স্বয়ংক্রিয় থাম্বনেইল বর্জন সীমাবদ্ধ করুন</target>
         </trans-unit>
         <trans-unit id="LimitFileNameLength" translate="yes" xml:space="preserve">
           <source>Limit file name length for maximum compatibility with other software (Windows' 260 character full path limit)</source>
@@ -3657,7 +3735,7 @@ Some translations may include machine-translated text. Community improvements ar
           <target state="new">ফাইল কনটেক্সট মেনুটি অন্তত একবার খুলতে হবে।</target>
           <note from="MultilingualBuild">Message if context menu is empty</note></trans-unit>
         <trans-unit id="NoUpdatesFound" translate="yes" xml:space="preserve">
-          <source>No updates found</source>
+          <source>You are up to date</source>
           <target state="new">কোন আপডেট পাওয়া যায়নি</target>
         </trans-unit>
         <trans-unit id="NotificationLevel" translate="yes" xml:space="preserve">
@@ -4217,13 +4295,13 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
           <target state="new">প্রিভিউতে ফাইলের অ্যাট্রিবিউট, সিঙ্ক্রোনাইজেশন অবস্থা, এনক্রিপ্টেড এবং রিপার্স সম্পর্কিত তথ্য দেখায়।</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
-          <source>Show Metadata on network files</source>
-          <target state="new">নেটওয়ার্ক ফাইলগুলিতে মেটাডেটা দেখান</target>
+        <trans-unit id="ShowMetadataOnNetworkInDetails" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the Details pane</source>
+          <target state="new">বিস্তারিত তথ্যের প্যানেলে নেটওয়ার্ক ফাইলের মেটাডেটা দেখান</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetworkInfo" translate="yes" xml:space="preserve">
-          <source>Off by default as it makes browsing network folders slower</source>
-          <target state="new">ডিফল্টরূপে এটি বন্ধ থাকে, কারণ এটি নেটওয়ার্ক ফোল্ডার ব্রাউজ করাকে ধীর করে দেয়।</target>
+        <trans-unit id="ShowMetadataOnNetworkInFileList" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the file list</source>
+          <target state="new">ফাইলের তালিকায় নেটওয়ার্ক ফাইলের মেটাডেটা দেখান</target>
         </trans-unit>
         <trans-unit id="ShowNetworksInSidebar" translate="yes" xml:space="preserve">
           <source>Show Networks group in sidebar</source>
@@ -4523,6 +4601,10 @@ No folder/thumbnail database updates</source>
           <source>Files starting with dot</source>
           <target state="new">ডট দিয়ে শুরু হওয়া ফাইল</target>
         </trans-unit>
+        <trans-unit id="UpdateCheckFailed" translate="yes" xml:space="preserve">
+          <source>Couldn’t check for updates.</source>
+          <target state="new">আপডেট পরীক্ষা করা যায়নি।</target>
+        </trans-unit>
         <trans-unit id="UpdateCheckFrequency_Daily" translate="yes" xml:space="preserve">
           <source>Daily</source>
           <target state="new">প্রতিদিন</target>
@@ -4653,6 +4735,14 @@ Adobe Acrobat page-insert doesn't work with either. Use Combine Files from conte
           <source>This will show slow items from SendTo submenu, but opening menu will take longer or cause freezing if send-to destinations are slow to respond, so it is off by default</source>
           <target state="new">এটি SendTo সাবমেনু থেকে ধীরগতির আইটেমগুলো দেখাবে, কিন্তু প্রেরণের গন্তব্যস্থলগুলো সাড়া দিতে ধীর হলে মেনুটি খুলতে বেশি সময় লাগবে বা সিস্টেম ফ্রিজ হয়ে যাবে, তাই এটি ডিফল্টরূপে বন্ধ থাকে।</target>
         </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperations" translate="yes" xml:space="preserve">
+          <source>Use alternative Windows copy and move handler (experimental)</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperationsInfo" translate="yes" xml:space="preserve">
+          <source>Applies to copy and move operations handled by Explorer. Try this if moving OneDrive or SharePoint files changes their sharing links.</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="UseSingleNewItemButton" translate="yes" xml:space="preserve">
           <source>Show a single New Item button instead of 3 buttons for New File/Folder/Note</source>
           <target state="new">নতুন ফাইল/ফোল্ডার/নোটের জন্য ৩টি বাটনের পরিবর্তে একটিমাত্র নতুন আইটেম বাটন দেখান।</target>
@@ -4693,6 +4783,10 @@ Adobe Acrobat page-insert doesn't work with either. Use Combine Files from conte
           <source>Register Win+E hotkey</source>
           <target state="new">Win+E হটকি নিবন্ধন করুন</target>
         </trans-unit>
+        <trans-unit id="WinEUnavailableInfo" translate="yes" xml:space="preserve">
+          <source>⚠ Recent Windows 11 updates prevent OneCommander from replacing the Win+E shortcut.</source>
+          <target state="new">⚠ সাম্প্রতিক Windows 11 আপডেট ওয়ানকমান্ডারকে Win+E শর্টকাট প্রতিস্থাপন করতে বাধা দেয়।</target>
+        </trans-unit>
         <trans-unit id="WinEUnregister" translate="yes" xml:space="preserve">
           <source>Unregister hotkey</source>
           <target state="new">হটকি নিবন্ধন বাতিল করুন</target>
@@ -4720,6 +4814,10 @@ Adobe Acrobat page-insert doesn't work with either. Use Combine Files from conte
         <trans-unit id="WindowSettings" translate="yes" xml:space="preserve">
           <source>OneCommander Settings</source>
           <target state="new">ওয়ানকমান্ডার সেটিংস</target>
+        </trans-unit>
+        <trans-unit id="WindowsAccent" translate="yes" xml:space="preserve">
+          <source>Windows accent</source>
+          <target state="new">Windows-এর অ্যাকসেন্ট রং</target>
         </trans-unit>
         <trans-unit id="WindowsDefault" translate="yes" xml:space="preserve">
           <source>Windows default</source>

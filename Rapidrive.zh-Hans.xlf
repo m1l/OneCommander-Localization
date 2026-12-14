@@ -39,6 +39,10 @@
           <source>Acrylic effect may reduce readability depending on what is behind the window. Add a solid background color and increase opacity for better contrast.</source>
           <target state="translated">亚克力效果受窗口后方内容影响，可能降低可读性。可添加纯色背景并提高不透明度，以获得更好的对比度。</target>
         </trans-unit>
+        <trans-unit id="AddShortcutSuffix" translate="yes" xml:space="preserve">
+          <source>Add the localized “Shortcut” suffix to new shortcut names</source>
+          <target state="new">将本地化的“Shortcut”后缀添加到新的快捷方式名称中</target>
+        </trans-unit>
         <trans-unit id="AddToEnvironmentPath" translate="yes" xml:space="preserve">
           <source>Add to user PATH variable</source>
           <target state="translated">添加到用户 PATH 变量</target>
@@ -166,6 +170,10 @@
           <source>Check for updates</source>
           <target state="translated">检查更新</target>
         </trans-unit>
+        <trans-unit id="CheckingForUpdates" translate="yes" xml:space="preserve">
+          <source>Checking for updates…</source>
+          <target state="new">正在检查更新…</target>
+        </trans-unit>
         <trans-unit id="ChooseImage" translate="yes" xml:space="preserve">
           <source>Choose image</source>
           <target state="translated">选择图片</target>
@@ -199,6 +207,14 @@
         <trans-unit id="CloseOnLastTabClose" translate="yes" xml:space="preserve">
           <source>Close window when last tab is closed</source>
           <target state="translated">关闭最后一个标签页时关闭窗口</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignment" translate="yes" xml:space="preserve">
+          <source>Collapsed folder label alignment</source>
+          <target state="new">折叠文件夹标签对齐</target>
+        </trans-unit>
+        <trans-unit id="CollapsedFolderLabelAlignmentInfo" translate="yes" xml:space="preserve">
+          <source>Choose where folder names appear in collapsed navigation columns.</source>
+          <target state="new">选择文件夹名称在折叠导航列中的显示位置。</target>
         </trans-unit>
         <trans-unit id="ColorFileAge" translate="yes" xml:space="preserve">
           <source>Color</source>
@@ -275,6 +291,10 @@
           <source>Expand Column when cursor enters it (Standard layout)</source>
           <target state="translated">光标进入时展开分栏（标准布局）</target>
         </trans-unit>
+        <trans-unit id="ColumnAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size this column to content</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="ColumnMinimumWidth" translate="yes" xml:space="preserve">
           <source>Columns minimum width</source>
           <target state="translated">分栏最小宽度</target>
@@ -321,6 +341,14 @@
           <source>If there isn't enough space, left-most columns will contract up to this width:</source>
           <target state="translated">空间不足时，最左侧的分栏会收缩到该宽度为止：</target>
           <note from="MultilingualBuild" priority="2">In Columns - Advanced</note>
+        </trans-unit>
+        <trans-unit id="ColumnsAutosizeContent" translate="yes" xml:space="preserve">
+          <source>Size columns to content</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="ColumnsStartAtSidebarFolder" translate="yes" xml:space="preserve">
+          <source>Collapse parent columns when opening a folder from the sidebar</source>
+          <target state="new">从侧边栏打开文件夹时折叠父列</target>
         </trans-unit>
         <trans-unit id="CommandShell" translate="yes" xml:space="preserve">
           <source>Command shell</source>
@@ -793,6 +821,30 @@ Drag moves if the same drive, otherwise copies. Ctrl+Drag to copy if the same dr
           <source>Folder icons pack</source>
           <target state="translated">文件夹图标包</target>
         </trans-unit>
+        <trans-unit id="FolderSizeCache" translate="yes" xml:space="preserve">
+          <source>Folder size cache</source>
+          <target state="new">文件夹大小缓存</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClear" translate="yes" xml:space="preserve">
+          <source>Clear folder size cache</source>
+          <target state="new">清除文件夹大小缓存</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearConfirm" translate="yes" xml:space="preserve">
+          <source>Clear the folder size cache? Running folder size scans will be stopped and the cache will be deleted. It will be created again automatically.</source>
+          <target state="new">清除文件夹大小缓存吗？运行文件夹大小扫描将停止，缓存将被删除。它将自动再次创建。</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearFailed" translate="yes" xml:space="preserve">
+          <source>Unable to clear the folder size cache: {0}</source>
+          <target state="new">无法清除文件夹大小缓存：{0}</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheCleared" translate="yes" xml:space="preserve">
+          <source>Folder size cache cleared. It will be created again automatically.</source>
+          <target state="new">文件夹大小缓存已清除。它将自动再次创建。</target>
+        </trans-unit>
+        <trans-unit id="FolderSizeCacheClearing" translate="yes" xml:space="preserve">
+          <source>Clearing folder size cache…</source>
+          <target state="new">正在清除文件夹大小缓存...</target>
+        </trans-unit>
         <trans-unit id="FolderThumbStyleChangeNotice" translate="yes" xml:space="preserve">
           <source>Changing thumbnail style requires clearing all stored thumbnails (use button above)</source>
           <target state="translated">更改缩略图样式需要清除已存储的全部缩略图（请使用上方按钮）</target>
@@ -804,6 +856,10 @@ Drag moves if the same drive, otherwise copies. Ctrl+Drag to copy if the same dr
         <trans-unit id="Font" translate="yes" xml:space="preserve">
           <source>Font</source>
           <target state="translated">字体</target>
+        </trans-unit>
+        <trans-unit id="FontNumbersInfo" translate="yes" xml:space="preserve">
+          <source>Displays numbers in bold, fixed-width characters so they stand out in file names.</source>
+          <target state="new">以粗体、固定宽度字符显示数字，以便它们在文件名中脱颖而出。</target>
         </trans-unit>
         <trans-unit id="FontSize" translate="yes" xml:space="preserve">
           <source>Font size</source>
@@ -1064,6 +1120,10 @@ This should be enabled if program is set as a default file manager</source>
           <target state="translated">开启后程序会驻留系统托盘，下次启动更快。
 如果已将程序设为默认文件管理器，建议开启此项</target>
         </trans-unit>
+        <trans-unit id="KeepTabNameOnFolderChange" translate="yes" xml:space="preserve">
+          <source>Keep tab name when changing folders</source>
+          <target state="new">更改文件夹时保留选项卡名称</target>
+        </trans-unit>
         <trans-unit id="Language" translate="yes" xml:space="preserve">
           <source>Language</source>
           <target state="translated">语言</target>
@@ -1077,6 +1137,10 @@ Some translations may include machine-translated text. Community improvements ar
         <trans-unit id="LastUpdateXDays" translate="yes" xml:space="preserve">
           <source>This version was built {0} day(s) ago</source>
           <target state="translated">此版本发布于 {0} 天前</target>
+        </trans-unit>
+        <trans-unit id="LimitAutomaticThumbnailExclusion" translate="yes" xml:space="preserve">
+          <source>Limit automatic thumbnail exclusion to certain file types</source>
+          <target state="new">限制自动缩略图排除某些文件类型</target>
         </trans-unit>
         <trans-unit id="LimitFileNameLength" translate="yes" xml:space="preserve">
           <source>Limit file name length for maximum compatibility with other software (Windows' 260 character full path limit)</source>
@@ -1219,8 +1283,8 @@ Some translations may include machine-translated text. Community improvements ar
           <note from="MultilingualBuild" priority="2">Message if context menu is empty</note>
         </trans-unit>
         <trans-unit id="NoUpdatesFound" translate="yes" xml:space="preserve">
-          <source>No updates found</source>
-          <target state="translated">未发现更新</target>
+          <source>You are up to date</source>
+          <target state="needs-review-translation">未发现更新</target>
         </trans-unit>
         <trans-unit id="NotificationLevel" translate="yes" xml:space="preserve">
           <source>Notification level</source>
@@ -1801,13 +1865,13 @@ Some translations may include machine-translated text. Community improvements ar
           <source>Shows file attributes, synchronization state, encrypted, and reparse information in the preview.</source>
           <target state="new">在预览中显示文件属性、同步状态、加密状态和重解析点信息。</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetwork" translate="yes" xml:space="preserve">
-          <source>Show Metadata on network files</source>
-          <target state="translated">显示网络文件的元数据</target>
+        <trans-unit id="ShowMetadataOnNetworkInDetails" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the Details pane</source>
+          <target state="new">在详细信息窗格中显示网络文件的元数据</target>
         </trans-unit>
-        <trans-unit id="ShowMetadataOnNetworkInfo" translate="yes" xml:space="preserve">
-          <source>Off by default as it makes browsing network folders slower</source>
-          <target state="translated">默认关闭，因为会拖慢网络文件夹的浏览速度</target>
+        <trans-unit id="ShowMetadataOnNetworkInFileList" translate="yes" xml:space="preserve">
+          <source>Show network file metadata in the file list</source>
+          <target state="new">在文件列表中显示网络文件的元数据</target>
         </trans-unit>
         <trans-unit id="ShowNetworksInSidebar" translate="yes" xml:space="preserve">
           <source>Show Networks group in sidebar</source>
@@ -2124,6 +2188,10 @@ No folder/thumbnail database updates</source>
           <source>Files starting with dot</source>
           <target state="translated">以点开头的文件</target>
         </trans-unit>
+        <trans-unit id="UpdateCheckFailed" translate="yes" xml:space="preserve">
+          <source>Couldn’t check for updates.</source>
+          <target state="new">无法检查更新。</target>
+        </trans-unit>
         <trans-unit id="UpdateCheckFrequency_Daily" translate="yes" xml:space="preserve">
           <source>Daily</source>
           <target state="translated">每天</target>
@@ -2263,6 +2331,14 @@ Adobe Acrobat 的插入页面功能在两种模式下都无法使用，请改用
           <source>This will show slow items from SendTo submenu, but opening menu will take longer or cause freezing if send-to destinations are slow to respond, so it is off by default</source>
           <target state="translated">这样能显示「发送到」子菜单中响应较慢的项目，但若发送目标响应慢，打开菜单会更慢甚至卡住，因此默认关闭</target>
         </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperations" translate="yes" xml:space="preserve">
+          <source>Use alternative Windows copy and move handler (experimental)</source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="UseShellDropTargetForFileOperationsInfo" translate="yes" xml:space="preserve">
+          <source>Applies to copy and move operations handled by Explorer. Try this if moving OneDrive or SharePoint files changes their sharing links.</source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="UseSingleNewItemButton" translate="yes" xml:space="preserve">
           <source>Show a single New Item button instead of 3 buttons for New File/Folder/Note</source>
           <target state="translated">用单个「新建」按钮代替文件/文件夹/便签三个按钮</target>
@@ -2304,6 +2380,10 @@ Adobe Acrobat 的插入页面功能在两种模式下都无法使用，请改用
           <source>Register Win+E hotkey</source>
           <target state="translated">注册 Win+E 快捷键</target>
         </trans-unit>
+        <trans-unit id="WinEUnavailableInfo" translate="yes" xml:space="preserve">
+          <source>⚠ Recent Windows 11 updates prevent OneCommander from replacing the Win+E shortcut.</source>
+          <target state="new">⚠ 最近的 Windows 11 更新阻止 OneCommander 替换 Win+E 快捷方式。</target>
+        </trans-unit>
         <trans-unit id="WinEUnregister" translate="yes" xml:space="preserve">
           <source>Unregister hotkey</source>
           <target state="translated">取消注册快捷键</target>
@@ -2333,6 +2413,10 @@ Adobe Acrobat 的插入页面功能在两种模式下都无法使用，请改用
         <trans-unit id="WindowSettings" translate="yes" xml:space="preserve">
           <source>OneCommander Settings</source>
           <target state="translated">OneCommander 设置</target>
+        </trans-unit>
+        <trans-unit id="WindowsAccent" translate="yes" xml:space="preserve">
+          <source>Windows accent</source>
+          <target state="new">Windows 强调色</target>
         </trans-unit>
         <trans-unit id="WindowsDefault" translate="yes" xml:space="preserve">
           <source>Windows default</source>
@@ -2789,6 +2873,10 @@ Choose how to extract them:</source>
           <source>Created</source>
           <target state="translated">创建时间</target>
         </trans-unit>
+        <trans-unit id="DetailsExtension" translate="yes" xml:space="preserve">
+          <source>Extension</source>
+          <target state="new">扩展名</target>
+        </trans-unit>
         <trans-unit id="DetailsFileSystem" translate="yes" xml:space="preserve">
           <source>File system</source>
           <target state="translated">文件系统</target>
@@ -2809,6 +2897,10 @@ Choose how to extract them:</source>
           <source>Name</source>
           <target state="translated">名称</target>
         </trans-unit>
+        <trans-unit id="DetailsOwner" translate="yes" xml:space="preserve">
+          <source>Owner</source>
+          <target state="new">所有者</target>
+        </trans-unit>
         <trans-unit id="DetailsPath" translate="yes" xml:space="preserve">
           <source>Path</source>
           <target state="translated">路径</target>
@@ -2825,6 +2917,10 @@ Choose how to extract them:</source>
           <source>Size in MiB</source>
           <target state="translated">大小（MiB）</target>
         </trans-unit>
+        <trans-unit id="DetailsTime" translate="yes" xml:space="preserve">
+          <source>Time</source>
+          <target state="new">时间</target>
+          <note from="MultilingualBuild">Clock time shown for a file timestamp.</note></trans-unit>
         <trans-unit id="DetailsType" translate="yes" xml:space="preserve">
           <source>Type</source>
           <target state="translated">类型</target>
@@ -3015,8 +3111,8 @@ Choose how to extract them:</source>
           <target state="translated">文件夹只有在计算完总大小后才会参与排序</target>
         </trans-unit>
         <trans-unit id="ForceFullRefresh_TT" translate="yes" xml:space="preserve">
-          <source>Full refresh. Force-checks for new items and recalculates all folder sizes</source>
-          <target state="translated">完整刷新：强制检查新增项目并重新计算所有文件夹大小</target>
+          <source>Refresh current folder</source>
+          <target state="needs-review-translation">完整刷新：强制检查新增项目并重新计算所有文件夹大小</target>
           <note from="MultilingualBuild" priority="2">tooltip on refresh in UI. \ n makes new line</note>
         </trans-unit>
         <trans-unit id="GlobalSettings" translate="yes" xml:space="preserve">
@@ -3098,6 +3194,10 @@ Choose how to extract them:</source>
         <trans-unit id="LayoutSwitch_TT" translate="yes" xml:space="preserve">
           <source>Switch between window layouts</source>
           <target state="translated">在标准布局与分栏布局之间切换</target>
+        </trans-unit>
+        <trans-unit id="Loading" translate="yes" xml:space="preserve">
+          <source>Loading...</source>
+          <target state="new">加载中……</target>
         </trans-unit>
         <trans-unit id="LocateItem_TT" translate="yes" xml:space="preserve">
           <source>Locate item</source>
@@ -3835,8 +3935,8 @@ Choose how to extract them:</source>
           <note from="MultilingualBuild" priority="2">In drives menu</note>
         </trans-unit>
         <trans-unit id="Menu_Refresh" translate="yes" xml:space="preserve">
-          <source>Refresh everything</source>
-          <target state="translated">全部刷新</target>
+          <source>Refresh drives and folders</source>
+          <target state="needs-review-translation">全部刷新</target>
         </trans-unit>
         <trans-unit id="Menu_RegenerateThumbnail" translate="yes" xml:space="preserve">
           <source>Regenerate thumbnail</source>
@@ -4500,10 +4600,6 @@ OneCommander 无法绕过此行为。
           <source>Couldn't load text preview</source>
           <target state="translated">无法加载文本预览</target>
         </trans-unit>
-        <trans-unit id="Preview_Loading" translate="yes" xml:space="preserve">
-          <source>Loading...</source>
-          <target state="translated">正在加载……</target>
-        </trans-unit>
         <trans-unit id="Preview_NextPage_TT" translate="yes" xml:space="preserve">
           <source>Next page</source>
           <target state="translated">下一页</target>
@@ -4556,8 +4652,8 @@ OneCommander 无法绕过此行为。
           <target state="translated">回收站</target>
         </trans-unit>
         <trans-unit id="RefreshContent_TT" translate="yes" xml:space="preserve">
-          <source>Refresh content (this type of folder cannot be auto-refreshed)</source>
-          <target state="translated">刷新内容（此类型文件夹无法自动刷新）</target>
+          <source>Refresh current folder</source>
+          <target state="needs-review-translation">刷新内容（此类型文件夹无法自动刷新）</target>
           <note from="MultilingualBuild" priority="2">Tooltip for refresh button for recycle bin and changes pane</note>
         </trans-unit>
         <trans-unit id="RememberChoice" translate="yes" xml:space="preserve">
@@ -5096,814 +5192,908 @@ Folders are sorted only if total size has been calculated</source>
           <target state="translated">垂直偏移</target>
         </trans-unit>
       </group>
+      <group id="RAPIDRIVE/PROPERTIES/RESOURCESABOUT.RESX" datatype="resx" />
+      <group id="RAPIDRIVE/PROPERTIES/RESOURCESFILEAUTOMATOR.RESX" datatype="resx" />
+      <group id="RAPIDRIVE/PROPERTIES/RESOURCESLICENSING.RESX" datatype="resx" />
+      <group id="RAPIDRIVE/PROPERTIES/RESOURCESSHORTCUTS.RESX" datatype="resx" />
+    </body>
+  </file>
+  <file datatype="xml" source-language="en-US" target-language="zh-Hans" original="RAPIDRIVE/PROPERTIES/RESOURCESABOUT.RESX" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <body>
       <group id="RAPIDRIVE/PROPERTIES/RESOURCESABOUT.RESX" datatype="resx">
         <trans-unit id="ChangesLog" translate="yes" xml:space="preserve">
-          <source>Changes log / release notes</source>
-          <target state="translated">更新日志 / 版本说明</target>
+        <source>Changes log / release notes</source>
+        <target state="translated">更新日志与发布说明</target>
           <note from="MultilingualBuild">We may end up using only one, both shown for now</note>
-        </trans-unit>
+        <note from="resx">We may end up using only one, both shown for now</note>
+      </trans-unit>
         <trans-unit id="CreditsAndContributors" translate="yes" xml:space="preserve">
-          <source>Credits and contributors</source>
-          <target state="translated">致谢与贡献者</target>
-        </trans-unit>
-        <trans-unit id="DLG_DeactivateLicenseConfirmation" translate="yes" xml:space="preserve">
-          <source>Are you sure you want to deactivate license? You will need to enter Pro License key to activate it again</source>
-          <target state="translated">确定要停用授权吗？再次激活需要重新输入专业版授权码</target>
-          <note from="MultilingualBuild">NOT USED</note>
-        </trans-unit>
+        <source>Credits and contributors</source>
+        <target state="translated">致谢与贡献者</target>
+      </trans-unit>
         <trans-unit id="DeactivateLicense" translate="yes" xml:space="preserve">
-          <source>Deactivate license</source>
-          <target state="translated">停用授权</target>
-        </trans-unit>
+        <source>Deactivate license</source>
+        <target state="translated">停用许可证</target>
+      </trans-unit>
+        <trans-unit id="DLG_DeactivateLicenseConfirmation" translate="yes" xml:space="preserve">
+        <source>Are you sure you want to deactivate license? You will need to enter Pro License key to activate it again</source>
+        <target state="translated">您确定要停用 PRO 专业版许可证吗？若要重新激活，需输入许可证密钥。</target>
+          <note from="MultilingualBuild">NOT USED</note>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
         <trans-unit id="EduLicense" translate="yes" xml:space="preserve">
-          <source>Educational institution license</source>
-          <target state="translated">教育机构授权</target>
-        </trans-unit>
+        <source>Educational institution license</source>
+        <target state="translated">教育机构许可证</target>
+      </trans-unit>
         <trans-unit id="Email" translate="yes" xml:space="preserve">
-          <source>Email</source>
-          <target state="translated">电子邮件</target>
-        </trans-unit>
+        <source>Email</source>
+        <target state="translated">Email</target>
+      </trans-unit>
         <trans-unit id="EmailCopiedToClipboard" translate="yes" xml:space="preserve">
-          <source>Email address copied to clipboard</source>
-          <target state="translated">邮箱地址已复制到剪贴板</target>
-        </trans-unit>
+        <source>Email address copied to clipboard</source>
+        <target state="translated">复制 Email 地址到剪贴板</target>
+      </trans-unit>
         <trans-unit id="EnterLicense" translate="yes" xml:space="preserve">
-          <source>Enter license</source>
-          <target state="translated">输入授权码</target>
-        </trans-unit>
+        <source>Enter license</source>
+        <target state="translated">输入许可证</target>
+      </trans-unit>
         <trans-unit id="ExeLocation" translate="yes" xml:space="preserve">
-          <source>Exe location</source>
-          <target state="translated">程序位置</target>
-        </trans-unit>
+        <source>Exe location</source>
+        <target state="translated">程序位置</target>
+      </trans-unit>
         <trans-unit id="Forum" translate="yes" xml:space="preserve">
-          <source>Forum</source>
-          <target state="translated">论坛</target>
-        </trans-unit>
+        <source>Forum</source>
+        <target state="translated">论坛</target>
+      </trans-unit>
         <trans-unit id="FullVersion" translate="yes" xml:space="preserve">
-          <source>Full version - PRO license</source>
-          <target state="translated">完整版 - 专业版授权</target>
+        <source>Full version - PRO license</source>
+        <target state="translated">完整版 - PRO 专业版许可证</target>
           <note from="MultilingualBuild">In about dialog</note>
-        </trans-unit>
+        <note from="resx">In about dialog</note>
+      </trans-unit>
         <trans-unit id="KickstarterBackers" translate="yes" xml:space="preserve">
-          <source>The first version of this program has been funded thanks to these 406 Kickstarter backers (names shown as in the Kickstarter profile):</source>
-          <target state="translated">本程序的第一个版本由以下 406 位 Kickstarter 支持者资助（姓名与 Kickstarter 个人资料一致）：</target>
-        </trans-unit>
+        <source>The first version of this program has been funded thanks to these 406 Kickstarter backers (names shown as in the Kickstarter profile):</source>
+        <target state="translated">本程序的首个版本得到了以下 406 位 Kickstarter 支持者的资助（姓名按 Kickstarter 个人资料中的顺序列出）：</target>
+      </trans-unit>
         <trans-unit id="LicenseAgreement" translate="yes" xml:space="preserve">
-          <source>License Agreement</source>
-          <target state="translated">许可协议</target>
-        </trans-unit>
+        <source>License Agreement</source>
+        <target state="translated">许可协议</target>
+      </trans-unit>
         <trans-unit id="LicensedTo" translate="yes" xml:space="preserve">
-          <source>Licensed to:</source>
-          <target state="translated">授权给：</target>
+        <source>Licensed to:</source>
+        <target state="translated">授权至：</target>
           <note from="MultilingualBuild">Future type of named licenses</note>
-        </trans-unit>
+        <note from="resx">Future type of named licenses</note>
+      </trans-unit>
         <trans-unit id="NonCommercialUse" translate="yes" xml:space="preserve">
-          <source>Non-commercial use</source>
-          <target state="translated">非商业用途</target>
-        </trans-unit>
+        <source>Non-commercial use</source>
+        <target state="translated">非商业用途</target>
+      </trans-unit>
         <trans-unit id="OpensWebBrowser" translate="yes" xml:space="preserve">
-          <source>Opens web browser</source>
-          <target state="translated">将打开浏览器</target>
-        </trans-unit>
+        <source>Opens web browser</source>
+        <target state="translated">打开网页浏览器</target>
+      </trans-unit>
         <trans-unit id="ProLicenseRequired" translate="yes" xml:space="preserve">
-          <source>The Pro license is required for commercial use</source>
-          <target state="translated">商业用途需要专业版授权</target>
-        </trans-unit>
+        <source>The Pro license is required for commercial use</source>
+        <target state="translated">商业用途需要 PRO 专业版许可证</target>
+      </trans-unit>
         <trans-unit id="RateOnMicrosoftStore" translate="yes" xml:space="preserve">
-          <source>Rate on Microsoft Store</source>
-          <target state="translated">在 Microsoft Store 上评分</target>
-        </trans-unit>
+        <source>Rate on Microsoft Store</source>
+        <target state="translated">在 Microsoft Store 上评分</target>
+      </trans-unit>
         <trans-unit id="ReadUserManual" translate="yes" xml:space="preserve">
-          <source>Before contacting support, please read the user manual</source>
-          <target state="translated">联系支持前，请先阅读用户手册</target>
-        </trans-unit>
+        <source>Before contacting support, please read the user manual</source>
+        <target state="translated">在联系支持之前，请先阅读用户手册。</target>
+      </trans-unit>
         <trans-unit id="SearchName" translate="yes" xml:space="preserve">
-          <source>Search name</source>
-          <target state="translated">搜索姓名</target>
+        <source>Search name</source>
+        <target state="translated">搜索姓名</target>
           <note from="MultilingualBuild">Textbox watermark in about dialog</note>
-        </trans-unit>
+        <note from="resx">Textbox watermark in about dialog</note>
+      </trans-unit>
         <trans-unit id="SettingsLocation" translate="yes" xml:space="preserve">
-          <source>Settings location</source>
-          <target state="translated">设置文件位置</target>
-        </trans-unit>
+        <source>Settings location</source>
+        <target state="translated">设置位置</target>
+      </trans-unit>
         <trans-unit id="Shortcuts" translate="yes" xml:space="preserve">
-          <source>Shortcuts</source>
-          <target state="translated">快捷键</target>
-        </trans-unit>
+        <source>Shortcuts</source>
+        <target state="translated">快捷方式</target>
+      </trans-unit>
         <trans-unit id="TabAbout" translate="yes" xml:space="preserve">
-          <source>About</source>
-          <target state="translated">关于</target>
+        <source>About</source>
+        <target state="translated">关于</target>
           <note from="MultilingualBuild">AboutWindow Tab</note>
-        </trans-unit>
+        <note from="resx">AboutWindow Tab</note>
+      </trans-unit>
         <trans-unit id="TabBackers" translate="yes" xml:space="preserve">
-          <source>Backers</source>
-          <target state="translated">支持者</target>
+        <source>Backers</source>
+        <target state="translated">赞助者</target>
           <note from="MultilingualBuild">AboutWindow Tab</note>
-        </trans-unit>
+        <note from="resx">AboutWindow Tab</note>
+      </trans-unit>
         <trans-unit id="TabHelp" translate="yes" xml:space="preserve">
-          <source>Help</source>
-          <target state="translated">帮助</target>
+        <source>Help</source>
+        <target state="translated">帮助</target>
           <note from="MultilingualBuild">AboutWindow Tab</note>
-        </trans-unit>
+        <note from="resx">AboutWindow Tab</note>
+      </trans-unit>
         <trans-unit id="TabLicenses" translate="yes" xml:space="preserve">
-          <source>Licenses</source>
-          <target state="translated">许可</target>
+        <source>Licenses</source>
+        <target state="translated">许可证</target>
           <note from="MultilingualBuild">AboutWindow Tab</note>
-        </trans-unit>
+        <note from="resx">AboutWindow Tab</note>
+      </trans-unit>
         <trans-unit id="TipShortcutEditor" translate="yes" xml:space="preserve">
-          <source>See Shortcuts Editor in Settings 🡢 Advanced</source>
-          <target state="translated">可在 设置 🡢 高级 中打开快捷键编辑器</target>
+        <source>See Shortcuts Editor in Settings 🡢 Advanced</source>
+        <target state="translated">请参阅「设置」🡢「高级」中的快捷方式编辑器</target>
           <note from="MultilingualBuild">Copy this arrow</note>
-        </trans-unit>
+        <note from="resx">Copy this arrow</note>
+      </trans-unit>
         <trans-unit id="TransferLicense" translate="yes" xml:space="preserve">
-          <source>Transfer license from another PC</source>
-          <target state="translated">从其他电脑转移授权</target>
-        </trans-unit>
+        <source>Transfer license from another PC</source>
+        <target state="translated">从另一台计算机转移许可证</target>
+      </trans-unit>
         <trans-unit id="UpgradeToUserBasedLicense" translate="yes" xml:space="preserve">
-          <source>Upgrade to User-based license</source>
-          <target state="translated">升级为用户绑定授权</target>
+        <source>Upgrade to User-based license</source>
+        <target state="translated">升级为基于用户的许可证</target>
           <note from="MultilingualBuild">Shown in about dialog for users with Machine-Based license</note>
-        </trans-unit>
+        <note from="resx">Shown in about dialog for users with Machine-Based license</note>
+      </trans-unit>
         <trans-unit id="UserManual" translate="yes" xml:space="preserve">
-          <source>User Manual</source>
-          <target state="translated">用户手册</target>
-        </trans-unit>
+        <source>User Manual</source>
+        <target state="translated">用户手册</target>
+      </trans-unit>
         <trans-unit id="UsingDlls" translate="yes" xml:space="preserve">
-          <source>OneCommander uses following DLLs (Libraries)</source>
-          <target state="translated">OneCommander 使用以下 DLL（库）</target>
-        </trans-unit>
+        <source>OneCommander uses following DLLs (Libraries)</source>
+        <target state="translated">OneCommander 使用了以下 DLL（动态链接库）</target>
+      </trans-unit>
         <trans-unit id="Website" translate="yes" xml:space="preserve">
-          <source>Website</source>
-          <target state="translated">官方网站</target>
-        </trans-unit>
+        <source>Website</source>
+        <target state="translated">网站</target>
+      </trans-unit>
         <trans-unit id="WindowAbout" translate="yes" xml:space="preserve">
-          <source>About / Help</source>
-          <target state="translated">关于 / 帮助</target>
+        <source>About / Help</source>
+        <target state="translated">关于与帮助</target>
           <note from="MultilingualBuild">About window title</note>
-        </trans-unit>
+        <note from="resx">About window title</note>
+      </trans-unit>
       </group>
+    </body>
+  </file>
+  <file datatype="xml" source-language="en-US" target-language="zh-Hans" original="RAPIDRIVE/PROPERTIES/RESOURCESFILEAUTOMATOR.RESX" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <body>
       <group id="RAPIDRIVE/PROPERTIES/RESOURCESFILEAUTOMATOR.RESX" datatype="resx">
         <trans-unit id="AddRule" translate="yes" xml:space="preserve">
-          <source>Add rule</source>
-          <target state="translated">添加规则</target>
+        <source>Add rule</source>
+        <target state="translated">添加规则</target>
           <note from="MultilingualBuild">FA rule</note>
-        </trans-unit>
+        <note from="resx">FA rule</note>
+      </trans-unit>
         <trans-unit id="AddWatermark" translate="yes" xml:space="preserve">
-          <source>Add watermark</source>
-          <target state="translated">添加水印</target>
+        <source>Add watermark</source>
+        <target state="translated">添加水印</target>
           <note from="MultilingualBuild">FA files list watermark</note>
-        </trans-unit>
+        <note from="resx">FA files list watermark</note>
+      </trans-unit>
         <trans-unit id="Cancel" translate="yes" xml:space="preserve">
-          <source>Cancel</source>
-          <target state="translated">取消</target>
+        <source>Cancel</source>
+        <target state="translated">取消</target>
           <note from="MultilingualBuild">FA button</note>
-        </trans-unit>
+        <note from="resx">FA button</note>
+      </trans-unit>
         <trans-unit id="CaseExtension" translate="yes" xml:space="preserve">
-          <source>Extension letter case</source>
-          <target state="translated">扩展名大小写</target>
-        </trans-unit>
+        <source>Extension letter case</source>
+        <target state="translated">文件扩展名字母大小写形式</target>
+      </trans-unit>
         <trans-unit id="CaseFileName" translate="yes" xml:space="preserve">
-          <source>File name letter case</source>
-          <target state="translated">文件名大小写</target>
-        </trans-unit>
+        <source>File name letter case</source>
+        <target state="translated">文件名字母大小写形式
+</target>
+      </trans-unit>
         <trans-unit id="ChangeColorProfile" translate="yes" xml:space="preserve">
-          <source>Change Color Profile to</source>
-          <target state="translated">更改色彩配置文件为</target>
-        </trans-unit>
+        <source>Change Color Profile to</source>
+        <target state="translated">将颜色配置文件更改为</target>
+      </trans-unit>
         <trans-unit id="ChangeDPI" translate="yes" xml:space="preserve">
-          <source>Change DPI to</source>
-          <target state="translated">更改 DPI 为</target>
-        </trans-unit>
+        <source>Change DPI to</source>
+        <target state="translated">将 DPI 更改为</target>
+      </trans-unit>
         <trans-unit id="ChangeQuality" translate="yes" xml:space="preserve">
-          <source>Change quality</source>
-          <target state="translated">更改画质</target>
-        </trans-unit>
+        <source>Change quality</source>
+        <target state="translated">更改质量</target>
+      </trans-unit>
         <trans-unit id="Clear" translate="yes" xml:space="preserve">
-          <source>Clear</source>
-          <target state="translated">清空</target>
+        <source>Clear</source>
+        <target state="translated">清除</target>
           <note from="MultilingualBuild">FA button</note>
-        </trans-unit>
+        <note from="resx">FA button</note>
+      </trans-unit>
         <trans-unit id="ColumnDestination" translate="yes" xml:space="preserve">
-          <source>Destination</source>
-          <target state="translated">目标位置</target>
+        <source>Destination</source>
+        <target state="translated">目标</target>
           <note from="MultilingualBuild">FA Column</note>
-        </trans-unit>
+        <note from="resx">FA Column</note>
+      </trans-unit>
         <trans-unit id="ColumnErrors_TT" translate="yes" xml:space="preserve">
-          <source>Number of errors. Click to sort.</source>
-          <target state="translated">错误数量。点击可排序。</target>
+        <source>Number of errors. Click to sort.</source>
+        <target state="translated">错误数量。点击排序。</target>
           <note from="MultilingualBuild">FA Column</note>
-        </trans-unit>
+        <note from="resx">FA Column</note>
+      </trans-unit>
         <trans-unit id="ColumnFile" translate="yes" xml:space="preserve">
-          <source>File</source>
-          <target state="translated">文件</target>
+        <source>File</source>
+        <target state="translated">文件</target>
           <note from="MultilingualBuild">FA Column</note>
-        </trans-unit>
+        <note from="resx">FA Column</note>
+      </trans-unit>
         <trans-unit id="ColumnIsNameValid_TT" translate="yes" xml:space="preserve">
-          <source>Name validity</source>
-          <target state="translated">名称是否有效</target>
+        <source>Name validity</source>
+        <target state="translated">名称有效性</target>
           <note from="MultilingualBuild">FA Column</note>
-        </trans-unit>
+        <note from="resx">FA Column</note>
+      </trans-unit>
         <trans-unit id="ColumnNewName" translate="yes" xml:space="preserve">
-          <source>New file name</source>
-          <target state="translated">新文件名</target>
+        <source>New file name</source>
+        <target state="translated">新文件名</target>
           <note from="MultilingualBuild">FA Column</note>
-        </trans-unit>
+        <note from="resx">FA Column</note>
+      </trans-unit>
         <trans-unit id="ColumnOperation" translate="yes" xml:space="preserve">
-          <source>Operation</source>
-          <target state="translated">操作</target>
+        <source>Operation</source>
+        <target state="translated">操作</target>
           <note from="MultilingualBuild">FA Column</note>
-        </trans-unit>
+        <note from="resx">FA Column</note>
+      </trans-unit>
         <trans-unit id="ColumnSource" translate="yes" xml:space="preserve">
-          <source>Source</source>
-          <target state="translated">来源</target>
+        <source>Source</source>
+        <target state="translated">源</target>
           <note from="MultilingualBuild">FA Column</note>
-        </trans-unit>
+        <note from="resx">FA Column</note>
+      </trans-unit>
         <trans-unit id="ColumnStatus" translate="yes" xml:space="preserve">
-          <source>Status</source>
-          <target state="translated">状态</target>
+        <source>Status</source>
+        <target state="translated">状态</target>
           <note from="MultilingualBuild">FA Column</note>
-        </trans-unit>
+        <note from="resx">FA Column</note>
+      </trans-unit>
         <trans-unit id="ConvertHashtag" translate="yes" xml:space="preserve">
-          <source>Convert # into sequential number starting at</source>
-          <target state="translated">将 # 替换为递增序号，起始值</target>
-        </trans-unit>
+        <source>Convert # into sequential number starting at</source>
+        <target state="translated">将 # 转换为序号，起始于</target>
+      </trans-unit>
         <trans-unit id="ConvertHashtag_TT" translate="yes" xml:space="preserve">
-          <source>Tip: To add 4 trailing zeros write #### in rule</source>
-          <target state="translated">提示：在规则中写 #### 可生成带 4 位补零的序号</target>
-        </trans-unit>
-        <trans-unit id="DLG_Busy" translate="yes" xml:space="preserve">
-          <source>Please wait operation to finish before adding new items</source>
-          <target state="translated">请等待当前操作完成后再添加新项目</target>
-        </trans-unit>
+        <source>Tip: To add 4 trailing zeros write #### in rule</source>
+        <target state="translated">提示：要添加 4 个尾随零，请在规则中输入 ####</target>
+      </trans-unit>
         <trans-unit id="DateTimeDay" translate="yes" xml:space="preserve">
-          <source>Day</source>
-          <target state="translated">日</target>
-        </trans-unit>
+        <source>Day</source>
+        <target state="translated">天</target>
+      </trans-unit>
         <trans-unit id="DateTimeHour" translate="yes" xml:space="preserve">
-          <source>Hour</source>
-          <target state="translated">时</target>
-        </trans-unit>
+        <source>Hour</source>
+        <target state="translated">小时</target>
+      </trans-unit>
         <trans-unit id="DateTimeMinute" translate="yes" xml:space="preserve">
-          <source>Minute</source>
-          <target state="translated">分</target>
-        </trans-unit>
+        <source>Minute</source>
+        <target state="translated">分钟</target>
+      </trans-unit>
         <trans-unit id="DateTimeMonth" translate="yes" xml:space="preserve">
-          <source>Month</source>
-          <target state="translated">月</target>
-        </trans-unit>
+        <source>Month</source>
+        <target state="translated">月</target>
+      </trans-unit>
         <trans-unit id="DateTimeYear" translate="yes" xml:space="preserve">
-          <source>Year</source>
-          <target state="translated">年</target>
-        </trans-unit>
+        <source>Year</source>
+        <target state="translated">年</target>
+      </trans-unit>
         <trans-unit id="Description" translate="yes" xml:space="preserve">
-          <source>Description</source>
-          <target state="translated">说明</target>
-        </trans-unit>
+        <source>Description</source>
+        <target state="translated">描述</target>
+      </trans-unit>
         <trans-unit id="DestinationDir" translate="yes" xml:space="preserve">
-          <source>Output folder defined by folder rules</source>
-          <target state="translated">由文件夹规则决定的输出文件夹</target>
+        <source>Output folder defined by folder rules</source>
+        <target state="translated">由文件夹规则定义的输出文件夹</target>
           <note from="MultilingualBuild">FA Tooltip explanation of argument</note>
-        </trans-unit>
+        <note from="resx">FA Tooltip explanation of argument</note>
+      </trans-unit>
         <trans-unit id="DestinationFile" translate="yes" xml:space="preserve">
-          <source>Output filename as result of folder and file rules</source>
-          <target state="translated">由文件夹与文件规则生成的输出文件名</target>
+        <source>Output filename as result of folder and file rules</source>
+        <target state="translated">由文件夹和文件规则定义的输出文件名</target>
           <note from="MultilingualBuild">FA Tooltip explanation of argument</note>
-        </trans-unit>
+        <note from="resx">FA Tooltip explanation of argument</note>
+      </trans-unit>
+        <trans-unit id="DLG_Busy" translate="yes" xml:space="preserve">
+        <source>Please wait operation to finish before adding new items</source>
+        <target state="translated">请等待操作完成后再添加新项目</target>
+      </trans-unit>
         <trans-unit id="FileNamingRules" translate="yes" xml:space="preserve">
-          <source>File naming rules</source>
-          <target state="translated">文件命名规则</target>
+        <source>File naming rules</source>
+        <target state="translated">文件命名规则</target>
           <note from="MultilingualBuild">FA</note>
-        </trans-unit>
+        <note from="resx">FA</note>
+      </trans-unit>
         <trans-unit id="FolderRules" translate="yes" xml:space="preserve">
-          <source>Destination folder rules</source>
-          <target state="translated">目标文件夹规则</target>
+        <source>Destination folder rules</source>
+        <target state="translated">目标文件夹规则</target>
           <note from="MultilingualBuild">FA</note>
-        </trans-unit>
+        <note from="resx">FA</note>
+      </trans-unit>
         <trans-unit id="FolderSameAsSource" translate="yes" xml:space="preserve">
-          <source>Same as source folder</source>
-          <target state="translated">与源文件夹相同</target>
-        </trans-unit>
+        <source>Same as source folder</source>
+        <target state="translated">与源文件夹相同</target>
+      </trans-unit>
         <trans-unit id="ForcedExtension" translate="yes" xml:space="preserve">
-          <source>Forced new file extension</source>
-          <target state="translated">强制使用的扩展名</target>
+        <source>Forced new file extension</source>
+        <target state="translated">强制新文件扩展名</target>
           <note from="MultilingualBuild">FA</note>
-        </trans-unit>
+        <note from="resx">FA</note>
+      </trans-unit>
         <trans-unit id="ForcedExtension_TT" translate="yes" xml:space="preserve">
-          <source>Leave blank to keep the original extension</source>
-          <target state="translated">留空则保留原扩展名</target>
+        <source>Leave blank to keep the original extension</source>
+        <target state="translated">留空以保留原始扩展名</target>
           <note from="MultilingualBuild">FA</note>
-        </trans-unit>
+        <note from="resx">FA</note>
+      </trans-unit>
         <trans-unit id="HeaderNaming" translate="yes" xml:space="preserve">
-          <source>Naming</source>
-          <target state="translated">命名</target>
+        <source>Naming</source>
+        <target state="translated">命名</target>
           <note from="MultilingualBuild">FA control group header</note>
-        </trans-unit>
+        <note from="resx">FA control group header</note>
+      </trans-unit>
         <trans-unit id="HeaderOperation" translate="yes" xml:space="preserve">
-          <source>Operation</source>
-          <target state="translated">操作</target>
-        </trans-unit>
+        <source>Operation</source>
+        <target state="translated">操作</target>
+      </trans-unit>
         <trans-unit id="IgnoreCase" translate="yes" xml:space="preserve">
-          <source>Ignore case</source>
-          <target state="translated">忽略大小写</target>
-        </trans-unit>
+        <source>Ignore case</source>
+        <target state="translated">不区分大小写</target>
+      </trans-unit>
         <trans-unit id="InvalidRegExSyntax" translate="yes" xml:space="preserve">
-          <source>Invalid RegEx syntax</source>
-          <target state="translated">正则表达式语法无效</target>
-        </trans-unit>
+        <source>Invalid RegEx syntax</source>
+        <target state="translated">正则表达式语法无效</target>
+      </trans-unit>
         <trans-unit id="Lowercase" translate="yes" xml:space="preserve">
-          <source>lowercase</source>
-          <target state="translated">小写</target>
-        </trans-unit>
+        <source>lowercase</source>
+        <target state="translated">小写字母</target>
+      </trans-unit>
         <trans-unit id="MSG_FileAlreadyExists" translate="yes" xml:space="preserve">
-          <source>File with this name already exists</source>
-          <target state="translated">已存在同名文件</target>
-        </trans-unit>
+        <source>File with this name already exists</source>
+        <target state="translated">具有此名称的文件已存在</target>
+      </trans-unit>
         <trans-unit id="MSG_FileNameConflict" translate="yes" xml:space="preserve">
-          <source>File name conflict</source>
-          <target state="translated">文件名冲突</target>
+        <source>File name conflict</source>
+        <target state="translated">文件名冲突</target>
           <note from="MultilingualBuild">Another file name exists with this name (for Automator rename)</note>
-        </trans-unit>
+        <note from="resx">Another file name exists with this name (for Automator rename)</note>
+      </trans-unit>
         <trans-unit id="MSG_FileNameConflict2" translate="yes" xml:space="preserve">
-          <source>Another file will get the same name (check file name rules)</source>
-          <target state="translated">有另一个文件会得到相同名称（请检查文件命名规则）</target>
-        </trans-unit>
+        <source>Another file will get the same name (check file name rules)</source>
+        <target state="translated">另一个文件将获得相同的名称（请检查文件名规则）</target>
+      </trans-unit>
         <trans-unit id="MSG_FileNameInvalidCharacters" translate="yes" xml:space="preserve">
-          <source>File contains invalid characters</source>
-          <target state="translated">文件名包含无效字符</target>
-        </trans-unit>
+        <source>File contains invalid characters</source>
+        <target state="translated">文件名包含无效字符</target>
+      </trans-unit>
         <trans-unit id="MSG_FolderNameInvalidCharacters" translate="yes" xml:space="preserve">
-          <source>Folder name contains invalid characters</source>
-          <target state="translated">文件夹名包含无效字符</target>
-        </trans-unit>
+        <source>Folder name contains invalid characters</source>
+        <target state="translated">文件夹名包含无效字符</target>
+      </trans-unit>
         <trans-unit id="MSG_NotImage" translate="yes" xml:space="preserve">
-          <source>Not image</source>
-          <target state="translated">不是图片</target>
-        </trans-unit>
+        <source>Not image</source>
+        <target state="translated">不是图片</target>
+      </trans-unit>
         <trans-unit id="MSG_Processing" translate="yes" xml:space="preserve">
-          <source>Processing...</source>
-          <target state="translated">正在处理……</target>
-        </trans-unit>
-        <trans-unit id="MSG_RunScript" translate="yes" xml:space="preserve">
-          <source>Run script</source>
-          <target state="translated">运行脚本</target>
-        </trans-unit>
+        <source>Processing...</source>
+        <target state="translated">处理中……</target>
+      </trans-unit>
         <trans-unit id="MSG_RunningScript" translate="yes" xml:space="preserve">
-          <source>Running script...</source>
-          <target state="translated">正在运行脚本……</target>
-        </trans-unit>
+        <source>Running script...</source>
+        <target state="translated">运行脚本中……</target>
+      </trans-unit>
+        <trans-unit id="MSG_RunScript" translate="yes" xml:space="preserve">
+        <source>Run script</source>
+        <target state="translated">运行脚本</target>
+      </trans-unit>
         <trans-unit id="MSG_SameName" translate="yes" xml:space="preserve">
-          <source>Same name</source>
-          <target state="translated">同名</target>
-        </trans-unit>
+        <source>Same name</source>
+        <target state="translated">同名</target>
+      </trans-unit>
         <trans-unit id="OperationConvert" translate="yes" xml:space="preserve">
-          <source>Convert to</source>
-          <target state="translated">转换为</target>
+        <source>Convert to</source>
+        <target state="translated">转换为</target>
           <note from="MultilingualBuild">FA operation Convert to JPG</note>
-        </trans-unit>
+        <note from="resx">FA operation Convert to JPG</note>
+      </trans-unit>
         <trans-unit id="OperationRename" translate="yes" xml:space="preserve">
-          <source>Rename</source>
-          <target state="translated">重命名</target>
+        <source>Rename</source>
+        <target state="translated">重命名</target>
           <note from="MultilingualBuild">FA operation rename</note>
-        </trans-unit>
+        <note from="resx">FA operation rename</note>
+      </trans-unit>
         <trans-unit id="OperationRunScript" translate="yes" xml:space="preserve">
-          <source>Run script</source>
-          <target state="translated">运行脚本</target>
+        <source>Run script</source>
+        <target state="translated">运行脚本</target>
           <note from="MultilingualBuild">FA operation Run script operation</note>
-        </trans-unit>
+        <note from="resx">FA operation Run script operation</note>
+      </trans-unit>
         <trans-unit id="ParentName" translate="yes" xml:space="preserve">
-          <source>Parent folder name</source>
-          <target state="translated">上级文件夹名称</target>
+        <source>Parent folder name</source>
+        <target state="translated">父文件夹名称</target>
           <note from="MultilingualBuild">FA Tooltip explanation of argument</note>
-        </trans-unit>
+        <note from="resx">FA Tooltip explanation of argument</note>
+      </trans-unit>
         <trans-unit id="Presets" translate="yes" xml:space="preserve">
-          <source>Presets</source>
-          <target state="translated">预设</target>
-        </trans-unit>
+        <source>Presets</source>
+        <target state="translated">预设</target>
+      </trans-unit>
         <trans-unit id="Preview" translate="yes" xml:space="preserve">
-          <source>Preview</source>
-          <target state="translated">预览</target>
+        <source>Preview</source>
+        <target state="translated">预览</target>
           <note from="MultilingualBuild">FA button</note>
-        </trans-unit>
+        <note from="resx">FA button</note>
+      </trans-unit>
         <trans-unit id="Process" translate="yes" xml:space="preserve">
-          <source>Process</source>
-          <target state="translated">开始处理</target>
+        <source>Process</source>
+        <target state="translated">处理</target>
           <note from="MultilingualBuild">FA button</note>
-        </trans-unit>
+        <note from="resx">FA button</note>
+      </trans-unit>
         <trans-unit id="RegExEndOfString" translate="yes" xml:space="preserve">
-          <source>End of string</source>
-          <target state="translated">字符串结尾</target>
+        <source>End of string</source>
+        <target state="translated">字符串末尾</target>
           <note from="MultilingualBuild">FA - in Regex tooltip</note>
-        </trans-unit>
+        <note from="resx">FA - in Regex tooltip</note>
+      </trans-unit>
         <trans-unit id="RegExMatchNumbers" translate="yes" xml:space="preserve">
-          <source>Match numbers</source>
-          <target state="translated">匹配数字</target>
+        <source>Match numbers</source>
+        <target state="translated">匹配数字</target>
           <note from="MultilingualBuild">FA - in Regex tooltip</note>
-        </trans-unit>
+        <note from="resx">FA - in Regex tooltip</note>
+      </trans-unit>
         <trans-unit id="RegExMatchWord" translate="yes" xml:space="preserve">
-          <source>Match word</source>
-          <target state="translated">匹配单词</target>
+        <source>Match word</source>
+        <target state="translated">匹配英文单词</target>
           <note from="MultilingualBuild">FA - in Regex tooltip</note>
-        </trans-unit>
+        <note from="resx">FA - in Regex tooltip</note>
+      </trans-unit>
         <trans-unit id="RegExReplacePattern" translate="yes" xml:space="preserve">
-          <source>Replace pattern</source>
-          <target state="translated">替换模板</target>
+        <source>Replace pattern</source>
+        <target state="translated">替换模式</target>
           <note from="MultilingualBuild">FA - in Regex tooltip (NOT USED)</note>
-        </trans-unit>
+        <note from="resx">FA - in Regex tooltip (NOT USED)</note>
+      </trans-unit>
         <trans-unit id="RegExStartOfString" translate="yes" xml:space="preserve">
-          <source>Start of string</source>
-          <target state="translated">字符串开头</target>
+        <source>Start of string</source>
+        <target state="translated">字符串开头</target>
           <note from="MultilingualBuild">FA - in Regex tooltip</note>
-        </trans-unit>
+        <note from="resx">FA - in Regex tooltip</note>
+      </trans-unit>
         <trans-unit id="RegExWordToReplace" translate="yes" xml:space="preserve">
-          <source>Word to replace or RegEx pattern</source>
-          <target state="translated">要替换的文字或正则表达式</target>
+        <source>Word to replace or RegEx pattern</source>
+        <target state="translated">替换文字或正则表达式模式</target>
           <note from="MultilingualBuild">FA - in Regex tooltip</note>
-        </trans-unit>
+        <note from="resx">FA - in Regex tooltip</note>
+      </trans-unit>
         <trans-unit id="ReplaceInvalidChars" translate="yes" xml:space="preserve">
-          <source>Replace invalid characters with</source>
-          <target state="translated">将无效字符替换为</target>
+        <source>Replace invalid characters with</source>
+        <target state="translated">将无效字符替换为</target>
           <note from="MultilingualBuild">FA - follows with textbox</note>
-        </trans-unit>
+        <note from="resx">FA - follows with textbox</note>
+      </trans-unit>
         <trans-unit id="Resize" translate="yes" xml:space="preserve">
-          <source>Resize</source>
-          <target state="translated">调整尺寸</target>
-        </trans-unit>
+        <source>Resize</source>
+        <target state="translated">缩放</target>
+      </trans-unit>
         <trans-unit id="ResizeFilter" translate="yes" xml:space="preserve">
-          <source>Resize filter</source>
-          <target state="translated">缩放滤镜</target>
+        <source>Resize filter</source>
+        <target state="translated">缩放筛选器</target>
           <note from="MultilingualBuild">FA; as in image interpolation filter</note>
-        </trans-unit>
+        <note from="resx">FA; as in image interpolation filter</note>
+      </trans-unit>
         <trans-unit id="ResizeInterpolation" translate="yes" xml:space="preserve">
-          <source>Resize interpolation</source>
-          <target state="translated">缩放插值算法</target>
-        </trans-unit>
+        <source>Resize interpolation</source>
+        <target state="translated">缩放插值</target>
+      </trans-unit>
         <trans-unit id="ResizeModeFitWithin" translate="yes" xml:space="preserve">
-          <source>Fit within</source>
-          <target state="translated">限制在范围内</target>
+        <source>Fit within</source>
+        <target state="translated">适应</target>
           <note from="MultilingualBuild">Resizing mode</note>
-        </trans-unit>
+        <note from="resx">Resizing mode</note>
+      </trans-unit>
         <trans-unit id="ResizeModeFixedHeight" translate="yes" xml:space="preserve">
-          <source>Fixed height</source>
-          <target state="translated">固定高度</target>
+        <source>Fixed height</source>
+        <target state="translated">固定高度</target>
           <note from="MultilingualBuild">Resizing mode</note>
-        </trans-unit>
+        <note from="resx">Resizing mode</note>
+      </trans-unit>
         <trans-unit id="ResizeModeFixedWidth" translate="yes" xml:space="preserve">
-          <source>Fixed width</source>
-          <target state="translated">固定宽度</target>
+        <source>Fixed width</source>
+        <target state="translated">固定宽度</target>
           <note from="MultilingualBuild">Resizing mode</note>
-        </trans-unit>
+        <note from="resx">Resizing mode</note>
+      </trans-unit>
         <trans-unit id="ResizeModeMinimumSize" translate="yes" xml:space="preserve">
-          <source>Minimum size</source>
-          <target state="translated">最小尺寸</target>
+        <source>Minimum size</source>
+        <target state="translated">最小尺寸</target>
           <note from="MultilingualBuild">Resizing mode</note>
-        </trans-unit>
+        <note from="resx">Resizing mode</note>
+      </trans-unit>
         <trans-unit id="ResizeMoreOptions" translate="yes" xml:space="preserve">
-          <source>More options</source>
-          <target state="translated">更多选项</target>
+        <source>More options</source>
+        <target state="translated">更多选项</target>
           <note from="MultilingualBuild">Button to revel more resizing options</note>
-        </trans-unit>
+        <note from="resx">Button to revel more resizing options</note>
+      </trans-unit>
         <trans-unit id="ResizeShrinkOnly" translate="yes" xml:space="preserve">
-          <source>Shrink only</source>
-          <target state="translated">仅缩小</target>
+        <source>Shrink only</source>
+        <target state="translated">仅缩小</target>
           <note from="MultilingualBuild">Checkbox to only make images smaller</note>
-        </trans-unit>
+        <note from="resx">Checkbox to only make images smaller</note>
+      </trans-unit>
         <trans-unit id="Result_Done" translate="yes" xml:space="preserve">
-          <source>Done</source>
-          <target state="translated">完成</target>
+        <source>Done</source>
+        <target state="translated">完成</target>
           <note from="MultilingualBuild">Status or operation that is finished</note>
-        </trans-unit>
+        <note from="resx">Status or operation that is finished</note>
+      </trans-unit>
         <trans-unit id="Result_OperationError" translate="yes" xml:space="preserve">
-          <source>Error performing operation</source>
-          <target state="translated">操作出错</target>
+        <source>Error performing operation</source>
+        <target state="translated">执行操作时出错</target>
           <note from="MultilingualBuild">Status or operation</note>
-        </trans-unit>
+        <note from="resx">Status or operation</note>
+      </trans-unit>
         <trans-unit id="Result_TaskCancelled" translate="yes" xml:space="preserve">
-          <source>Task cancelled</source>
-          <target state="translated">任务已取消</target>
+        <source>Task cancelled</source>
+        <target state="translated">任务已取消</target>
           <note from="MultilingualBuild">Status or operation</note>
-        </trans-unit>
+        <note from="resx">Status or operation</note>
+      </trans-unit>
         <trans-unit id="Rotate" translate="yes" xml:space="preserve">
-          <source>Rotate</source>
-          <target state="translated">旋转</target>
-        </trans-unit>
+        <source>Rotate</source>
+        <target state="translated">旋转</target>
+      </trans-unit>
         <trans-unit id="RuleReplace" translate="yes" xml:space="preserve">
-          <source>Replace</source>
-          <target state="translated">替换</target>
+        <source>Replace</source>
+        <target state="translated">替换</target>
           <note from="MultilingualBuild">FA rule type</note>
-        </trans-unit>
+        <note from="resx">FA rule type</note>
+      </trans-unit>
         <trans-unit id="RuleTypeDocument" translate="yes" xml:space="preserve">
-          <source>Document</source>
-          <target state="translated">文档</target>
+        <source>Document</source>
+        <target state="translated">文档</target>
           <note from="MultilingualBuild">FA rule type</note>
-        </trans-unit>
+        <note from="resx">FA rule type</note>
+      </trans-unit>
         <trans-unit id="RuleTypeImage" translate="yes" xml:space="preserve">
-          <source>Image</source>
-          <target state="translated">图片</target>
+        <source>Image</source>
+        <target state="translated">图片</target>
           <note from="MultilingualBuild">FA rule type</note>
-        </trans-unit>
+        <note from="resx">FA rule type</note>
+      </trans-unit>
         <trans-unit id="RuleTypeSimple" translate="yes" xml:space="preserve">
-          <source>Simple</source>
-          <target state="translated">简单</target>
+        <source>Simple</source>
+        <target state="translated">简单</target>
           <note from="MultilingualBuild">FA rule type</note>
-        </trans-unit>
+        <note from="resx">FA rule type</note>
+      </trans-unit>
         <trans-unit id="RuleTypeVideo" translate="yes" xml:space="preserve">
-          <source>Video</source>
-          <target state="translated">视频</target>
+        <source>Video</source>
+        <target state="translated">视频</target>
           <note from="MultilingualBuild">FA rule type</note>
-        </trans-unit>
+        <note from="resx">FA rule type</note>
+      </trans-unit>
         <trans-unit id="ScriptOptions" translate="yes" xml:space="preserve">
-          <source>Script Options</source>
-          <target state="translated">脚本选项</target>
-        </trans-unit>
+        <source>Script Options</source>
+        <target state="translated">脚本选项</target>
+      </trans-unit>
         <trans-unit id="ScriptShowInStatus" translate="yes" xml:space="preserve">
-          <source>Show shell output in Status area (otherwise CMD window will open)</source>
-          <target state="translated">在状态栏显示命令行输出（否则会弹出 CMD 窗口）</target>
+        <source>Show shell output in Status area (otherwise CMD window will open)</source>
+        <target state="translated">在状态区域显示 shell 输出（否则将打开 CMD 窗口）</target>
           <note from="MultilingualBuild">Checkbox text</note>
-        </trans-unit>
+        <note from="resx">Checkbox text</note>
+      </trans-unit>
         <trans-unit id="ScriptShowInStatus_TT" translate="yes" xml:space="preserve">
-          <source>Uncheck if you want it to be cancelable. Press Ctrl+C in CMD window to cancel operation</source>
-          <target state="translated">若希望可中途取消，请取消勾选；此时可在 CMD 窗口中按 Ctrl+C 取消操作</target>
+        <source>Uncheck if you want it to be cancelable. Press Ctrl+C in CMD window to cancel operation</source>
+        <target state="translated">若您希望它可以被中断，请取消选中。 在 CMD 窗口按 Ctrl + C 以中断操作</target>
           <note from="MultilingualBuild">Checkbox text tooltip</note>
-        </trans-unit>
+        <note from="resx">Checkbox text tooltip</note>
+      </trans-unit>
         <trans-unit id="ShowSourceAndDestColumns" translate="yes" xml:space="preserve">
-          <source>Show Source and Destination columns in the files list</source>
-          <target state="translated">在文件列表中显示来源和目标位置列</target>
+        <source>Show Source and Destination columns in the files list</source>
+        <target state="translated">在文件列表中显示源和目标列</target>
           <note from="MultilingualBuild">Checkbox text</note>
-        </trans-unit>
+        <note from="resx">Checkbox text</note>
+      </trans-unit>
         <trans-unit id="SourceDir" translate="yes" xml:space="preserve">
-          <source>Source folder of the file</source>
-          <target state="translated">文件所在的源文件夹</target>
+        <source>Source folder of the file</source>
+        <target state="translated">文件的源文件夹</target>
           <note from="MultilingualBuild">FA Tooltip explanation of argument</note>
-        </trans-unit>
+        <note from="resx">FA Tooltip explanation of argument</note>
+      </trans-unit>
         <trans-unit id="SourceFile" translate="yes" xml:space="preserve">
-          <source>Full path to file</source>
-          <target state="translated">文件的完整路径</target>
+        <source>Full path to file</source>
+        <target state="translated">文件的完整路径</target>
           <note from="MultilingualBuild">FA Tooltip explanation of argument</note>
-        </trans-unit>
+        <note from="resx">FA Tooltip explanation of argument</note>
+      </trans-unit>
         <trans-unit id="TT_Example" translate="yes" xml:space="preserve">
-          <source>Example</source>
-          <target state="translated">示例</target>
+        <source>Example</source>
+        <target state="translated">示例</target>
           <note from="MultilingualBuild">Tooltip as in Example: File Name</note>
-        </trans-unit>
+        <note from="resx">Tooltip as in Example: File Name</note>
+      </trans-unit>
         <trans-unit id="TT_ExampleOutput" translate="yes" xml:space="preserve">
-          <source>Out</source>
-          <target state="translated">输出</target>
+        <source>Out</source>
+        <target state="translated">输出</target>
           <note from="MultilingualBuild">Tooltip as in Out: File Name</note>
-        </trans-unit>
+        <note from="resx">Tooltip as in Out: File Name</note>
+      </trans-unit>
         <trans-unit id="TT_OriginalFilename" translate="yes" xml:space="preserve">
-          <source>Original filename</source>
-          <target state="translated">原始文件名</target>
-        </trans-unit>
+        <source>Original filename</source>
+        <target state="translated">原始文件名</target>
+      </trans-unit>
         <trans-unit id="TT_PreviousRuleOutput" translate="yes" xml:space="preserve">
-          <source>Output from previous rule</source>
-          <target state="translated">上一条规则的输出</target>
-        </trans-unit>
+        <source>Output from previous rule</source>
+        <target state="translated">上一条规则的输出</target>
+      </trans-unit>
         <trans-unit id="TT_SequentialNumber" translate="yes" xml:space="preserve">
-          <source>Seqential number</source>
-          <target state="translated">序号</target>
-        </trans-unit>
+        <source>Seqential number</source>
+        <target state="translated">序号</target>
+      </trans-unit>
         <trans-unit id="Unchanged" translate="yes" xml:space="preserve">
-          <source>Unchanged</source>
-          <target state="translated">保持不变</target>
+        <source>Unchanged</source>
+        <target state="translated">未改变</target>
           <note from="MultilingualBuild">Option in dropdown</note>
-        </trans-unit>
+        <note from="resx">Option in dropdown</note>
+      </trans-unit>
         <trans-unit id="Uppercase" translate="yes" xml:space="preserve">
-          <source>UPPERCASE</source>
-          <target state="translated">大写</target>
-        </trans-unit>
+        <source>UPPERCASE</source>
+        <target state="translated">大写字母</target>
+      </trans-unit>
         <trans-unit id="Watermark_DragFilesHereOrPaste" translate="yes" xml:space="preserve">
-          <source>Drag files here or paste with Ctrl+V</source>
-          <target state="translated">将文件拖到这里，或按 Ctrl+V 粘贴</target>
-        </trans-unit>
+        <source>Drag files here or paste with Ctrl+V</source>
+        <target state="translated">将文件拖到此处或使用 Ctrl + V 粘贴</target>
+      </trans-unit>
       </group>
+    </body>
+  </file>
+  <file datatype="xml" source-language="en-US" target-language="zh-Hans" original="RAPIDRIVE/PROPERTIES/RESOURCESLICENSING.RESX" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <body>
       <group id="RAPIDRIVE/PROPERTIES/RESOURCESLICENSING.RESX" datatype="resx">
         <trans-unit id="AlreadyPurchased" translate="yes" xml:space="preserve">
-          <source>Already purchased?</source>
-          <target state="translated">已经购买？</target>
-        </trans-unit>
+        <source>Already purchased?</source>
+        <target state="translated">已经购买了吗？</target>
+      </trans-unit>
         <trans-unit id="AnonymizedHardwareID" translate="yes" xml:space="preserve">
-          <source>Machine ID:</source>
-          <target state="translated">机器 ID：</target>
-        </trans-unit>
+        <source>Machine ID:</source>
+        <target state="translated">机器标识：</target>
+      </trans-unit>
         <trans-unit id="AnonymizedHardwareIDCopy" translate="yes" xml:space="preserve">
-          <source>Click to copy Hardware ID to clipboard and open OneCommander.com</source>
-          <target state="translated">点击可复制硬件 ID 并打开 OneCommander.com</target>
+        <source>Click to copy Hardware ID to clipboard and open OneCommander.com</source>
+        <target state="translated">单击以将硬件标识复制到剪贴板并打开 OneCommander.com</target>
           <note from="MultilingualBuild">NOT USED</note>
-        </trans-unit>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
         <trans-unit id="AnonymizedHardwareIDGenerating" translate="yes" xml:space="preserve">
-          <source>Generating Anonymized Machine ID... </source>
-          <target state="translated">正在生成匿名机器 ID……</target>
-        </trans-unit>
+        <source>Generating Anonymized Machine ID... </source>
+        <target state="translated">正在生成匿名计算机标识……</target>
+      </trans-unit>
         <trans-unit id="DLG_LicenseCodeWrong" translate="yes" xml:space="preserve">
-          <source>The entered license key doesn't match this Machine ID. If you have purchased Pro license for another machine and would like to move it to this one, reply to the original purchase confirmation email and include the Machine ID from above.</source>
-          <target state="translated">输入的授权码与本机机器 ID 不匹配。如果您为另一台电脑购买了专业版授权并希望迁移到本机，请回复购买确认邮件，并附上上方的机器 ID。</target>
-        </trans-unit>
+        <source>The entered license key doesn't match this Machine ID. If you have purchased Pro license for another machine and would like to move it to this one, reply to the original purchase confirmation email and include the Machine ID from above.</source>
+        <target state="translated">输入的许可证密钥与此计算机标识不匹配。若您为另一台计算机购买了 PRO 专业版许可证，并希望将其转移到这台计算机上，请回复原始购买确认电子邮件，并附上上述计算机标识。</target>
+      </trans-unit>
         <trans-unit id="DLG_ThankYou" translate="yes" xml:space="preserve">
-          <source>Thank you for the purchase and supporting program development. Please restart the program to enable all features</source>
-          <target state="translated">感谢购买并支持本程序的开发。请重启程序以启用全部功能</target>
-        </trans-unit>
+        <source>Thank you for the purchase and supporting program development. Please restart the program to enable all features</source>
+        <target state="translated">感谢您购买并支持程序开发。 请重启程序以启用所有功能</target>
+      </trans-unit>
         <trans-unit id="GetMSI" translate="yes" xml:space="preserve">
-          <source>Get Pro license without Microsoft account</source>
-          <target state="translated">不使用 Microsoft 账户获取专业版授权</target>
-        </trans-unit>
+        <source>Get Pro license without Microsoft account</source>
+        <target state="translated">无需微软账户即可获取 PRO 专业版许可证</target>
+      </trans-unit>
         <trans-unit id="GetOnMicrosoftStore" translate="yes" xml:space="preserve">
-          <source>Get it on Microsoft Store</source>
-          <target state="translated">在 Microsoft Store 中获取</target>
-        </trans-unit>
+        <source>Get it on Microsoft Store</source>
+        <target state="translated">在 Microsoft Store 中获取</target>
+      </trans-unit>
         <trans-unit id="LicenseCode" translate="yes" xml:space="preserve">
-          <source>License key:</source>
-          <target state="translated">授权码：</target>
-        </trans-unit>
+        <source>License key:</source>
+        <target state="translated">许可证密钥：</target>
+      </trans-unit>
         <trans-unit id="LicenseCodeWrong" translate="yes" xml:space="preserve">
-          <source>Wrong license length</source>
-          <target state="translated">授权码长度不正确</target>
-        </trans-unit>
+        <source>Wrong license length</source>
+        <target state="translated">错误的许可证长度</target>
+      </trans-unit>
         <trans-unit id="LicenseSiteOpenError" translate="yes" xml:space="preserve">
-          <source>Couldn't open website. Open manually in web browser</source>
-          <target state="translated">无法打开网站。请在浏览器中手动打开</target>
-        </trans-unit>
+        <source>Couldn't open website. Open manually in web browser</source>
+        <target state="translated">无法打开网站。 请在网页浏览器中手动打开</target>
+      </trans-unit>
         <trans-unit id="LicenseSiteOpenError2" translate="yes" xml:space="preserve">
-          <source>Windows refused to open default web browser to https://onecommander.com/license.html. Please open web browser manually and paste the Machine ID (it is already copied on the clipboard and ready to paste)</source>
-          <target state="translated">Windows 拒绝打开默认浏览器访问 https://onecommander.com/license.html。请手动打开浏览器并粘贴机器 ID（已复制到剪贴板，可直接粘贴）</target>
-        </trans-unit>
+        <source>Windows refused to open default web browser to https://onecommander.com/license.html. Please open web browser manually and paste the Machine ID (it is already copied on the clipboard and ready to paste)</source>
+        <target state="translated">Windows 拒绝为 https://onecommander.com/license.html 打开默认浏览器。请手动打开浏览器并粘贴计算机标识（已复制到剪贴板上，可以直接粘贴）</target>
+      </trans-unit>
         <trans-unit id="MoreOptions" translate="yes" xml:space="preserve">
-          <source>More options</source>
-          <target state="translated">更多选项</target>
-        </trans-unit>
+        <source>More options</source>
+        <target state="translated">更多选项</target>
+      </trans-unit>
         <trans-unit id="NetworkError" translate="yes" xml:space="preserve">
-          <source>Network error</source>
-          <target state="translated">网络错误</target>
-        </trans-unit>
+        <source>Network error</source>
+        <target state="translated">网络错误</target>
+      </trans-unit>
         <trans-unit id="PortableLicenseInfo" translate="yes" xml:space="preserve">
-          <source>The license is valid for this computer only</source>
-          <target state="translated">授权仅对这台电脑有效</target>
+        <source>The license is valid for this computer only</source>
+        <target state="translated">许可证仅对此计算机有效</target>
           <note from="MultilingualBuild">NOT USED</note>
-        </trans-unit>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
         <trans-unit id="ProLicenseInfo" translate="yes" xml:space="preserve">
-          <source>OneCommander is free for HOME use with a limited features set.
+        <source>OneCommander is free for HOME use with a limited features set.
 
 For commercial use, the PRO license is required, regardless if the user needs these additional features (labeled with PRO in Settings).</source>
-          <target state="translated">OneCommander 供家庭使用免费，但功能有所限制。
+        <target state="needs-review-translation">OneCommander 可供个人家庭使用，但有功能限制。
 
-用于商业用途时必须购买专业版（PRO）授权，无论是否需要设置中标注 PRO 的附加功能。</target>
-        </trans-unit>
+对于商业用途，无论用户是否需要这些额外的功能（在设置中标有 PRO），都需要购买 PRO 专业版许可证。</target>
+      </trans-unit>
         <trans-unit id="PurchaseOnWebsite" translate="yes" xml:space="preserve">
-          <source>Purchase on OneCommander.com</source>
-          <target state="translated">在 OneCommander.com 购买</target>
-        </trans-unit>
+        <source>Purchase on OneCommander.com</source>
+        <target state="translated">请在 OneCommander.com 上购买</target>
+      </trans-unit>
         <trans-unit id="PurchaseStepsPart1" translate="yes" xml:space="preserve">
-          <source>1. Using the above button open the purchase page and paste the Hardware ID (it should already be on clipboard) and enter your email
+        <source>1. Using the above button open the purchase page and paste the Hardware ID (it should already be on clipboard) and enter your email
 2. After completing the purchase, you should receive an automatic email with activation code (check spam also)
 3. Paste the license from the email into the field below</source>
-          <target state="translated">1. 使用上方按钮打开购买页，粘贴硬件 ID（应已在剪贴板中）并填写邮箱
-2. 完成购买后，您会收到一封包含激活码的自动邮件（请同时检查垃圾邮件）
-3. 将邮件中的授权码粘贴到下方输入框</target>
+        <target state="needs-review-translation">1. 使用上方按钮打开购买页面，粘贴硬件标识（它应该已在剪贴板上）并输入您的 Email
+2. 完成购买后，您应该会收到一封自动发送的包含激活码的电子邮件（也请检查垃圾邮件）
+3. 将电子邮件中的许可证密钥粘贴到下方文本框中</target>
           <note from="MultilingualBuild">NOT USED</note>
-        </trans-unit>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
         <trans-unit id="PurchaseStepsPart2" translate="yes" xml:space="preserve">
-          <source>4. Restart program to activate all features</source>
-          <target state="translated">4. 重启程序以激活全部功能</target>
+        <source>4. Restart program to activate all features</source>
+        <target state="translated">4. 重启程序以激活所有功能</target>
           <note from="MultilingualBuild">NOT USED</note>
-        </trans-unit>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
         <trans-unit id="StoreErrorChecking" translate="yes" xml:space="preserve">
-          <source>Error checking Microsoft Store</source>
-          <target state="translated">检查 Microsoft Store 时出错</target>
-        </trans-unit>
+        <source>Error checking Microsoft Store</source>
+        <target state="translated">检查 Microsoft Store 时出错</target>
+      </trans-unit>
         <trans-unit id="StoreLicenseInfo" translate="yes" xml:space="preserve">
-          <source>Before making a purchase, please make sure you are signed into Microsoft Store with an account that you'd like to associate with this purchase, so you can reinstall it in the future and on additional computers with the same account.
+        <source>Before making a purchase, please make sure you are signed into Microsoft Store with an account that you'd like to associate with this purchase, so you can reinstall it in the future and on additional computers with the same account.
 
 The license will be valid for up to 10 computers used with the same Microsoft Account (as defined in Microsoft Store policy)</source>
-          <target state="translated">购买前，请确认已使用希望与该次购买绑定的账户登录 Microsoft Store，以便日后重装或在其他电脑上用同一账户恢复。
+        <target state="needs-review-translation">在进行购买之前，请确保您已使用要与此次购买关联的帐户登录 Microsoft Store，以便您可以在将来使用相同帐户在其他计算机上重新安装它。
 
-根据 Microsoft Store 政策，该授权最多可在 10 台使用同一 Microsoft 账户的电脑上生效。</target>
-        </trans-unit>
+许可证将对最多 10 台使用同一微软帐户的计算机有效（一如 Microsoft Store 协议中所定义）</target>
+      </trans-unit>
         <trans-unit id="StoreLicenseRequired" translate="yes" xml:space="preserve">
-          <source>Pro license is required to use in a commercial setting.[NEWLINE]Please test it for a couple of days but if you find the program useful please purchase the license from the Microsoft Store (through About dialog)</source>
-          <target state="translated">在商业环境中使用需要专业版授权。[NEWLINE]建议先试用几天；如果觉得程序好用，请通过「关于」对话框在 Microsoft Store 中购买授权</target>
-        </trans-unit>
+        <source>Pro license is required to use in a commercial setting.[NEWLINE]Please test it for a couple of days but if you find the program useful please purchase the license from the Microsoft Store (through About dialog)</source>
+        <target state="translated">在商业环境中使用需要 PRO 专业版许可证。[NEWLINE]您可以先试用几天，如果觉得本软件对您有帮助，可以从 Microsoft Store 购买许可证（通过「关于」对话框）</target>
+      </trans-unit>
         <trans-unit id="StoreNoValidLicenseFound" translate="yes" xml:space="preserve">
-          <source>Couldn't find a valid license with the current Microsoft account. Please check your email for the original purchase receipt and then click the button below to log into the same account that was used to purchase the license.</source>
-          <target state="translated">当前 Microsoft 账户下未找到有效授权。请先在邮箱中查找原始购买凭证，然后点击下方按钮登录购买时使用的账户。</target>
-        </trans-unit>
+        <source>Couldn't find a valid license with the current Microsoft account. Please check your email for the original purchase receipt and then click the button below to log into the same account that was used to purchase the license.</source>
+        <target state="translated">找不到与当前微软帐户匹配的有效许可证。 请检查您的电子邮件以获取原始购买收据，然后单击下面的按钮登录到用于购买许可证的同一帐户。</target>
+      </trans-unit>
         <trans-unit id="StoreOpen" translate="yes" xml:space="preserve">
-          <source>Connect to Microsoft Store</source>
-          <target state="translated">连接 Microsoft Store</target>
-        </trans-unit>
+        <source>Connect to Microsoft Store</source>
+        <target state="translated">连接到 Microsoft Store</target>
+      </trans-unit>
         <trans-unit id="StorePleaseWait" translate="yes" xml:space="preserve">
-          <source>Please wait for the Microsoft Store...</source>
-          <target state="translated">正在等待 Microsoft Store……</target>
-        </trans-unit>
+        <source>Please wait for the Microsoft Store...</source>
+        <target state="translated">请等待 Microsoft Store……</target>
+      </trans-unit>
         <trans-unit id="StorePurchaseVerified" translate="yes" xml:space="preserve">
-          <source>Existing purchase verified. Please restart program to unlock all features.</source>
-          <target state="translated">已确认现有购买。请重启程序以解锁全部功能。</target>
-        </trans-unit>
+        <source>Existing purchase verified. Please restart program to unlock all features.</source>
+        <target state="translated">现有购买已验证成功。 请重启程序以解锁所有功能。</target>
+      </trans-unit>
         <trans-unit id="StoreStatusPurchaseNotComplete" translate="yes" xml:space="preserve">
-          <source>The purchase did not complete. You can complete the purchase anytime Microsoft Store is available.</source>
-          <target state="translated">购买尚未完成。您可以在 Microsoft Store 可用时随时完成购买。</target>
-        </trans-unit>
+        <source>The purchase did not complete. You can complete the purchase anytime Microsoft Store is available.</source>
+        <target state="translated">本次购买未完成。 您随时可在 Microsoft Store 可用时完成购买。</target>
+      </trans-unit>
         <trans-unit id="TransferLicenseNotice" translate="yes" xml:space="preserve">
-          <source>Machine-based licenses are being discontinued. If your license was purchased less than [BOLD]1 year ago[/BOLD], you can transfer it by replying to the licensing email with Machine ID shown below. [NEWLINE]For a permanent option, upgrade to a lifetime user-based license by covering the price difference. Contact support or use the link "{0}" in the "About" dialog of the licensed machine to upgrade.</source>
-          <target state="translated">机器绑定授权即将停止提供。若授权购买未满 [BOLD]1 年[/BOLD]，可回复授权邮件并附上下方机器 ID 进行迁移。[NEWLINE]如需长期方案，可补差价升级为终身用户绑定授权。请联系支持，或在已授权电脑的「关于」对话框中使用链接「{0}」进行升级。</target>
-        </trans-unit>
+        <source>Machine-based licenses are being discontinued. If your license was purchased less than [BOLD]1 year ago[/BOLD], you can transfer it by replying to the licensing email with Machine ID shown below. [NEWLINE]For a permanent option, upgrade to a lifetime user-based license by covering the price difference. Contact support or use the link "{0}" in the "About" dialog of the licensed machine to upgrade.</source>
+        <target state="translated">基于计算机的许可证将停止使用。如果您的许可证购买时间不足[BOLD] 1 年[/BOLD]，可通过回复许可邮件并提供下方的计算机标识来进行转换。[NEWLINE]如需永久使用，请通过支付差价将许可证升级为终身用户许可证。请联系支持人员，或在已获得许可计算机的「关于」对话框中的「{0}」链接进行升级。</target>
+      </trans-unit>
         <trans-unit id="VolumeLicenseInfo" translate="yes" xml:space="preserve">
-          <source>Volume licenses (10+) available if purchased for domain:</source>
-          <target state="translated">按域购买时可提供批量授权（10 套以上）：</target>
+        <source>Volume licenses (10+) available if purchased for domain:</source>
+        <target state="translated">如果为域购买，则可获得批量许可证（10+）：</target>
           <note from="MultilingualBuild">NOT USED</note>
-        </trans-unit>
+        <note from="resx">NOT USED</note>
+      </trans-unit>
       </group>
+    </body>
+  </file>
+  <file datatype="xml" source-language="en-US" target-language="zh-Hans" original="RAPIDRIVE/PROPERTIES/RESOURCESSHORTCUTS.RESX" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <body>
       <group id="RAPIDRIVE/PROPERTIES/RESOURCESSHORTCUTS.RESX" datatype="resx">
         <trans-unit id="CloseTab" translate="yes" xml:space="preserve">
-          <source>Close current tab</source>
-          <target state="translated">关闭当前标签页</target>
-        </trans-unit>
+        <source>Close current tab</source>
+        <target state="translated">关闭当前选项卡</target>
+      </trans-unit>
         <trans-unit id="CopyFolderPath" translate="yes" xml:space="preserve">
-          <source>Copy full path of the currently opened folder to Windows Clipboard</source>
-          <target state="translated">将当前打开的文件夹完整路径复制到 Windows 剪贴板</target>
-        </trans-unit>
+        <source>Copy full path of the currently opened folder to Windows Clipboard</source>
+        <target state="translated">将当前打开的文件夹的完整路径复制到 Windows 剪贴板</target>
+      </trans-unit>
         <trans-unit id="DLG_ShortcutsSaved" translate="yes" xml:space="preserve">
-          <source>Shortcuts saved in {0}.</source>
-          <target state="translated">快捷键已保存到 {0}。</target>
-        </trans-unit>
+        <source>Shortcuts saved in {0}.</source>
+        <target state="translated">保存在 {0} 中的快捷方式。</target>
+      </trans-unit>
         <trans-unit id="DLG_ShortcutsSavingFailed" translate="yes" xml:space="preserve">
-          <source>Not saved. [NEWLINE]Conflicting shortcuts detected. [NEWLINE]Fix all conflicts (see 'Conflict with' column) and then try saving again.</source>
-          <target state="translated">未保存。[NEWLINE]检测到快捷键冲突。[NEWLINE]请先解决所有冲突（见「冲突对象」列），然后再次尝试保存。</target>
-        </trans-unit>
+        <source>Not saved. [NEWLINE]Conflicting shortcuts detected. [NEWLINE]Fix all conflicts (see 'Conflict with' column) and then try saving again.</source>
+        <target state="translated">未保存。[NEWLINE]检测到冲突的快捷方式。[NEWLINE]修复所有冲突（请参阅「发生冲突」列），再尝试保存。</target>
+      </trans-unit>
         <trans-unit id="DLG_YN_SaveShortcuts" translate="yes" xml:space="preserve">
-          <source>Save and enable custom shortcuts?</source>
-          <target state="translated">是否保存并启用自定义快捷键？</target>
-        </trans-unit>
+        <source>Save and enable custom shortcuts?</source>
+        <target state="translated">保存并启用自定义快捷方式？</target>
+      </trans-unit>
         <trans-unit id="Duplicate" translate="yes" xml:space="preserve">
-          <source>Duplicate file</source>
-          <target state="translated">复制文件</target>
-        </trans-unit>
+        <source>Duplicate file</source>
+        <target state="translated">重复文件</target>
+      </trans-unit>
         <trans-unit id="FileProperties" translate="yes" xml:space="preserve">
-          <source>Open Windows file info/properties dialog</source>
-          <target state="translated">打开 Windows 文件信息/属性对话框</target>
-        </trans-unit>
+        <source>Open Windows file info/properties dialog</source>
+        <target state="translated">打开 Windows 文件信息与属性对话框</target>
+      </trans-unit>
         <trans-unit id="FocusOtherBrowser" translate="yes" xml:space="preserve">
-          <source>Switch focus between browsers</source>
-          <target state="translated">在浏览面板之间切换焦点</target>
-        </trans-unit>
+        <source>Switch focus between browsers</source>
+        <target state="translated">在浏览窗口之间切换焦点</target>
+      </trans-unit>
         <trans-unit id="MoveWindowToCenter" translate="yes" xml:space="preserve">
-          <source>Move window to center of screen</source>
-          <target state="translated">将窗口移到屏幕中央</target>
-        </trans-unit>
+        <source>Move window to center of screen</source>
+        <target state="translated">将窗口移动到屏幕中心</target>
+      </trans-unit>
         <trans-unit id="NewTabFromClipboard" translate="yes" xml:space="preserve">
-          <source>Create New Tab from a Clipboard path</source>
-          <target state="translated">用剪贴板中的路径新建标签页</target>
-        </trans-unit>
+        <source>Create New Tab from a Clipboard path</source>
+        <target state="translated">从剪贴板中创建新选项卡</target>
+      </trans-unit>
         <trans-unit id="OpenCMD" translate="yes" xml:space="preserve">
-          <source>Open default command line shell</source>
-          <target state="translated">打开默认命令行</target>
-        </trans-unit>
+        <source>Open default command line shell</source>
+        <target state="translated">打开默认命令行 shell</target>
+      </trans-unit>
         <trans-unit id="OpenCMDElevated" translate="yes" xml:space="preserve">
-          <source>Open default command line shell elevated</source>
-          <target state="translated">以管理员身份打开默认命令行</target>
-        </trans-unit>
+        <source>Open default command line shell elevated</source>
+        <target state="translated">以管理员权限打开默认命令行 shell</target>
+      </trans-unit>
         <trans-unit id="OpenContextMenu" translate="yes" xml:space="preserve">
-          <source>Open shell context menu</source>
-          <target state="translated">打开系统右键菜单</target>
-        </trans-unit>
+        <source>Open shell context menu</source>
+        <target state="translated">打开 shell 上下文菜单</target>
+      </trans-unit>
         <trans-unit id="PreviewCommand" translate="yes" xml:space="preserve">
-          <source>Preview file in a separate window</source>
-          <target state="translated">在独立窗口中预览文件</target>
-        </trans-unit>
+        <source>Preview file in a separate window</source>
+        <target state="translated">在单独窗口中预览文件</target>
+      </trans-unit>
         <trans-unit id="QuickTag" translate="yes" xml:space="preserve">
-          <source>Quick tag/untag selection</source>
-          <target state="translated">快速标记/取消标记选中项</target>
-        </trans-unit>
+        <source>Quick tag/untag selection</source>
+        <target state="translated">快速标记或取消选择</target>
+      </trans-unit>
         <trans-unit id="Search" translate="yes" xml:space="preserve">
-          <source>Open search window</source>
-          <target state="translated">打开搜索窗口</target>
-        </trans-unit>
+        <source>Open search window</source>
+        <target state="translated">打开搜索窗口</target>
+      </trans-unit>
         <trans-unit id="ShortcutsEditorTips" translate="yes" xml:space="preserve">
-          <source>Keys labeled with OEM are keyboard/language specific</source>
-          <target state="translated">标注为 OEM 的按键因键盘和语言而异</target>
-        </trans-unit>
+        <source>Keys labeled with OEM are keyboard/language specific</source>
+        <target state="translated">标有 OEM 的键是键盘或语言特定的</target>
+      </trans-unit>
         <trans-unit id="Tag" translate="yes" xml:space="preserve">
-          <source>Tag selected items</source>
-          <target state="translated">标记选中项</target>
-        </trans-unit>
+        <source>Tag selected items</source>
+        <target state="translated">标记选定的项目</target>
+      </trans-unit>
         <trans-unit id="ToggleHidden" translate="yes" xml:space="preserve">
-          <source>Toggle hidden files</source>
-          <target state="translated">切换隐藏文件显示</target>
-        </trans-unit>
+        <source>Toggle hidden files</source>
+        <target state="translated">切换隐藏文件</target>
+      </trans-unit>
         <trans-unit id="ToggleNotifications" translate="yes" xml:space="preserve">
-          <source>Open/Close notifications panel. Usually Shift + key under Esc</source>
-          <target state="translated">打开/关闭通知面板，通常为 Shift + Esc 下方的按键</target>
-        </trans-unit>
+        <source>Open/Close notifications panel. Usually Shift + key under Esc</source>
+        <target state="translated">开关通知面板。通常为 Shift + Esc 下方的键</target>
+      </trans-unit>
         <trans-unit id="TogglePreviewPane" translate="yes" xml:space="preserve">
-          <source>Toggle visibility of preview pane (not preview window)</source>
-          <target state="translated">切换预览面板的显示（不是预览窗口）</target>
-        </trans-unit>
+        <source>Toggle visibility of preview pane (not preview window)</source>
+        <target state="translated">切换预览面板（非预览窗口）的可见性</target>
+      </trans-unit>
         <trans-unit id="ToggleSecondBrowser" translate="yes" xml:space="preserve">
-          <source>Toggle visibility of second browser pane</source>
-          <target state="translated">切换第二个浏览面板的显示</target>
-        </trans-unit>
+        <source>Toggle visibility of second browser pane</source>
+        <target state="translated">切换第二个浏览面板的可见度</target>
+      </trans-unit>
         <trans-unit id="ToggleSidebarPane" translate="yes" xml:space="preserve">
-          <source>Toggle visibility of sidebar pane</source>
-          <target state="translated">切换侧边栏的显示</target>
-        </trans-unit>
+        <source>Toggle visibility of sidebar pane</source>
+        <target state="translated">切换侧边栏面板的可见性</target>
+      </trans-unit>
       </group>
     </body>
   </file>
