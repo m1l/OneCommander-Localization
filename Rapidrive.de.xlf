@@ -753,11 +753,13 @@ Ziehen verschiebt bei gleichem Laufwerk, sonst kopieren. STRG+Ziehen kopiert bei
           <target state="new"></target>
           <note from="MultilingualBuild">Megabyte or Mebibyte</note></trans-unit>
         <trans-unit id="FileSizeUnitsMB" translate="yes" xml:space="preserve">
-          <source>Decimal (Megabyte) — MB, GB (1 MB = 1 000 KB = 1 000 000 bytes)</source>
+          <source>Decimal (Megabyte)
+MB, GB (1 MB = 1 000 KB = 1 000 000 bytes)</source>
           <target state="new"></target>
         </trans-unit>
         <trans-unit id="FileSizeUnitsMiB" translate="yes" xml:space="preserve">
-          <source>Binary (Mebibyte) — MiB, GiB (1 MiB = 1 024 KiB = 1 048 576 bytes)</source>
+          <source>Binary (Mebibyte)
+MiB, GiB (1 MiB = 1 024 KiB = 1 048 576 bytes)</source>
           <target state="new"></target>
         </trans-unit>
         <trans-unit id="FilesToTreatAsHidden" translate="yes" xml:space="preserve">
@@ -2124,6 +2126,14 @@ No folder/thumbnail database updates</source>
         <trans-unit id="ThumbnailExcludedExtensionsInfo" translate="yes" xml:space="preserve">
           <source>Comma separated; no spaces</source>
           <target state="new">Komma getrennt; keine Leerzeichen</target>
+        </trans-unit>
+        <trans-unit id="ThumbnailMemoryLimit" translate="yes" xml:space="preserve">
+          <source></source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="ThumbnailMemoryLimitInfo" translate="yes" xml:space="preserve">
+          <source></source>
+          <target state="new"></target>
         </trans-unit>
         <trans-unit id="TimeFormat" translate="yes" xml:space="preserve">
           <source>Time format</source>

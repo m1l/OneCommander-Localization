@@ -2827,12 +2827,16 @@ Neki programi neće moći da otvore ovu datoteku</target>
           <target state="translated">Jedinice veličine</target>
           <note from="MultilingualBuild">Megabyte or Mebibyte</note><note from="translator">Megabajt ili mebibajt.</note></trans-unit>
         <trans-unit id="FileSizeUnitsMB" translate="yes" xml:space="preserve">
-          <source>Decimal (Megabyte) — MB, GB (1 MB = 1 000 KB = 1 000 000 bytes)</source>
-          <target state="translated">Decimalno (megabajt) – MB, GB (1 MB = 1 000 kB = 1 000 000 bajtova)</target>
+          <source>Decimal (Megabyte)
+MB, GB (1 MB = 1 000 KB = 1 000 000 bytes)</source>
+          <target state="translated">Decimalno (megabajt)
+MB, GB (1 MB = 1 000 kB = 1 000 000 bajtova)</target>
         </trans-unit>
         <trans-unit id="FileSizeUnitsMiB" translate="yes" xml:space="preserve">
-          <source>Binary (Mebibyte) — MiB, GiB (1 MiB = 1 024 KiB = 1 048 576 bytes)</source>
-          <target state="translated">Binarno (mebibajt) – MiB, GiB (1 MiB = 1 024 KiB = 1 048 576 bajtova)</target>
+          <source>Binary (Mebibyte)
+MiB, GiB (1 MiB = 1 024 KiB = 1 048 576 bytes)</source>
+          <target state="translated">Binarno (mebibajt)
+MiB, GiB (1 MiB = 1 024 KiB = 1 048 576 bajtova)</target>
         </trans-unit>
         <trans-unit id="FirstRunPreparingResources" translate="yes" xml:space="preserve">
           <source>Preparing settings and resources…</source>
@@ -3316,6 +3320,14 @@ Nema ažuriranja foldera/sličica baze podataka</target>
         <trans-unit id="ThemeSuggestedAccent" translate="yes" xml:space="preserve">
           <source>Suggested accent color</source>
           <target state="translated">Predložena akcentna boja</target>
+        </trans-unit>
+        <trans-unit id="ThumbnailMemoryLimit" translate="yes" xml:space="preserve">
+          <source></source>
+          <target state="new">Ograničenje memorije za sličice (MB)</target>
+        </trans-unit>
+        <trans-unit id="ThumbnailMemoryLimitInfo" translate="yes" xml:space="preserve">
+          <source></source>
+          <target state="new">Memorija koja čuva nedavno prikazane sličice spremne za skrolovanje i prebacivanje tabova. Veće vrednosti čuvaju više sličica, ali troše više memorije.</target>
         </trans-unit>
         <trans-unit id="TimeFormat" translate="yes" xml:space="preserve">
           <source>Time format</source>

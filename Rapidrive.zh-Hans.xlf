@@ -699,8 +699,8 @@ Drag moves if the same drive, otherwise copies. Ctrl+Drag to copy if the same dr
           <note from="MultilingualBuild" priority="2">Some file types like scripts can be used to run/open other files (.bat - Batch files)</note>
         </trans-unit>
         <trans-unit id="ExtensionsExecutableInfo" translate="yes" xml:space="preserve">
-          <source>File types that will accept file to be dropped onto</source>
-          <target state="translated">可接收拖入文件的文件类型</target>
+          <source>File types that accept dropped files</source>
+          <target state="translated">可作为拖放目标的文件类型</target>
           <note from="MultilingualBuild" priority="2">Phrasing might change, but means that if user drops text file on bat file it will execute that bat file and take the text file as parameter</note>
         </trans-unit>
         <trans-unit id="ExtensionsInfo" translate="yes" xml:space="preserve">
@@ -766,12 +766,16 @@ Drag moves if the same drive, otherwise copies. Ctrl+Drag to copy if the same dr
           <note from="MultilingualBuild" priority="2">Megabyte or Mebibyte</note>
         </trans-unit>
         <trans-unit id="FileSizeUnitsMB" translate="yes" xml:space="preserve">
-          <source>Decimal (Megabyte) — MB, GB (1 MB = 1 000 KB = 1 000 000 bytes)</source>
-          <target state="translated">十进制（兆字节）— MB、GB（1 MB = 1 000 KB = 1 000 000 字节）</target>
+          <source>Decimal (Megabyte)
+MB, GB (1 MB = 1 000 KB = 1 000 000 bytes)</source>
+          <target state="translated">十进制（兆字节）
+MB、GB（1 MB = 1 000 KB = 1 000 000 字节）</target>
         </trans-unit>
         <trans-unit id="FileSizeUnitsMiB" translate="yes" xml:space="preserve">
-          <source>Binary (Mebibyte) — MiB, GiB (1 MiB = 1 024 KiB = 1 048 576 bytes)</source>
-          <target state="translated">二进制（Mebibyte）— MiB、GiB（1 MiB = 1 024 KiB = 1 048 576 字节）</target>
+          <source>Binary (Mebibyte)
+MiB, GiB (1 MiB = 1 024 KiB = 1 048 576 bytes)</source>
+          <target state="translated">二进制（Mebibyte）
+MiB、GiB（1 MiB = 1 024 KiB = 1 048 576 字节）</target>
         </trans-unit>
         <trans-unit id="FilesToTreatAsHidden" translate="yes" xml:space="preserve">
           <source>Files to treat as hidden:</source>
@@ -2151,6 +2155,14 @@ No folder/thumbnail database updates</source>
           <source>Comma separated; no spaces</source>
           <target state="translated">用逗号分隔，逗号后不加空格</target>
         </trans-unit>
+        <trans-unit id="ThumbnailMemoryLimit" translate="yes" xml:space="preserve">
+          <source></source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="ThumbnailMemoryLimitInfo" translate="yes" xml:space="preserve">
+          <source></source>
+          <target state="new"></target>
+        </trans-unit>
         <trans-unit id="TimeFormat" translate="yes" xml:space="preserve">
           <source>Time format</source>
           <target state="translated">时间格式</target>
@@ -3192,8 +3204,8 @@ Choose how to extract them:</source>
           <note from="MultilingualBuild" priority="2">Layout name in NewWindow dialog, make short</note>
         </trans-unit>
         <trans-unit id="LayoutSwitch_TT" translate="yes" xml:space="preserve">
-          <source>Switch between window layouts</source>
-          <target state="translated">在标准布局与分栏布局之间切换</target>
+          <source>Switch layout</source>
+          <target state="translated">切换窗口布局</target>
         </trans-unit>
         <trans-unit id="Loading" translate="yes" xml:space="preserve">
           <source>Loading...</source>

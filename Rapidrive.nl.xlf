@@ -1372,12 +1372,16 @@ Slepen verplaatst als hetzelfde station, anders kopieën. Ctrl+Slepen om te kopi
           <target state="new">Grootte-eenheden</target>
           <note from="MultilingualBuild">Megabyte or Mebibyte</note></trans-unit>
         <trans-unit id="FileSizeUnitsMB" translate="yes" xml:space="preserve">
-          <source>Decimal (Megabyte) — MB, GB (1 MB = 1 000 KB = 1 000 000 bytes)</source>
-          <target state="new">Decimaal (megabyte) — MB, GB (1MB = 1000 KB = 1000000 bytes)</target>
+          <source>Decimal (Megabyte)
+MB, GB (1 MB = 1 000 KB = 1 000 000 bytes)</source>
+          <target state="new">Decimaal (megabyte)
+MB, GB (1MB = 1000 KB = 1000000 bytes)</target>
         </trans-unit>
         <trans-unit id="FileSizeUnitsMiB" translate="yes" xml:space="preserve">
-          <source>Binary (Mebibyte) — MiB, GiB (1 MiB = 1 024 KiB = 1 048 576 bytes)</source>
-          <target state="new">Binair (Mebibyte) — MiB, GiB (1MiB = 1024KiB = 1048576bytes)</target>
+          <source>Binary (Mebibyte)
+MiB, GiB (1 MiB = 1 024 KiB = 1 048 576 bytes)</source>
+          <target state="new">Binair (Mebibyte)
+MiB, GiB (1MiB = 1024KiB = 1048576bytes)</target>
         </trans-unit>
         <trans-unit id="FilesViewDefault" translate="yes" xml:space="preserve">
           <source>Default files view</source>
@@ -2248,6 +2252,14 @@ Geen updates van de map/thumbnail database</target>
         <trans-unit id="ThumbnailExcludedExtensionsInfo" translate="yes" xml:space="preserve">
           <source>Comma separated; no spaces</source>
           <target state="translated" state-qualifier="mt-suggestion">Komma gescheiden; geen spaties</target>
+        </trans-unit>
+        <trans-unit id="ThumbnailMemoryLimit" translate="yes" xml:space="preserve">
+          <source></source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="ThumbnailMemoryLimitInfo" translate="yes" xml:space="preserve">
+          <source></source>
+          <target state="new"></target>
         </trans-unit>
         <trans-unit id="TimeFormat" translate="yes" xml:space="preserve">
           <source>Time format</source>

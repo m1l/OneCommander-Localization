@@ -1348,12 +1348,16 @@ Drag moves if the same drive, otherwise copies. Ctrl+Drag to copy if the same dr
           <target state="translated">크기 단위</target>
           <note from="MultilingualBuild">Megabyte or Mebibyte</note></trans-unit>
         <trans-unit id="FileSizeUnitsMB" translate="yes" xml:space="preserve">
-          <source>Decimal (Megabyte) — MB, GB (1 MB = 1 000 KB = 1 000 000 bytes)</source>
-          <target state="translated">10진수(메가바이트) — MB, GB(1 MB = 1 000 KB = 1 000 000 바이트)</target>
+          <source>Decimal (Megabyte)
+MB, GB (1 MB = 1 000 KB = 1 000 000 bytes)</source>
+          <target state="translated">10진수(메가바이트)
+MB, GB(1 MB = 1 000 KB = 1 000 000 바이트)</target>
         </trans-unit>
         <trans-unit id="FileSizeUnitsMiB" translate="yes" xml:space="preserve">
-          <source>Binary (Mebibyte) — MiB, GiB (1 MiB = 1 024 KiB = 1 048 576 bytes)</source>
-          <target state="translated">2진수(메비바이트) — MiB, GiB(1 MiB = 1 024 KiB = 1 048 576 바이트)</target>
+          <source>Binary (Mebibyte)
+MiB, GiB (1 MiB = 1 024 KiB = 1 048 576 bytes)</source>
+          <target state="translated">2진수(메비바이트)
+MiB, GiB(1 MiB = 1 024 KiB = 1 048 576 바이트)</target>
         </trans-unit>
         <trans-unit id="FilesViewDefault" translate="yes" xml:space="preserve">
           <source>Default files view</source>
@@ -2201,6 +2205,14 @@ No folder/thumbnail database updates</source>
         <trans-unit id="ThumbnailExcludedExtensionsInfo" translate="yes" xml:space="preserve">
           <source>Comma separated; no spaces</source>
           <target state="translated">공백 없이 쉼표로 구분</target>
+        </trans-unit>
+        <trans-unit id="ThumbnailMemoryLimit" translate="yes" xml:space="preserve">
+          <source></source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="ThumbnailMemoryLimitInfo" translate="yes" xml:space="preserve">
+          <source></source>
+          <target state="new"></target>
         </trans-unit>
         <trans-unit id="TimeFormat" translate="yes" xml:space="preserve">
           <source>Time format</source>

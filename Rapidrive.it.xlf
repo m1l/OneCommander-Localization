@@ -714,12 +714,16 @@ Il trascinamento sposta nella stessa unità disco, altrimenti copia. CTRL+Trasci
           <target state="new">Unità di dimensione</target>
           <note from="MultilingualBuild">Megabyte or Mebibyte</note></trans-unit>
         <trans-unit id="FileSizeUnitsMB" translate="yes" xml:space="preserve">
-          <source>Decimal (Megabyte) — MB, GB (1 MB = 1 000 KB = 1 000 000 bytes)</source>
-          <target state="new">Decimale (Megabyte) — MB, GB (1 MB = 1000 KB = 1000000 byte)</target>
+          <source>Decimal (Megabyte)
+MB, GB (1 MB = 1 000 KB = 1 000 000 bytes)</source>
+          <target state="new">Decimale (Megabyte)
+MB, GB (1 MB = 1000 KB = 1000000 byte)</target>
         </trans-unit>
         <trans-unit id="FileSizeUnitsMiB" translate="yes" xml:space="preserve">
-          <source>Binary (Mebibyte) — MiB, GiB (1 MiB = 1 024 KiB = 1 048 576 bytes)</source>
-          <target state="new">Binario (Mebibyte) — MiB, GiB (1 MiB = 1024 KiB = 1048576 byte)</target>
+          <source>Binary (Mebibyte)
+MiB, GiB (1 MiB = 1 024 KiB = 1 048 576 bytes)</source>
+          <target state="new">Binario (Mebibyte)
+MiB, GiB (1 MiB = 1024 KiB = 1048576 byte)</target>
         </trans-unit>
         <trans-unit id="FilesToTreatAsHidden" translate="yes" xml:space="preserve">
           <source>Files to treat as hidden:</source>
@@ -2036,6 +2040,14 @@ Nessun aggiornamento di cartelle/miniature del database</target>
         <trans-unit id="ThumbnailExcludedExtensionsInfo" translate="yes" xml:space="preserve">
           <source>Comma separated; no spaces</source>
           <target state="new">Separati da virgola; senza spazi</target>
+        </trans-unit>
+        <trans-unit id="ThumbnailMemoryLimit" translate="yes" xml:space="preserve">
+          <source></source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="ThumbnailMemoryLimitInfo" translate="yes" xml:space="preserve">
+          <source></source>
+          <target state="new"></target>
         </trans-unit>
         <trans-unit id="TimeFormat" translate="yes" xml:space="preserve">
           <source>Time format</source>

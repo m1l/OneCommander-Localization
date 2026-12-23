@@ -1584,12 +1584,16 @@ Vedä liikkuu, jos sama asema, muuten kopioi. Ctrl+Vedä, jos haluat kopioida, j
           <target state="new">Kokoyksiköt</target>
           <note from="MultilingualBuild">Megabyte or Mebibyte</note></trans-unit>
         <trans-unit id="FileSizeUnitsMB" translate="yes" xml:space="preserve">
-          <source>Decimal (Megabyte) — MB, GB (1 MB = 1 000 KB = 1 000 000 bytes)</source>
-          <target state="new">Desimaali (megatavu) – Mt, Gt (1 Mt = 1 000 kt = 1 000 000 tavua)</target>
+          <source>Decimal (Megabyte)
+MB, GB (1 MB = 1 000 KB = 1 000 000 bytes)</source>
+          <target state="new">Desimaali (megatavu)
+Mt, Gt (1 Mt = 1 000 kt = 1 000 000 tavua)</target>
         </trans-unit>
         <trans-unit id="FileSizeUnitsMiB" translate="yes" xml:space="preserve">
-          <source>Binary (Mebibyte) — MiB, GiB (1 MiB = 1 024 KiB = 1 048 576 bytes)</source>
-          <target state="new">Binaari (Mebitavu) — MiB, GiB (1 MiB = 1024KiB = 1048576tavua)</target>
+          <source>Binary (Mebibyte)
+MiB, GiB (1 MiB = 1 024 KiB = 1 048 576 bytes)</source>
+          <target state="new">Binaari (Mebitavu)
+MiB, GiB (1 MiB = 1024KiB = 1048576tavua)</target>
         </trans-unit>
         <trans-unit id="FilesToTreatAsHidden" translate="yes" xml:space="preserve">
           <source>Files to treat as hidden:</source>
@@ -2923,6 +2927,14 @@ Ei kansio- tai pikkukuvatietokantapäivityksiä</target>
         <trans-unit id="ThumbnailExcludedExtensionsInfo" translate="yes" xml:space="preserve">
           <source>Comma separated; no spaces</source>
           <target state="needs-review-translation" state-qualifier="mt-suggestion">Pilkku erillään; ei välilyöntejä</target>
+        </trans-unit>
+        <trans-unit id="ThumbnailMemoryLimit" translate="yes" xml:space="preserve">
+          <source></source>
+          <target state="new"></target>
+        </trans-unit>
+        <trans-unit id="ThumbnailMemoryLimitInfo" translate="yes" xml:space="preserve">
+          <source></source>
+          <target state="new"></target>
         </trans-unit>
         <trans-unit id="TimeFormat" translate="yes" xml:space="preserve">
           <source>Time format</source>

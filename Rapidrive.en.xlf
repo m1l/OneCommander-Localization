@@ -602,8 +602,8 @@ Drag moves if the same drive, otherwise copies. Ctrl+Drag to copy if the same dr
           <target state="new"></target>
           <note from="MultilingualBuild">Some file types like scripts can be used to run/open other files (.bat - Batch files)</note></trans-unit>
         <trans-unit id="ExtensionsExecutableInfo" translate="yes" xml:space="preserve">
-          <source>File types that will accept file to be dropped onto</source>
-          <target state="new"></target>
+          <source>File types that accept dropped files</source>
+          <target state="new">File types that accept dropped files</target>
           <note from="MultilingualBuild">Phrasing might change, but means that if user drops text file on bat file it will execute that bat file and take the text file as parameter</note></trans-unit>
         <trans-unit id="ExtensionsInfo" translate="yes" xml:space="preserve">
           <source>Influences preview, metadata, thumbnail and similar functionality depending on what is supported in 3rd party extensions and Windows itself</source>
@@ -658,11 +658,13 @@ Drag moves if the same drive, otherwise copies. Ctrl+Drag to copy if the same dr
           <target state="new"></target>
           <note from="MultilingualBuild">Megabyte or Mebibyte</note></trans-unit>
         <trans-unit id="FileSizeUnitsMB" translate="yes" xml:space="preserve">
-          <source>Decimal (Megabyte) — MB, GB (1 MB = 1 000 KB = 1 000 000 bytes)</source>
+          <source>Decimal (Megabyte)
+MB, GB (1 MB = 1 000 KB = 1 000 000 bytes)</source>
           <target state="new"></target>
         </trans-unit>
         <trans-unit id="FileSizeUnitsMiB" translate="yes" xml:space="preserve">
-          <source>Binary (Mebibyte) — MiB, GiB (1 MiB = 1 024 KiB = 1 048 576 bytes)</source>
+          <source>Binary (Mebibyte)
+MiB, GiB (1 MiB = 1 024 KiB = 1 048 576 bytes)</source>
           <target state="new"></target>
         </trans-unit>
         <trans-unit id="FilesToTreatAsHidden" translate="yes" xml:space="preserve">
@@ -2951,8 +2953,8 @@ Choose how to extract them:</source>
           <target state="new">Standard</target>
           <note from="MultilingualBuild">Layout name in NewWindow dialog, make short</note></trans-unit>
         <trans-unit id="LayoutSwitch_TT" translate="yes" xml:space="preserve" xmlns="urn:oasis:names:tc:xliff:document:1.2">
-          <source>Switch between window layouts</source>
-          <target state="new">Switch between Standard and Columns layouts</target>
+          <source>Switch layout</source>
+          <target state="new">Switch layout</target>
         </trans-unit>
         <trans-unit id="LocateItem_TT" translate="yes" xml:space="preserve">
           <source>Locate item</source>
